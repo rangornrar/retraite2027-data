@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-11-28",
+  "publishedAt": "2026-11-29",
   "constants": {
     "pass": 48060,
     "pointPurchase": 20.1877,
@@ -936,7 +936,7 @@
       "label": "David Lisnard",
       "sortName": "Lisnard",
       "party": "Nouvelle Énergie",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-29",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1005,6 +1005,24 @@
             "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
             "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
             "date": "2026-11-19"
+          }
+        },
+        {
+          "text": "Désindexation des pensions supérieures à 2 000 € par mois ; capitalisation collective obligatoire visant un tiers des pensions (FAQ du parti)",
+          "modelled": false,
+          "source": {
+            "label": "L'Essentiel de l'éco, « Moins d'État, plus de salaire : la promesse Lisnard », 15/11/2026",
+            "url": "https://lessentieldeleco.fr/9412-david-lisnard-un-programme-de-rupture-pour-la-droite/",
+            "date": "2026-11-15"
+          }
+        },
+        {
+          "text": "Cet article écrit que le candidat « ne fixe pas de nouvel âge légal » et refuse de revenir sur la réforme de 2023, alors que le programme en ligne qualifie l'âge légal de 65 ans d'« impératif national urgent » : l'app garde 65 ans, la source primaire",
+          "modelled": false,
+          "source": {
+            "label": "L'Essentiel de l'éco, « Moins d'État, plus de salaire : la promesse Lisnard », 15/11/2026",
+            "url": "https://lessentieldeleco.fr/9412-david-lisnard-un-programme-de-rupture-pour-la-droite/",
+            "date": "2026-11-15"
           }
         }
       ]
@@ -1403,7 +1421,7 @@
       "label": "Fabien Roussel",
       "sortName": "Roussel",
       "party": "Parti communiste français",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-29",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1462,6 +1480,15 @@
           "source": {
             "label": "Programme du PCF, cité par votons-2027.fr",
             "url": "https://votons-2027.fr/themes/retraite"
+          }
+        },
+        {
+          "text": "Capitalisation seulement en complément facultatif (« surtout pas obligatoire »), la répartition restant majoritaire ; non chiffré",
+          "modelled": false,
+          "source": {
+            "label": "Economie Matin, Fabien Roussel sur LCI, 17/11/2026",
+            "url": "https://www.economiematin.fr/retraites-capitalisation-roussel-lci-17-novembre-2026",
+            "date": "2026-11-17"
           }
         }
       ]
