@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-11-28",
+  "publishedAt": "2026-11-30",
   "cotisations": {
     "pass": 48060,
     "oldAgeCapped": 0.069,
@@ -451,9 +451,29 @@
       },
       "notComputable": {
         "SALAIRE": "Baisse de la CSG sur les salaires annoncée sans taux",
-        "SUCCESSION": "Taxation des très grands héritages non chiffrée"
+        "SUCCESSION": "Taux marginal relevé de 45 % à 50 % au-delà de 2 M€ selon la presse, sans barème complet publié"
       },
       "measures": [
+        {
+          "theme": "REVENU",
+          "text": "Baisse de la CSG sur les salaires au 1er septembre 2027 : gain annoncé d'environ 86 € par mois au Smic et 100 € pour 2 000 € brut ; taux non précisé",
+          "modelled": false,
+          "source": {
+            "label": "Entrevue, propos tenus sur franceinfo le 22/11/2026",
+            "url": "https://entrevue.fr/politique/presidentielle-2027-raphael-glucksmann-promet-jusqua-100-euros/",
+            "date": "2026-11-23"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Droits de succession : taux marginal porté de 45 % à 50 % au-delà de 2 M€ (15 Md€ attendus), d'après Les Echos et LCP",
+          "modelled": false,
+          "source": {
+            "label": "Kohen Avocats, « Droits de succession : supprimer, baisser ou plafonner l'héritage ? », 27/11/2026",
+            "url": "https://kohenavocats.com/droits-de-succession-supprimer-baisser-plafonner-heritage-presidentielle-2027-candidats-constitution/",
+            "date": "2026-11-27"
+          }
+        },
         {
           "theme": "PATRIMOINE",
           "text": "Contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€",
@@ -536,9 +556,20 @@
       },
       "notComputable": {
         "PATRIMOINE": "IFI remplacé par un impôt sur la fortune financière sans barème publié",
-        "PRODUCTION": "Baisse de 16,2 Md€ répartie entre CFE, CVAE et C3S, sans taux par impôt"
+        "PRODUCTION": "Baisse de 16,2 Md€ répartie entre CFE, CVAE et C3S, sans taux par impôt",
+        "IMPOT_SOCIETES": "Impôt sur les sociétés à cinq tranches, sans taux ni seuils publiés"
       },
       "measures": [
+        {
+          "theme": "SOCIETES",
+          "text": "Impôt sur les sociétés à cinq tranches, la plus haute « supérieure à celle qui existe actuellement » pour les grandes entreprises ; surtaxe des grands groupes supprimée ; taux et seuils non publiés",
+          "modelled": false,
+          "source": {
+            "label": "Upside24, débat de Reims diffusé sur LCI le 25/11/2026",
+            "url": "https://www.upside24.com/articles/marine-le-pen-impot-societes-cinq-tranches",
+            "date": "2026-11-26"
+          }
+        },
         {
           "theme": "REVENU",
           "text": "Exonération d'impôt sur le revenu pour les moins de 30 ans (l'app l'applique au salaire du déclarant)",
@@ -664,6 +695,54 @@
             "url": "https://lhemicycle.com/candidat/david-lisnard/",
             "date": "2026-11-21"
           }
+        },
+        "wealthTax": {
+          "value": null,
+          "source": {
+            "label": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut supprimer les droits de succession ? » (reprend un message de David Lisnard du 10/11/2026), mis à jour le 27/11/2026",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/",
+            "date": "2026-11-27"
+          }
+        },
+        "inheritance": {
+          "value": {
+            "abolished": true,
+            "childAllowance": 100000,
+            "brackets": [
+              {
+                "upTo": 8072,
+                "rate": 0.05
+              },
+              {
+                "upTo": 12109,
+                "rate": 0.1
+              },
+              {
+                "upTo": 15932,
+                "rate": 0.15
+              },
+              {
+                "upTo": 552324,
+                "rate": 0.2
+              },
+              {
+                "upTo": 902838,
+                "rate": 0.3
+              },
+              {
+                "upTo": 1805677,
+                "rate": 0.4
+              },
+              {
+                "rate": 0.45
+              }
+            ]
+          },
+          "source": {
+            "label": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut supprimer les droits de succession ? » (reprend un message de David Lisnard du 10/11/2026), mis à jour le 27/11/2026",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/",
+            "date": "2026-11-27"
+          }
         }
       },
       "notComputable": {
@@ -718,6 +797,26 @@
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-09-25"
           }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "« Supprimer les droits de mutation, l'IFI et les droits de succession en ligne directe » : l'app supprime l'IFI et les droits de succession des enfants",
+          "modelled": true,
+          "source": {
+            "label": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut supprimer les droits de succession ? » (reprend un message de David Lisnard du 10/11/2026), mis à jour le 27/11/2026",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Suppression des droits de mutation (« frais de notaire ») : non modélisée par l'app",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut supprimer les droits de succession ? » (reprend un message de David Lisnard du 10/11/2026), mis à jour le 27/11/2026",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/",
+            "date": "2026-11-27"
+          }
         }
       ]
     },
@@ -761,6 +860,15 @@
             "label": "Budget LFI du 14/10/2026 et « L'Avenir en commun », recensé par PresiTracker2027",
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-10-14"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Héritages inférieurs à 150 000 € exonérés ; rendements annoncés : ISF 10 Md€, fin de la flat tax 9 Md€, IS progressif 3 Md€ ; CVAE remplacée par un impôt progressif selon le chiffre d'affaires et l'empreinte écologique",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun, « Faire la révolution fiscale » (édition 2027)",
+            "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/"
           }
         },
         {
@@ -920,6 +1028,26 @@
           "source": {
             "label": "Projet logement, recensé par PresiTracker2027",
             "url": "https://presitracker2027.fr/themes/fis"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Intérêts d'emprunt immobilier déductibles à 50 % au premier enfant, 75 % au deuxième, 100 % au troisième ; donations exonérées jusqu'à 100 000 € pour les moins de 40 ans",
+          "modelled": false,
+          "source": {
+            "label": "Yahoo Finance, « Trois enfants, zéro intérêt sur votre crédit immobilier », 03/11/2026",
+            "url": "https://fr.finance.yahoo.com/actualites/trois-enfants-z%C3%A9ro-int%C3%A9r%C3%AAt-cr%C3%A9dit-082625050.html",
+            "date": "2026-11-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Revenu familial de 240 € par mois et par enfant dès le premier, remplaçant douze dispositifs dont le quotient familial (non modélisé : l'app garde le quotient familial)",
+          "modelled": false,
+          "source": {
+            "label": "Kohen Avocats, synthèse des propositions sur l'impôt sur le revenu, 29/11/2026",
+            "url": "https://kohenavocats.com/impot-sur-le-revenu-exoneration-moins-30-ans-14-tranches-quotient-familial-presidentielle-2027-candidats-constitution/",
+            "date": "2026-11-29"
           }
         }
       ]
@@ -1091,6 +1219,7 @@
       },
       "notComputable": {
         "PATRIMOINE": "ISF climatique sans barème publié",
+        "IMPOT_REVENU": "Tranche à 60 % au-delà de 250 000 € (par part ou par foyer non précisé) et baisse non chiffrée des premières tranches : pas de barème complet",
         "SUCCESSION": "Contribution de 10 % au-delà de 4 M€ et 10 % de plus au-delà de 13 M€, sans articulation publiée avec le barème actuel (marginale ou non, par héritier ou non)"
       },
       "measures": [
@@ -1102,6 +1231,16 @@
             "label": "« Pour une prospérité écologique », recensé par PresiTracker2027",
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-07-13"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Tranche d'impôt sur le revenu à 60 % au-delà de 250 000 € ; impôt des premières tranches diminué ; niches plafonnées par foyer ; abattement de 10 % des retraités supprimé ; flat tax relevée de trois points",
+          "modelled": false,
+          "source": {
+            "label": "Kohen Avocats, citant « Pour une prospérité écologique » (chap. 17), 29/11/2026",
+            "url": "https://kohenavocats.com/impot-sur-le-revenu-exoneration-moins-30-ans-14-tranches-quotient-familial-presidentielle-2027-candidats-constitution/",
+            "date": "2026-11-29"
           }
         },
         {
@@ -1375,10 +1514,30 @@
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-10-10"
           }
+        },
+        "qfCap": {
+          "value": {
+            "cap": 3000
+          },
+          "source": {
+            "label": "Projet famille, « porter le quotient familial à 3 000 € par demi-part », recensé par PresiTracker2027",
+            "url": "https://presitracker2027.fr/themes/fis",
+            "date": "2026-06-09"
+          }
         }
       },
       "notComputable": {},
       "measures": [
+        {
+          "theme": "REVENU",
+          "text": "Plafond du quotient familial porté à 3 000 € par demi-part (1 807 € aujourd'hui)",
+          "modelled": true,
+          "source": {
+            "label": "Projet famille, recensé par PresiTracker2027",
+            "url": "https://presitracker2027.fr/themes/fis",
+            "date": "2026-06-09"
+          }
+        },
         {
           "theme": "PATRIMOINE",
           "text": "Résidence principale exclue de l'IFI et des droits de succession",
@@ -1546,8 +1705,48 @@
     {
       "id": "asselineau",
       "params": {},
-      "notComputable": {},
-      "measures": []
+      "notComputable": {
+        "IMPOT_REVENU": "Deux tranches supplémentaires au-delà de 250 000 € et 500 000 € de revenus annuels, sans taux publiés",
+        "SUCCESSION": "Droits baissés de 5 points sous 300 000 € par héritier, sans barème complet"
+      },
+      "measures": [
+        {
+          "theme": "REVENU",
+          "text": "Deux tranches d'impôt sur le revenu ajoutées pour les revenus supérieurs à 250 000 € et 500 000 € par an (taux non publiés) ; annulation de la dernière hausse de la CSG",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Droits de succession baissés de 5 points sous 300 000 € par héritier",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "TVA baissée sur des produits courants et relevée sur le très grand luxe, sans taux",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Charges patronales des PME réduites de 50 % ; fin du CICE pour les très grandes entreprises",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        }
+      ]
     },
     {
       "id": "branco",

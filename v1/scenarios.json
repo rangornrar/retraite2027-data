@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-11-29",
+  "publishedAt": "2026-11-30",
   "constants": {
     "pass": 48060,
     "pointPurchase": 20.1877,
@@ -1676,7 +1676,7 @@
       "label": "Éric Zemmour",
       "sortName": "Zemmour",
       "party": "Reconquête",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-30",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1731,6 +1731,24 @@
             "label": "CNews, 03/10/2026, cité par Selectra",
             "url": "https://selectra.info/finance/actualites/marche/age-depart-retraite-propositions-candidats",
             "date": "2026-10-03"
+          }
+        },
+        {
+          "text": "Le 26/11/2026 : d'abord 64 ans, puis 65 ans avec 2032 comme échéance indicative, ensuite selon l'espérance de vie ; l'app garde 64 ans faute de calendrier par génération",
+          "modelled": false,
+          "source": {
+            "label": "Politique Matin, « Éric Zemmour sur CNEWS propose la retraite à 65 ans », 26/11/2026",
+            "url": "https://www.politiquematin.fr/eric-zemmour-cnews-europe-1-retraite-65-ans-26-novembre-2026",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "text": "Nés avant 1980 maintenus en répartition ; pour les nés après 1980, cotisations de répartition réduites progressivement au profit d'une épargne retraite individuelle (transition de 20 à 30 ans)",
+          "modelled": false,
+          "source": {
+            "label": "Politique Matin, « Éric Zemmour sur CNEWS propose la retraite à 65 ans », 26/11/2026",
+            "url": "https://www.politiquematin.fr/eric-zemmour-cnews-europe-1-retraite-65-ans-26-novembre-2026",
+            "date": "2026-11-26"
           }
         }
       ]
@@ -1807,16 +1825,17 @@
       "label": "Nicolas Dupont-Aignan",
       "sortName": "Dupont-Aignan",
       "party": "Debout la France",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-30",
       "params": {
         "bareme": {
           "status": "unspecified"
         },
         "legalAge": {
-          "value": "62y9m",
+          "value": "62y0m",
           "source": {
-            "label": "Programme de Nicolas Dupont-Aignan, rapporté par Parlons Politique",
-            "url": "https://www.parlons-politique.fr/elections/ce-que-la-sortie-de-lunion-europeenne-changerait-pour-les-retraites-lemploi-et-le-pouvoir-de-decision-des-francais_27438/"
+            "label": "Nicolas Dupont-Aignan, publication du 29/11/2026 reprise sur dupontaignan.fr : « le maintien de la retraite à 62 ans »",
+            "url": "https://www.dupontaignan.fr/",
+            "date": "2026-11-29"
           }
         },
         "requiredQuarters": {
@@ -1846,11 +1865,12 @@
       },
       "measures": [
         {
-          "text": "Âge de départ maintenu à 62 ans et 9 mois",
+          "text": "Âge de départ maintenu à 62 ans (une source antérieure non datée, Parlons Politique, indiquait 62 ans et 9 mois)",
           "modelled": true,
           "source": {
-            "label": "Programme de Nicolas Dupont-Aignan, rapporté par Parlons Politique",
-            "url": "https://www.parlons-politique.fr/elections/ce-que-la-sortie-de-lunion-europeenne-changerait-pour-les-retraites-lemploi-et-le-pouvoir-de-decision-des-francais_27438/"
+            "label": "Nicolas Dupont-Aignan, publication du 29/11/2026 reprise sur dupontaignan.fr : « le maintien de la retraite à 62 ans »",
+            "url": "https://www.dupontaignan.fr/",
+            "date": "2026-11-29"
           }
         },
         {
@@ -1859,6 +1879,15 @@
           "source": {
             "label": "debout-la-france.fr, cité par votons-2027.fr",
             "url": "https://votons-2027.fr/themes/retraite"
+          }
+        },
+        {
+          "text": "Pensions indexées sur l'inflation",
+          "modelled": false,
+          "source": {
+            "label": "Nicolas Dupont-Aignan, publication du 29/11/2026 reprise sur dupontaignan.fr : « le maintien de la retraite à 62 ans »",
+            "url": "https://www.dupontaignan.fr/",
+            "date": "2026-11-29"
           }
         }
       ]

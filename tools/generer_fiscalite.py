@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-11-28"
+MAJ = "2026-11-30"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -84,7 +84,13 @@ cand("attal", {"csgSalary": v({"rate": .092, "deductible": .068, "crds": .005, "
     m("REVENU", "Baisse des cotisations salariales, non chiffrée ; aucune hausse d'impôts", False, pt("Acteurs publics ; programme « travail et salaires »", "2026-07-03")),
     m("PATRIMOINE", "Pas de hausse de la fiscalité de l'assurance-vie ni des successions ; donations facilitées aux petits-enfants", False, pt("Assises AFER, meeting de Lyon", "2026-10-10")),
     m("PRODUCTION", "« Mener enfin à terme la suppression de la CVAE » ; l'impôt sur les sociétés reste à 25 %", True, S_ATTAL_FIS)])
-cand("asselineau")
+S_UPR = src("Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr", "https://votons-2027.fr/candidats/asselineau/programme/economie")
+cand("asselineau", nc={"IMPOT_REVENU": "Deux tranches supplémentaires au-delà de 250 000 € et 500 000 € de revenus annuels, sans taux publiés",
+                       "SUCCESSION": "Droits baissés de 5 points sous 300 000 € par héritier, sans barème complet"}, mesures=[
+    m("REVENU", "Deux tranches d'impôt sur le revenu ajoutées pour les revenus supérieurs à 250 000 € et 500 000 € par an (taux non publiés) ; annulation de la dernière hausse de la CSG", False, S_UPR),
+    m("PATRIMOINE", "Droits de succession baissés de 5 points sous 300 000 € par héritier", False, S_UPR),
+    m("CONSOMMATION", "TVA baissée sur des produits courants et relevée sur le très grand luxe, sans taux", False, S_UPR),
+    m("SOCIETES", "Charges patronales des PME réduites de 50 % ; fin du CICE pour les très grandes entreprises", False, S_UPR)])
 cand("batho")
 cand("becht")
 cand("bertrand", mesures=[m("CONSOMMATION", "Pas de taxation des voitures électriques", False, pt("L'Opinion", "2026-08-19"))])
@@ -106,7 +112,9 @@ ifi_nda = dict(IFI); ifi_nda["residenceAllowance"] = 1.0
 cand("dupont-aignan", {
     "wealthTax": v(ifi_nda, S_NDA_L),
     "inheritance": v({"childAllowance": 100000, "brackets": SUCC, "residenceExcluded": True}, S_NDA_L),
-    "reinvestedCoefficient": v(.5, S_NDA_E)}, mesures=[
+    "reinvestedCoefficient": v(.5, S_NDA_E),
+    "qfCap": v({"cap": 3000}, pt("Projet famille, « porter le quotient familial à 3 000 € par demi-part »", "2026-06-09"))}, mesures=[
+    m("REVENU", "Plafond du quotient familial porté à 3 000 € par demi-part (1 807 € aujourd'hui)", True, pt("Projet famille", "2026-06-09")),
     m("PATRIMOINE", "Résidence principale exclue de l'IFI et des droits de succession", True, S_NDA_L),
     m("PATRIMOINE", "Impôt sur les très grandes fortunes, hors résidence principale, sans taux publié ; donations exonérées relevées de 100 000 €", False, S_NDA_E),
     m("SOCIETES", "Impôt sur les sociétés divisé par deux sur les bénéfices réinvestis", True, S_NDA_E),
@@ -117,7 +125,11 @@ cand("durif", nc=TOUT, mesures=[m("REVENU", "« Fiscalité supprimée », sans i
 cand("egger")
 S_GLU = pt("AFP via Public Sénat", "2026-11-09")
 cand("glucksmann", {"topFortunes": v([{"threshold": 1e8, "rate": .05}], S_GLU)},
-     {"SALAIRE": "Baisse de la CSG sur les salaires annoncée sans taux", "SUCCESSION": "Taxation des très grands héritages non chiffrée"}, [
+     {"SALAIRE": "Baisse de la CSG sur les salaires annoncée sans taux", "SUCCESSION": "Taux marginal relevé de 45 % à 50 % au-delà de 2 M€ selon la presse, sans barème complet publié"}, [
+    m("REVENU", "Baisse de la CSG sur les salaires au 1er septembre 2027 : gain annoncé d'environ 86 € par mois au Smic et 100 € pour 2 000 € brut ; taux non précisé", False,
+      src("Entrevue, propos tenus sur franceinfo le 22/11/2026", "https://entrevue.fr/politique/presidentielle-2027-raphael-glucksmann-promet-jusqua-100-euros/", "2026-11-23")),
+    m("PATRIMOINE", "Droits de succession : taux marginal porté de 45 % à 50 % au-delà de 2 M€ (15 Md€ attendus), d'après Les Echos et LCP", False,
+      src("Kohen Avocats, « Droits de succession : supprimer, baisser ou plafonner l'héritage ? », 27/11/2026", "https://kohenavocats.com/droits-de-succession-supprimer-baisser-plafonner-heritage-presidentielle-2027-candidats-constitution/", "2026-11-27")),
     m("PATRIMOINE", "Contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€", True, S_GLU),
     m("REVENU", "Baisse de la CSG sur les salaires pour rapprocher le net du brut", False, pt("LCP", "2026-10-09")),
     m("PATRIMOINE", "Taxation des hauts patrimoines et des très grands héritages", False, pt("Sud Radio", "2026-10-04")),
@@ -135,7 +147,10 @@ cand("le-pen", {
     "qfFullShareSecondChild": v(True, src("Part fiscale pleine dès le deuxième enfant (contre-budget ; Europe 1, 25/10/2026), recensé par PresiTracker2027", PT, "2026-10-25")),
     "youngFounderExemptionYears": v(5, S_LP_L)},
     {"PATRIMOINE": "IFI remplacé par un impôt sur la fortune financière sans barème publié",
-     "PRODUCTION": "Baisse de 16,2 Md€ répartie entre CFE, CVAE et C3S, sans taux par impôt"}, [
+     "PRODUCTION": "Baisse de 16,2 Md€ répartie entre CFE, CVAE et C3S, sans taux par impôt",
+     "IMPOT_SOCIETES": "Impôt sur les sociétés à cinq tranches, sans taux ni seuils publiés"}, [
+    m("SOCIETES", "Impôt sur les sociétés à cinq tranches, la plus haute « supérieure à celle qui existe actuellement » pour les grandes entreprises ; surtaxe des grands groupes supprimée ; taux et seuils non publiés", False,
+      src("Upside24, débat de Reims diffusé sur LCI le 25/11/2026", "https://www.upside24.com/articles/marine-le-pen-impot-societes-cinq-tranches", "2026-11-26")),
     m("REVENU", "Exonération d'impôt sur le revenu pour les moins de 30 ans (l'app l'applique au salaire du déclarant)", True, S_LP_L),
     m("REVENU", "Part fiscale pleine dès le deuxième enfant ; barème de l'impôt et CSG indexés sur l'inflation", True, S_LP_B),
     m("PATRIMOINE", "Impôt sur la fortune financière remplaçant l'IFI (résidence principale, biens professionnels exclus)", False, S_LP_B),
@@ -147,16 +162,21 @@ cand("le-pen", {
     m("PRODUCTION", "Supprimer la cotisation foncière des entreprises (gain estimé à 3 Md€ pour les petites entreprises) ; périmètre exact non précisé, l'app ne la modélise pas encore", False, S_LP_LCI)])
 S_LIS = src("Programme de David Lisnard (L'Hémicycle)", "https://lhemicycle.com/candidat/david-lisnard/", "2026-11-21")
 S_LIS_M = pt("Meeting de Paris", "2026-01-21")
+S_LIS_NE = src("Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut supprimer les droits de succession ? » (reprend un message de David Lisnard du 10/11/2026), mis à jour le 27/11/2026",
+               "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/", "2026-11-27")
 cand("lisnard", {
     "qfCap": v({"cap": None}, pt("Programme « L'ambition française »")),
     "corporateTax": v({"rate": .20, "reducedRate": .15, "reducedCeiling": 42500, "reducedMaxTurnover": 10000000}, S_LIS),
-    "c3s": v(None, S_LIS_M), "cvae": v(None, S_LIS)},
+    "c3s": v(None, S_LIS_M), "cvae": v(None, S_LIS),
+    "wealthTax": v(None, S_LIS_NE), "inheritance": v({"abolished": True, "childAllowance": 100000, "brackets": SUCC}, S_LIS_NE)},
     {"SALAIRE": "Alignement de la CSG des actifs sur celle des retraités sans taux arrêté"}, [
     m("REVENU", "Déplafonnement du quotient familial", True, pt("Programme « L'ambition française »")),
     m("REVENU", "Baisser la CSG des actifs au niveau de celle des retraités (taux cités : 9,2 % et 6,6 %)", False, pt("Discours de La Gagne", "2026-08")),
     m("SOCIETES", "Impôt sur les sociétés à 20 %", True, S_LIS),
     m("PRODUCTION", "Impôts de production divisés par deux ; suppression de la C3S et de la CVAE (« le cas échéant » pour la CVAE en janvier)", True, S_LIS_M),
-    m("PATRIMOINE", "Transmission des entreprises libérée des droits de succession", False, pt("Benfeld", "2026-09-25"))])
+    m("PATRIMOINE", "Transmission des entreprises libérée des droits de succession", False, pt("Benfeld", "2026-09-25")),
+    m("PATRIMOINE", "« Supprimer les droits de mutation, l'IFI et les droits de succession en ligne directe » : l'app supprime l'IFI et les droits de succession des enfants", True, S_LIS_NE),
+    m("PATRIMOINE", "Suppression des droits de mutation (« frais de notaire ») : non modélisée par l'app", False, S_LIS_NE)])
 cand("markovic")
 cand("mathieu")
 S_LFI = pt("Budget LFI du 14/10/2026 et « L'Avenir en commun »", "2026-10-14")
@@ -170,6 +190,8 @@ cand("melenchon", nc={
     m("REVENU", "Impôt sur le revenu à 14 tranches ; CSG progressive ; fin du quotient conjugal, crédit d'impôt par enfant ; fin de la flat tax", False, S_LFI),
     m("PATRIMOINE", "ISF rétabli avec un volet climatique ; taxe de 2 % sur les patrimoines de plus de 100 M€ ; taxe foncière progressive", False, S_LFI),
     m("PATRIMOINE", "Héritage maximal de 12 M€ ; droits relevés sur les plus hauts patrimoines ; cinq logements transmissibles au plus", False, S_LFI),
+    m("PATRIMOINE", "Héritages inférieurs à 150 000 € exonérés ; rendements annoncés : ISF 10 Md€, fin de la flat tax 9 Md€, IS progressif 3 Md€ ; CVAE remplacée par un impôt progressif selon le chiffre d'affaires et l'empreinte écologique", False,
+      src("L'Avenir en commun, « Faire la révolution fiscale » (édition 2027)", "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/")),
     m("SOCIETES", "IS progressif selon les bénéfices et leur usage ; taxe sur les superprofits ; taxe sur les multinationales ; fin des exonérations de cotisations au-dessus de 2 Smic", False, S_LFI),
     m("CONSOMMATION", "TVA réduite sur les produits de première nécessité, « TVA grand luxe »", False, S_LFI)])
 cand("philippe", {"youngChildReduction": v(3000, src("Programme « Pour une France plus attentive à ses enfants » ; Public Sénat, 18/11/2026, recensé par PresiTracker2027", PT, "2026-11-18"))},
@@ -192,7 +214,11 @@ cand("retailleau", {"c3s": v(None, S_RET), "cvae": v(None, S_RET), "cfeIndustria
     m("PRODUCTION", "Suppression de la C3S et de la CVAE, exonération de la part industrielle de la CFE", True, S_RET),
     m("SOCIETES", "Baisse de 30 Md€ des impôts des entreprises, dont plus de 25 Md€ sur le coût du travail", False, pt("Public Sénat", "2026-10-12")),
     m("REVENU", "Baisse de 21 Md€ des impôts des ménages", False, pt("Public Sénat", "2026-10-12")),
-    m("PATRIMOINE", "Dons familiaux exonérés jusqu'à 150 000 € pour les moins de 30 ans pendant trois ans", False, pt("Projet logement"))])
+    m("PATRIMOINE", "Dons familiaux exonérés jusqu'à 150 000 € pour les moins de 30 ans pendant trois ans", False, pt("Projet logement")),
+    m("REVENU", "Intérêts d'emprunt immobilier déductibles à 50 % au premier enfant, 75 % au deuxième, 100 % au troisième ; donations exonérées jusqu'à 100 000 € pour les moins de 40 ans", False,
+      src("Yahoo Finance, « Trois enfants, zéro intérêt sur votre crédit immobilier », 03/11/2026", "https://fr.finance.yahoo.com/actualites/trois-enfants-z%C3%A9ro-int%C3%A9r%C3%AAt-cr%C3%A9dit-082625050.html", "2026-11-03")),
+    m("REVENU", "Revenu familial de 240 € par mois et par enfant dès le premier, remplaçant douze dispositifs dont le quotient familial (non modélisé : l'app garde le quotient familial)", False,
+      src("Kohen Avocats, synthèse des propositions sur l'impôt sur le revenu, 29/11/2026", "https://kohenavocats.com/impot-sur-le-revenu-exoneration-moins-30-ans-14-tranches-quotient-familial-presidentielle-2027-candidats-constitution/", "2026-11-29"))])
 cand("riner", mesures=[m("REVENU", "Augmenter le salaire net par des allègements de charges (réduire l'écart entre brut et net) et alléger les taxes sur les entreprises, sans chiffrage", False,
                        src("LCP, 10/11/2026", "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935", "2026-11-10"))])
 cand("rohou")
@@ -211,8 +237,12 @@ cand("ruffin", {"topFortunes": v([{"threshold": 1e8, "rate": .02}], pt("Manifest
     m("PATRIMOINE", "Fin de l'abattement pour durée de détention sur les plus-values immobilières ; meublés touristiques imposés de 40 à 70 %", False, pt("Cahier logement", "2026-09-24"))])
 S_TON = pt("« Pour une prospérité écologique »", "2026-07-13")
 cand("tondelier", {"topFortunes": v([{"threshold": 1e8, "rate": .02}], S_TON)},
-     {"PATRIMOINE": "ISF climatique sans barème publié", "SUCCESSION": "Contribution de 10 % au-delà de 4 M€ et 10 % de plus au-delà de 13 M€, sans articulation publiée avec le barème actuel (marginale ou non, par héritier ou non)"}, [
+     {"PATRIMOINE": "ISF climatique sans barème publié",
+      "IMPOT_REVENU": "Tranche à 60 % au-delà de 250 000 € (par part ou par foyer non précisé) et baisse non chiffrée des premières tranches : pas de barème complet",
+      "SUCCESSION": "Contribution de 10 % au-delà de 4 M€ et 10 % de plus au-delà de 13 M€, sans articulation publiée avec le barème actuel (marginale ou non, par héritier ou non)"}, [
     m("PATRIMOINE", "Taxe Zucman de 2 % au-delà de 100 M€ ; ISF climatique ; barème des successions unifié, plafonnement du pacte Dutreil", False, S_TON),
+    m("REVENU", "Tranche d'impôt sur le revenu à 60 % au-delà de 250 000 € ; impôt des premières tranches diminué ; niches plafonnées par foyer ; abattement de 10 % des retraités supprimé ; flat tax relevée de trois points", False,
+      src("Kohen Avocats, citant « Pour une prospérité écologique » (chap. 17), 29/11/2026", "https://kohenavocats.com/impot-sur-le-revenu-exoneration-moins-30-ans-14-tranches-quotient-familial-presidentielle-2027-candidats-constitution/", "2026-11-29")),
     m("CONSOMMATION", "TVA « verte » modulée selon l'impact environnemental ; TVA réduite sur l'abonnement électrique", False, S_TON),
     m("PATRIMOINE", "Héritages : contribution de 10 % au-delà de 4 M€ et de 10 % supplémentaires au-delà de 13 M€ ; pacte Dutreil ramené de 75 % à 50 % d'exonération ; fin des avantages du démembrement (15 Md€ par an annoncés)", False,
       src("L'Info Durable, conférence de presse des Écologistes, 27/08/2026", "https://www.linfodurable.fr/politique/les-ecologistes-veulent-taxer-davantage-les-heritages-des-plus-fortunes-58714", "2026-08-27"))])
