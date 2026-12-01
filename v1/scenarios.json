@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-11-30",
+  "publishedAt": "2026-12-01",
   "constants": {
     "pass": 48060,
     "pointPurchase": 20.1877,
@@ -2920,7 +2920,7 @@
       "label": "Dominique de Villepin",
       "sortName": "Villepin",
       "party": "La France humaniste",
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-12-01",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2961,6 +2961,24 @@
             "label": "LCP, 20/11/2026",
             "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
             "date": "2026-11-20"
+          }
+        },
+        {
+          "text": "Programme du 20/11/2026 : réforme préparée pendant un an (commission d'experts, conférence sociale, convention citoyenne, débat parlementaire jusqu'en avril 2028, référendum possible) ; système à trois étages obligatoires : minimum de solidarité, étage par points en répartition, étage de capitalisation publique au sein d'un « Fonds France » (15 Md€ par an). Aucun âge, durée ni décote chiffrés",
+          "modelled": false,
+          "source": {
+            "label": "Programme « Réussir à nouveau » (La France humaniste), recensé par Poligraph",
+            "url": "https://poligraph.fr/elections/presidentielle-2027/themes/retraites",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "text": "Sur BFMTV le 25/11/2026 : refuse tout « âge pivot » ; rappelle que près de la moitié des départs ont lieu avant l'âge légal (carrières longues, invalidité…). Aucun âge proposé",
+          "modelled": false,
+          "source": {
+            "label": "L'Express (via Orange Actu), 29/11/2026, reprenant l'entretien BFMTV du 25/11/2026",
+            "url": "https://actu.orange.fr/politique/presidentielle-2027-dominique-de-villepin-veut-mettre-fin-a-l-age-pivot-assurant-que-pres-de-50-des-francais-partent-a-la-retraite-avant-l-age-legal-l-express-via-6medias-CNT000002u6Rtu.html",
+            "date": "2026-11-29"
           }
         },
         {
