@@ -1,0 +1,1972 @@
+{
+  "formatVersion": 1,
+  "publishedAt": "2026-12-02",
+  "themes": [
+    {
+      "id": "pouvoir-achat",
+      "label": "Pouvoir d'achat, salaires et emploi",
+      "shortLabel": "Salaires"
+    },
+    {
+      "id": "finances-publiques",
+      "label": "Finances publiques et dette",
+      "shortLabel": "Finances"
+    },
+    {
+      "id": "sante",
+      "label": "Santé",
+      "shortLabel": "Santé"
+    },
+    {
+      "id": "education",
+      "label": "Éducation et jeunesse",
+      "shortLabel": "Éducation"
+    },
+    {
+      "id": "logement",
+      "label": "Logement",
+      "shortLabel": "Logement"
+    },
+    {
+      "id": "securite-justice",
+      "label": "Sécurité et justice",
+      "shortLabel": "Sécurité"
+    },
+    {
+      "id": "immigration",
+      "label": "Immigration",
+      "shortLabel": "Immigration"
+    },
+    {
+      "id": "ecologie-energie",
+      "label": "Écologie et énergie",
+      "shortLabel": "Écologie"
+    },
+    {
+      "id": "agriculture",
+      "label": "Agriculture et ruralité",
+      "shortLabel": "Agriculture"
+    },
+    {
+      "id": "institutions",
+      "label": "Institutions et démocratie",
+      "shortLabel": "Institutions"
+    },
+    {
+      "id": "europe-defense",
+      "label": "Europe, international et défense",
+      "shortLabel": "Europe"
+    },
+    {
+      "id": "numerique-societe",
+      "label": "Numérique, culture et société",
+      "shortLabel": "Société"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "arthaud",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "asselineau",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "attal",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "batho",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "becht",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "bertrand",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "bouamrane",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "branco",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "cazeneuve",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "dubuisson",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "dupont-aignan",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "durif",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "egger",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "glucksmann",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "kazib",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "labib",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "lalanne",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "le-pen",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "lisnard",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "markovic",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "mathieu",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "melenchon",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "philippe",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "philippot",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "platret",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "polony",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "retailleau",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "riner",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "rohou",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "roussel",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "ruffin",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "tondelier",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "villepin",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    },
+    {
+      "id": "zemmour",
+      "programme": {
+        "status": "none"
+      },
+      "themes": {
+        "pouvoir-achat": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "finances-publiques": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "sante": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "education": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "logement": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "securite-justice": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "immigration": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "ecologie-energie": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "agriculture": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "institutions": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "europe-defense": {
+          "status": "toCheck",
+          "measures": []
+        },
+        "numerique-societe": {
+          "status": "toCheck",
+          "measures": []
+        }
+      }
+    }
+  ]
+}
