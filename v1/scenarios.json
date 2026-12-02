@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-02",
   "constants": {
     "pass": 48060,
     "pointPurchase": 20.1877,
@@ -542,7 +542,7 @@
       "label": "Nathalie Arthaud",
       "sortName": "Arthaud",
       "party": "Lutte ouvrière",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-02",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -579,7 +579,12 @@
           "status": "unspecified"
         },
         "minimumNetMonthly": {
-          "status": "unspecified"
+          "value": 2200,
+          "source": {
+            "label": "Lutte ouvrière (journal), « 2 200 euros, ça ne serait pas du luxe », 18/11/2026",
+            "url": "https://www.lutte-ouvriere.org/portail/journal/2-200-euros-serait-luxe-209985.html",
+            "date": "2026-11-18"
+          }
         },
         "earlyRetirement": {
           "status": "unspecified"
@@ -596,12 +601,30 @@
           }
         },
         {
-          "text": "Augmentation massive des salaires, des allocations et des pensions, indexées sur les prix ; Smic à 2 200 €",
+          "text": "Garantir aux retraités un revenu minimum de 2 200 € net par mois",
+          "modelled": true,
+          "source": {
+            "label": "Lutte ouvrière (journal), « 2 200 euros, ça ne serait pas du luxe », 18/11/2026",
+            "url": "https://www.lutte-ouvriere.org/portail/journal/2-200-euros-serait-luxe-209985.html",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "text": "Augmenter les pensions et les indexer sur la hausse réelle des prix ; Smic à 2 200 € net",
           "modelled": false,
           "source": {
-            "label": "Lutte ouvrière, dépliant du 3 novembre 2026",
+            "label": "Lutte ouvrière, dépliant de campagne « Le camp des travailleurs »",
             "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-            "date": "2026-11-03"
+            "date": "2026-11-04"
+          }
+        },
+        {
+          "text": "S'opposer à tout recul de l'âge de départ et à l'introduction de la capitalisation",
+          "modelled": false,
+          "source": {
+            "label": "Lutte ouvrière, brochure « Présidentielle 2027 »",
+            "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
           }
         }
       ]
@@ -612,7 +635,7 @@
       "label": "Gabriel Attal",
       "sortName": "Attal",
       "party": "Renaissance",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-02",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -678,6 +701,51 @@
             "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
             "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
             "date": "2026-11-19"
+          }
+        },
+        {
+          "text": "Ajouter à la répartition un pilier de capitalisation ouvert à tous les salariés, orienté vers l'innovation française",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, mesure « capitalisation et start-up »",
+            "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+            "date": "2026-06-18"
+          }
+        },
+        {
+          "text": "Orienter obligatoirement 50 % de la participation et de l'intéressement vers l'épargne retraite",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, mesure « Plan France 2040 »",
+            "url": "https://attalpresident.fr/programme/mesures/plan-france-2040",
+            "date": "2026-06-19"
+          }
+        },
+        {
+          "text": "Mener une nouvelle réforme des retraites parmi les leviers d'économies du modèle social (150 Md€ d'économies d'ici 2032 au total)",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, mesure « équilibre de la Sécurité sociale »",
+            "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale",
+            "date": "2026-07-03"
+          }
+        },
+        {
+          "text": "Exclure les petites retraites du gel des prestations (« année blanche ») prévu à partir du budget 2028",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, entretien au Parisien",
+            "url": "https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037",
+            "date": "2026-07-03"
+          }
+        },
+        {
+          "text": "Revaloriser les plus petites retraites et prendre en compte la pénibilité dans le système à la durée",
+          "modelled": false,
+          "source": {
+            "label": "France Mag, propositions de Gabriel Attal, 17/11/2026",
+            "url": "https://www.francemag.fr/article/4104/retraites-logement-familles-les-propositions-de-gabriel-attal",
+            "date": "2026-11-17"
           }
         }
       ],
@@ -2180,7 +2248,7 @@
       "label": "François Asselineau",
       "sortName": "Asselineau",
       "party": "Union populaire républicaine",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-02",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2215,11 +2283,39 @@
       },
       "measures": [
         {
-          "text": "Inscrire la retraite par répartition dans la Constitution ; garantie par l'État du pouvoir d'achat des retraités ; pas d'exposition des pensions à la Bourse (programme de 2022)",
+          "text": "Inscrire dans la Constitution le système de retraite par répartition du régime général",
           "modelled": false,
           "source": {
-            "label": "upr.fr, programme présidentiel 2022, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite"
+            "label": "Programme de l'UPR (programme présidentiel de 2022, upr.fr/notre-programme), repris par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/sante",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "text": "Mettre fin au processus de réforme des retraites engagé par les gouvernements précédents (formulation de 2022)",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (programme présidentiel de 2022, upr.fr/notre-programme), repris par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/sante",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "text": "Revaloriser chaque année les pensions au moins au niveau de l'inflation",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (programme présidentiel de 2022, upr.fr/notre-programme), repris par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/sante",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "text": "Instaurer une garantie de l'État sur le pouvoir d'achat des retraités ; ne pas exposer les pensions aux marchés financiers",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (programme présidentiel de 2022, upr.fr/notre-programme), repris par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/sante",
+            "date": "2026-12-02"
           }
         }
       ],
@@ -2284,7 +2380,7 @@
       "label": "Delphine Batho",
       "sortName": "Batho",
       "party": "Génération écologie",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-02",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2319,12 +2415,12 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Aucune proposition sur les retraites trouvée au 02/12/2026 sur le site de campagne (pages « Priorités »)",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "delphinebatho.fr, Priorités",
+            "url": "https://www.delphinebatho.fr/priorites/",
+            "date": "2026-11-12"
           }
         }
       ],
@@ -2337,7 +2433,7 @@
       "label": "Olivier Becht",
       "sortName": "Becht",
       "party": "Sans étiquette",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-02",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2372,17 +2468,98 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Instaurer un système de retraite à points (1 € cotisé = 1 point), négocié avec les partenaires sociaux puis soumis à référendum",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Laisser chacun choisir son âge de départ après un nombre minimal de trimestres cotisés (non chiffré)",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Ajuster chaque mois le montant des pensions selon le rapport entre actifs et retraités",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Garantir une pension minimale de 1 200 € par mois après une carrière complète, par un « complément de dignité » (brut ou net non précisé)",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Verser une pension supérieure au minimum servi à une personne n'ayant jamais travaillé",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Créer une épargne-retraite par capitalisation que parents et grands-parents peuvent abonder en franchise d'impôt",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Ouvrir droit à 12 mois sabbatiques rémunérés au cours de la vie, en un bloc ou fractionnés",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Attribuer des points de retraite aux bénévoles des « Maisons de Vie »",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Accorder une bonification de retraite aux sapeurs-pompiers volontaires",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France », partie 7",
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "text": "Permettre aux médecins retraités qui poursuivent leur activité de ne plus verser de cotisations sans droits en retour",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France », partie 6",
+            "url": "https://becht2027.fr/chapitre/partie-6/",
+            "date": "2026-09-24"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "Aucune proposition sur les retraites publiée à la date de vérification."
+      "notComputableReason": "Système à points avec âge de départ choisi : nombre minimal de trimestres, valeur du point et règles d'ajustement non chiffrés."
     },
     {
       "id": "dubuisson",

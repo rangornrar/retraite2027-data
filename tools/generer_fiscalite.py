@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-11-30"
+MAJ = "2026-12-02"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -67,14 +67,19 @@ C = {}
 def cand(id_, params=None, nc=None, mesures=()):
     C[id_] = {"id": id_, "params": params or {}, "notComputable": nc or {}, "measures": list(mesures)}
 
+S_LO_BRO = src("Lutte ouvrière, brochure « Présidentielle 2027 »", "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf", "2026-06-26")
+S_LO_DEP = src("Lutte ouvrière, dépliant « Le camp des travailleurs »", "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf", "2026-11-04")
 cand("arthaud", mesures=[
     m("SOCIETES", "Réquisition des profits des secteurs pétrolier et de l'armement", False, pt("Meeting LO", "2026-09-26")),
-    m("SOCIETES", "Levée du secret commercial des entreprises", False, pt("Meeting LO", "2026-09-26"))])
+    m("SOCIETES", "Levée du secret commercial des entreprises", False, pt("Meeting LO", "2026-09-26")),
+    m("SOCIETES", "Imposer les profits des grandes entreprises, sans taux publié", False, S_LO_BRO),
+    m("PATRIMOINE", "Faire payer les plus riches en rendant publiques les fortunes privées, sans impôt ni taux précisés", False, S_LO_DEP)])
 S_ATTAL = src("Débat TF1-LCI du 16/11/2026 (Toutsurmesfinances)", "https://www.toutsurmesfinances.com/actualites/?p=2982", "2026-11-16")
 S_ATTAL_EM = src("Economie Matin, « ce que recouvrent les 270 euros », 17/11/2026", "https://www.economiematin.fr/?p=242146", "2026-11-17")
 # Gain annoncé « jusqu'à 270 € net par mois » : CSG supprimée sur la tranche de salaire qui donne ce gain,
 # soit 270 × 12 / (9,2 % × 98,25 %) = 35 845 € brut par an.
 S_ATTAL_FIS = src("Site de campagne, « Une loi de stabilité fiscale » (annonce à la REF, 27/08/2026)", "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale", "2026-08-27")
+S_ATTAL_SO = src("attalpresident.fr, entretien à Sud Ouest", "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement", "2026-11-11")
 cand("attal", {"csgSalary": v({"rate": .092, "deductible": .068, "crds": .005, "base": .9825, "exemptUpTo": 35845}, S_ATTAL),
                "cvae": v(None, S_ATTAL_FIS)}, mesures=[
     m("REVENU", "Supprimer la ligne CSG de la fiche de paie, pour un gain annoncé « jusqu'à 270 € net par mois » ; modalités et calendrier non précisés. "
@@ -83,16 +88,52 @@ cand("attal", {"csgSalary": v({"rate": .092, "deductible": .068, "crds": .005, "
     m("REVENU", "Les 270 € ne sont pas une somme versée à chaque salarié : le gain dépend du salaire et des modalités de la réforme", False, S_ATTAL_EM),
     m("REVENU", "Baisse des cotisations salariales, non chiffrée ; aucune hausse d'impôts", False, pt("Acteurs publics ; programme « travail et salaires »", "2026-07-03")),
     m("PATRIMOINE", "Pas de hausse de la fiscalité de l'assurance-vie ni des successions ; donations facilitées aux petits-enfants", False, pt("Assises AFER, meeting de Lyon", "2026-10-10")),
-    m("PRODUCTION", "« Mener enfin à terme la suppression de la CVAE » ; l'impôt sur les sociétés reste à 25 %", True, S_ATTAL_FIS)])
+    m("PRODUCTION", "« Mener enfin à terme la suppression de la CVAE » ; l'impôt sur les sociétés reste à 25 %", True, S_ATTAL_FIS),
+    m("REVENU", "Baisse des cotisations salariales (« droit au brut ») : +250 € net par mois annoncés pour le salaire médian dès le début du mandat", False,
+      src("attalpresident.fr, entretien au Télégramme", "https://attalpresident.fr/actualites/dans-le-telegramme-gabriel-attal-veut-un-choc-de-salaires-et-instaurer-le-droit-au-brut", "2026-07-22")),
+    m("REVENU", "Pensions alimentaires reçues pour les enfants exclues du revenu imposable du parent qui les perçoit", False,
+      src("attalpresident.fr, mesures pour les familles monoparentales", "https://attalpresident.fr/actualites/gabriel-attal-annonce-ses-premieres-mesures-pour-les-familles-monoparentales-a-la-premiere-universite-d-ete", "2026-08-28")),
+    m("PATRIMOINE", "Exonération totale de plus-value pendant deux ans sur la vente de résidences secondaires ; statut fiscal du bailleur privé avec amortissement élargi contre un engagement de location", False, S_ATTAL_SO),
+    m("PATRIMOINE", "Donations des grands-parents aux petits-enfants alignées sur celles des parents aux enfants (abattement non précisé)", False, S_ATTAL_SO),
+    m("PATRIMOINE", "Pacte Dutreil sanctuarisé ; cadre fiscal des dons aux associations maintenu ; incitations fiscales pour les cédants agricoles", False,
+      src("attalpresident.fr, Attal face aux petits patrons (LCI)", "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci", "2026-11-12")),
+    m("SOCIETES", "Loi de programmation économique, fiscale et énergétique sur dix ans votée dès 2027, garantissant le crédit d'impôt recherche et le pacte Dutreil", False, S_ATTAL_FIS),
+    m("SOCIETES", "Suppression de plusieurs taxes adoptées depuis la dissolution de 2024 (liste non publiée)", False,
+      src("attalpresident.fr, mesure « aucune hausse d'impôts »", "https://attalpresident.fr/programme/mesures/aucune-hausse-impots", "2026-07-03")),
+    m("SOCIETES", "Crédit d'impôt productivité pour l'adoption de l'intelligence artificielle par les PME et ETI, sans taux", False,
+      src("attalpresident.fr, Rencontres de l'avenir de Saint-Raphaël", "https://attalpresident.fr/actualites/gabriel-attal-rencontres-avenir-saint-raphael-france-premiere-puissance-europe-dix-ans", "2026-11-08")),
+    m("SOCIETES", "Prélèvement de 2 % des revenus réalisés en France par les réseaux sociaux, affecté à la santé mentale des jeunes", False,
+      src("attalpresident.fr, harcèlement scolaire", "https://attalpresident.fr/actualites/harcelement-scolaire-gabriel-attal-parole-huit-jeunes-victimes-engagement", "2026-11-05")),
+    m("CONSOMMATION", "Pas de baisse générale des taxes sur les carburants : aides directes ciblées aux travailleurs dépendant de leur voiture", False,
+      src("attalpresident.fr, mesure « aides directes plutôt que baisses de taxes »", "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes", "2026-06-15"))])
+S_UPR_CL = src("Programme de l'UPR (2022), volet climat, cité par votons-2027.fr", "https://votons-2027.fr/candidats/asselineau/programme/climat")
 S_UPR = src("Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr", "https://votons-2027.fr/candidats/asselineau/programme/economie")
 cand("asselineau", nc={"IMPOT_REVENU": "Deux tranches supplémentaires au-delà de 250 000 € et 500 000 € de revenus annuels, sans taux publiés",
-                       "SUCCESSION": "Droits baissés de 5 points sous 300 000 € par héritier, sans barème complet"}, mesures=[
+                       "SUCCESSION": "Droits baissés de 5 points sous 300 000 € par héritier, sans barème complet",
+                       "PATRIMOINE": "Impôt exceptionnel de solidarité sur quelques dizaines de très grandes fortunes, sans seuil ni taux"}, mesures=[
     m("REVENU", "Deux tranches d'impôt sur le revenu ajoutées pour les revenus supérieurs à 250 000 € et 500 000 € par an (taux non publiés) ; annulation de la dernière hausse de la CSG", False, S_UPR),
     m("PATRIMOINE", "Droits de succession baissés de 5 points sous 300 000 € par héritier", False, S_UPR),
     m("CONSOMMATION", "TVA baissée sur des produits courants et relevée sur le très grand luxe, sans taux", False, S_UPR),
-    m("SOCIETES", "Charges patronales des PME réduites de 50 % ; fin du CICE pour les très grandes entreprises", False, S_UPR)])
-cand("batho")
-cand("becht")
+    m("SOCIETES", "Charges patronales des PME réduites de 50 % ; fin du CICE pour les très grandes entreprises", False, S_UPR),
+    m("REVENU", "Baisse progressive de l'impôt sur le revenu des tranches moyennes, non chiffrée ; contribution symbolique de chaque ménage à l'impôt sur le revenu", False, S_UPR),
+    m("PATRIMOINE", "Impôt exceptionnel de solidarité sur quelques dizaines de très grandes fortunes, sans seuil ni taux", False, S_UPR),
+    m("CONSOMMATION", "Suppression de la TVA appliquée à la TICPE sur les carburants", False, S_UPR),
+    m("CONSOMMATION", "TVA à 0 % sur les denrées vendues en circuit court ou coopératif et sur les produits français bio ou issus de la permaculture", False, S_UPR_CL),
+    m("PRODUCTION", "Abattement supplémentaire de 5 % des cotisations pour les entreprises respectant l'égalité salariale entre femmes et hommes ; soutien fiscal aux productions locales", False, S_UPR),
+    m("SOCIETES", "Imposition des GAFAM sur les bénéfices réalisés en France, sans taux", False, S_UPR)])
+cand("batho", mesures=[m("CONSOMMATION", "Soutien à une TVA à taux réduit sur tous les travaux de rénovation, demandée par la CAPEB (taux non précisé)", False,
+    src("delphinebatho.fr, « Les artisans du bâtiment veulent du travail ! »", "https://www.delphinebatho.fr/les-artisans-du-batiment-veulent-du-travail/", "2026-09-29"))])
+def S_BECHT(n): return src(f"Olivier Becht, « Le Projet France – Refonder ou périr », partie {n}", f"https://becht2027.fr/chapitre/partie-{n}/", "2026-09-24")
+cand("becht", mesures=[
+    m("REVENU", "Taux des impôts maintenus, sans hausse ni baisse, pendant le redressement des comptes publics", False, S_BECHT(10)),
+    m("REVENU", "« Bouclier travail » : le salarié garde 60 % en net de toute hausse de revenu (40 % aujourd'hui selon le candidat)", False, S_BECHT(4)),
+    m("REVENU", "Primes de partage de la valeur fusionnées, avec un avantage fiscal et social relevé jusqu'à plusieurs milliers d'euros par an", False, S_BECHT(4)),
+    m("REVENU", "Avantages fiscaux pour les familles recomposées ; dons aux cultes déductibles sous plafond (non chiffrés)", False, S_BECHT(5)),
+    m("PATRIMOINE", "Exonération de droits de succession des sommes placées dans un « Fonds Marianne » si le capital reste placé 7 ans", False, S_BECHT(4)),
+    m("CONSOMMATION", "Baisse éventuelle de la TICPE face à la hausse des prix de l'énergie, plutôt qu'une baisse de TVA sur les carburants", False,
+      src("becht2027.fr, « COP31 : Antalya a échoué, la France peut agir »", "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/", "2026-11-24")),
+    m("PRODUCTION", "Impôt de production harmonisé au niveau européen pour taxer les géants du numérique", False, S_BECHT(9)),
+    m("SOCIETES", "« Taxe data » sur les acteurs étrangers utilisant des données européennes, pour financer un budget de Confédération européenne", False, S_BECHT(9))])
 cand("bertrand", mesures=[m("CONSOMMATION", "Pas de taxation des voitures électriques", False, pt("L'Opinion", "2026-08-19"))])
 cand("bouamrane", mesures=[m("SOCIETES", "Aides aux entreprises conditionnées au paiement de leurs impôts en France", False, pt("Oumma", "2026-07-02"))])
 S_BRANCO = pt("« Le Projet 2027 » (Les Ruches)")

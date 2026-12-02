@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-11-30",
+  "publishedAt": "2026-12-02",
   "cotisations": {
     "pass": 48060,
     "oldAgeCapped": 0.069,
@@ -349,6 +349,26 @@
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-09-26"
           }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Imposer les profits des grandes entreprises, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "Lutte ouvrière, brochure « Présidentielle 2027 »",
+            "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Faire payer les plus riches en rendant publiques les fortunes privées, sans impôt ni taux précisés",
+          "modelled": false,
+          "source": {
+            "label": "Lutte ouvrière, dépliant « Le camp des travailleurs »",
+            "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+            "date": "2026-11-04"
+          }
         }
       ]
     },
@@ -428,6 +448,106 @@
             "label": "Site de campagne, « Une loi de stabilité fiscale » (annonce à la REF, 27/08/2026)",
             "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
             "date": "2026-08-27"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Baisse des cotisations salariales (« droit au brut ») : +250 € net par mois annoncés pour le salaire médian dès le début du mandat",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, entretien au Télégramme",
+            "url": "https://attalpresident.fr/actualites/dans-le-telegramme-gabriel-attal-veut-un-choc-de-salaires-et-instaurer-le-droit-au-brut",
+            "date": "2026-07-22"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Pensions alimentaires reçues pour les enfants exclues du revenu imposable du parent qui les perçoit",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, mesures pour les familles monoparentales",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-annonce-ses-premieres-mesures-pour-les-familles-monoparentales-a-la-premiere-universite-d-ete",
+            "date": "2026-08-28"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonération totale de plus-value pendant deux ans sur la vente de résidences secondaires ; statut fiscal du bailleur privé avec amortissement élargi contre un engagement de location",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, entretien à Sud Ouest",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+            "date": "2026-11-11"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Donations des grands-parents aux petits-enfants alignées sur celles des parents aux enfants (abattement non précisé)",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, entretien à Sud Ouest",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+            "date": "2026-11-11"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Pacte Dutreil sanctuarisé ; cadre fiscal des dons aux associations maintenu ; incitations fiscales pour les cédants agricoles",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, Attal face aux petits patrons (LCI)",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Loi de programmation économique, fiscale et énergétique sur dix ans votée dès 2027, garantissant le crédit d'impôt recherche et le pacte Dutreil",
+          "modelled": false,
+          "source": {
+            "label": "Site de campagne, « Une loi de stabilité fiscale » (annonce à la REF, 27/08/2026)",
+            "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+            "date": "2026-08-27"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Suppression de plusieurs taxes adoptées depuis la dissolution de 2024 (liste non publiée)",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, mesure « aucune hausse d'impôts »",
+            "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+            "date": "2026-07-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Crédit d'impôt productivité pour l'adoption de l'intelligence artificielle par les PME et ETI, sans taux",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, Rencontres de l'avenir de Saint-Raphaël",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-rencontres-avenir-saint-raphael-france-premiere-puissance-europe-dix-ans",
+            "date": "2026-11-08"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Prélèvement de 2 % des revenus réalisés en France par les réseaux sociaux, affecté à la santé mentale des jeunes",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, harcèlement scolaire",
+            "url": "https://attalpresident.fr/actualites/harcelement-scolaire-gabriel-attal-parole-huit-jeunes-victimes-engagement",
+            "date": "2026-11-05"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Pas de baisse générale des taxes sur les carburants : aides directes ciblées aux travailleurs dépendant de leur voiture",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, mesure « aides directes plutôt que baisses de taxes »",
+            "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
+            "date": "2026-06-15"
           }
         }
       ]
@@ -1707,7 +1827,8 @@
       "params": {},
       "notComputable": {
         "IMPOT_REVENU": "Deux tranches supplémentaires au-delà de 250 000 € et 500 000 € de revenus annuels, sans taux publiés",
-        "SUCCESSION": "Droits baissés de 5 points sous 300 000 € par héritier, sans barème complet"
+        "SUCCESSION": "Droits baissés de 5 points sous 300 000 € par héritier, sans barème complet",
+        "PATRIMOINE": "Impôt exceptionnel de solidarité sur quelques dizaines de très grandes fortunes, sans seuil ni taux"
       },
       "measures": [
         {
@@ -1740,6 +1861,60 @@
         {
           "theme": "SOCIETES",
           "text": "Charges patronales des PME réduites de 50 % ; fin du CICE pour les très grandes entreprises",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Baisse progressive de l'impôt sur le revenu des tranches moyennes, non chiffrée ; contribution symbolique de chaque ménage à l'impôt sur le revenu",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Impôt exceptionnel de solidarité sur quelques dizaines de très grandes fortunes, sans seuil ni taux",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Suppression de la TVA appliquée à la TICPE sur les carburants",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "TVA à 0 % sur les denrées vendues en circuit court ou coopératif et sur les produits français bio ou issus de la permaculture",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (2022), volet climat, cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/climat"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Abattement supplémentaire de 5 % des cotisations pour les entreprises respectant l'égalité salariale entre femmes et hommes ; soutien fiscal aux productions locales",
+          "modelled": false,
+          "source": {
+            "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
+            "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Imposition des GAFAM sur les bénéfices réalisés en France, sans taux",
           "modelled": false,
           "source": {
             "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
@@ -1797,13 +1972,105 @@
       "id": "batho",
       "params": {},
       "notComputable": {},
-      "measures": []
+      "measures": [
+        {
+          "theme": "CONSOMMATION",
+          "text": "Soutien à une TVA à taux réduit sur tous les travaux de rénovation, demandée par la CAPEB (taux non précisé)",
+          "modelled": false,
+          "source": {
+            "label": "delphinebatho.fr, « Les artisans du bâtiment veulent du travail ! »",
+            "url": "https://www.delphinebatho.fr/les-artisans-du-batiment-veulent-du-travail/",
+            "date": "2026-09-29"
+          }
+        }
+      ]
     },
     {
       "id": "becht",
       "params": {},
       "notComputable": {},
-      "measures": []
+      "measures": [
+        {
+          "theme": "REVENU",
+          "text": "Taux des impôts maintenus, sans hausse ni baisse, pendant le redressement des comptes publics",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 10",
+            "url": "https://becht2027.fr/chapitre/partie-10/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "« Bouclier travail » : le salarié garde 60 % en net de toute hausse de revenu (40 % aujourd'hui selon le candidat)",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 4",
+            "url": "https://becht2027.fr/chapitre/partie-4/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Primes de partage de la valeur fusionnées, avec un avantage fiscal et social relevé jusqu'à plusieurs milliers d'euros par an",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 4",
+            "url": "https://becht2027.fr/chapitre/partie-4/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Avantages fiscaux pour les familles recomposées ; dons aux cultes déductibles sous plafond (non chiffrés)",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 5",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonération de droits de succession des sommes placées dans un « Fonds Marianne » si le capital reste placé 7 ans",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 4",
+            "url": "https://becht2027.fr/chapitre/partie-4/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisse éventuelle de la TICPE face à la hausse des prix de l'énergie, plutôt qu'une baisse de TVA sur les carburants",
+          "modelled": false,
+          "source": {
+            "label": "becht2027.fr, « COP31 : Antalya a échoué, la France peut agir »",
+            "url": "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/",
+            "date": "2026-11-24"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Impôt de production harmonisé au niveau européen pour taxer les géants du numérique",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 9",
+            "url": "https://becht2027.fr/chapitre/partie-9/",
+            "date": "2026-09-24"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "« Taxe data » sur les acteurs étrangers utilisant des données européennes, pour financer un budget de Confédération européenne",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 9",
+            "url": "https://becht2027.fr/chapitre/partie-9/",
+            "date": "2026-09-24"
+          }
+        }
+      ]
     },
     {
       "id": "dubuisson",
