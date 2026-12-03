@@ -758,7 +758,7 @@
       "label": "Raphaël Glucksmann",
       "sortName": "Glucksmann",
       "party": "Place publique",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -829,6 +829,69 @@
             "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
             "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
             "date": "2026-11-19"
+          }
+        },
+        {
+          "text": "Abroger la réforme des retraites de 2023",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Glucksmann, Faure, Royal, Maurel, Guedj : quelles différences entre les candidats »",
+            "url": "https://lcp.fr/actualites/glucksmann-faure-royal-maurel-guedj-quelles-differences-entre-les-candidats-a-la",
+            "date": "2026-10-09"
+          }
+        },
+        {
+          "text": "Maintenir le système de retraite par répartition",
+          "modelled": false,
+          "source": {
+            "label": "Entrevue, propos tenus sur franceinfo le 22/11/2026",
+            "url": "https://entrevue.fr/politique/presidentielle-2027-raphael-glucksmann-promet-jusqua-100-euros/",
+            "date": "2026-11-23"
+          }
+        },
+        {
+          "text": "Revaloriser les petites pensions au-delà de l'inflation ; mieux prendre en compte les carrières discontinues des femmes",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, débat des candidats aux Restos du Cœur (16/11/2026)",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Présenter le projet de réforme des retraites en janvier",
+          "modelled": false,
+          "source": {
+            "label": "Politique Matin, propos tenus sur franceinfo le 22/11/2026",
+            "url": "https://www.politiquematin.fr/raphael-glucksmann-franceinfo-csg-salaires-grands-heritages-2027",
+            "date": "2026-11-22"
+          }
+        },
+        {
+          "text": "Créer un Haut Conseil du pilotage des retraites à majorité de partenaires sociaux",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Plan pour accroître le nombre de cotisants : emploi des seniors, immigration légale de travail, entrée des jeunes",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Simplifier les régimes de retraite et améliorer l'équilibre budgétaire du système",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, « Reculer ou avancer l'âge légal… ce que proposent les principaux candidats »",
+            "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
+            "date": "2026-09-30"
           }
         }
       ]
@@ -1748,7 +1811,7 @@
       "label": "Anasse Kazib",
       "sortName": "Kazib",
       "party": "Révolution permanente",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1756,8 +1819,9 @@
         "legalAge": {
           "value": "60y0m",
           "source": {
-            "label": "Programme d'Anasse Kazib (anasse2027.fr), cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite"
+            "label": "Programme d'Anasse Kazib, « premières mesures » (anasse2027.fr/programme, non daté)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-03"
           }
         },
         "requiredQuarters": {
@@ -1778,8 +1842,9 @@
         "fullRateAge": {
           "value": "60y0m",
           "source": {
-            "label": "Programme d'Anasse Kazib (anasse2027.fr), cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite"
+            "label": "Révolution permanente, « 28h, expropriation des secteurs stratégiques : RP présente les premières mesures de sa candidature »",
+            "url": "https://www.revolutionpermanente.fr/28h-expropriation-des-secteurs-strategiques-RP-presente-les-premieres-mesures-de-sa-candidature",
+            "date": "2026-09-16"
           }
         },
         "surcotePerQuarter": {
@@ -1794,8 +1859,9 @@
           "text": "Retraite à 60 ans à taux plein, sans condition d'annuités (55 ans pour les métiers pénibles)",
           "modelled": true,
           "source": {
-            "label": "Programme d'Anasse Kazib (anasse2027.fr), cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite"
+            "label": "Programme d'Anasse Kazib, « premières mesures » (anasse2027.fr/programme, non daté)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-03"
           }
         },
         {
@@ -1814,7 +1880,7 @@
       "label": "Nicolas Dupont-Aignan",
       "sortName": "Dupont-Aignan",
       "party": "Debout la France",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1854,7 +1920,7 @@
       },
       "measures": [
         {
-          "text": "Âge de départ maintenu à 62 ans (une source antérieure non datée, Parlons Politique, indiquait 62 ans et 9 mois)",
+          "text": "Âge de départ maintenu à 62 ans (publication du 29/11/2026) ; la page Économie du projet, modifiée le 18/11/2026, indique « 62 ans et 9 mois »",
           "modelled": true,
           "source": {
             "label": "Nicolas Dupont-Aignan, publication du 29/11/2026 reprise sur dupontaignan.fr : « le maintien de la retraite à 62 ans »",
@@ -1863,20 +1929,120 @@
           }
         },
         {
-          "text": "10 000 € placés pour chaque nouveau-né dans un fonds public, versés en complément à 60 ans",
+          "text": "Réindexer les pensions de retraite sur l'inflation chaque année",
           "modelled": false,
           "source": {
-            "label": "debout-la-france.fr, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite"
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
           }
         },
         {
-          "text": "Pensions indexées sur l'inflation",
+          "text": "Rétablir la possibilité de cumul emploi-retraite entre 62 et 67 ans",
           "modelled": false,
           "source": {
-            "label": "Nicolas Dupont-Aignan, publication du 29/11/2026 reprise sur dupontaignan.fr : « le maintien de la retraite à 62 ans »",
-            "url": "https://www.dupontaignan.fr/",
-            "date": "2026-11-29"
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "text": "Placer 10 000 € par nouveau-né dans un fonds public bloqué jusqu'à la retraite : environ 400 € par mois et 100 000 € de capital à 60 ans (coût estimé 6 Md€ par an)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "text": "Maintenir l'âge minimum et la durée de cotisation au niveau de la réforme de 2010 (page non mise à jour depuis 2024)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Retraites »",
+            "url": "https://www.debout-la-france.fr/projet/retraites/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "text": "S'opposer à toute réduction des pensions de réversion",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Famille »",
+            "url": "https://www.debout-la-france.fr/projet/famille/",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "text": "Faciliter la validation de trimestres pour les conjointes d'artisans, commerçants et agriculteurs ayant travaillé dans l'entreprise familiale",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Retraites »",
+            "url": "https://www.debout-la-france.fr/projet/retraites/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "text": "Aligner les retraites agricoles sur le régime général pour atteindre au moins le minimum vieillesse",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Agriculture »",
+            "url": "https://www.debout-la-france.fr/projet/agriculture/",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "text": "Mieux prendre en compte la pénibilité et le handicap dans le public et le privé",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Retraites »",
+            "url": "https://www.debout-la-france.fr/projet/retraites/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "text": "Exiger au moins 10 ans de cotisations pour que les étrangers en situation régulière perçoivent l'ASPA",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Retraites »",
+            "url": "https://www.debout-la-france.fr/projet/retraites/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "text": "Assujettir aux cotisations françaises tous les travailleurs exerçant en France, dont les travailleurs détachés",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Retraites »",
+            "url": "https://www.debout-la-france.fr/projet/retraites/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "text": "Prendre en compte le temps d'aidant familial dans les droits à la retraite",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Dépendance et fin de vie »",
+            "url": "https://www.debout-la-france.fr/projet/dependance-fin-de-vie/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "text": "Créer une allocation minimum vieillesse pour les Français établis hors UE et faciliter le rachat de trimestres",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Français de l'étranger »",
+            "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "text": "Restituer les trimestres de retraite perdus par les soignants suspendus pendant la crise sanitaire",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Santé »",
+            "url": "https://www.debout-la-france.fr/projet/sante/",
+            "date": "2024-02-05"
           }
         }
       ]
@@ -2129,67 +2295,6 @@
       ],
       "computable": false,
       "notComputableReason": "La baisse de l'âge n'est pas chiffrée."
-    },
-    {
-      "id": "bouamrane",
-      "type": "candidate",
-      "label": "Karim Bouamrane",
-      "sortName": "Bouamrane",
-      "party": "Parti socialiste",
-      "updatedAt": "2026-12-03",
-      "params": {
-        "bareme": {
-          "status": "unspecified"
-        },
-        "legalAge": {
-          "value": "62y0m",
-          "source": {
-            "label": "Projet présidentiel du Parti socialiste, rapporté par LCP le 16/09/2026",
-            "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
-            "date": "2026-09-16"
-          }
-        },
-        "requiredQuarters": {
-          "value": 172,
-          "source": {
-            "label": "Projet présidentiel du Parti socialiste, rapporté par LCP le 16/09/2026",
-            "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
-            "date": "2026-09-16"
-          }
-        },
-        "startAgeRules": {
-          "status": "unspecified"
-        },
-        "earlyRetirement": {
-          "status": "unspecified"
-        },
-        "decotePerQuarter": {
-          "status": "unspecified"
-        },
-        "decoteMaxQuarters": {
-          "status": "unspecified"
-        },
-        "fullRateAge": {
-          "status": "unspecified"
-        },
-        "surcotePerQuarter": {
-          "status": "unspecified"
-        },
-        "minimumNetMonthly": {
-          "status": "unspecified"
-        }
-      },
-      "measures": [
-        {
-          "text": "Âge légal ramené à 62 ans, sans en faire un critère central ; 43 ans de cotisation, adaptables selon la pénibilité (projet présidentiel du PS ; Karim Bouamrane, membre du PS, se présente hors de la primaire remportée par R. Glucksmann)",
-          "modelled": true,
-          "source": {
-            "label": "Projet présidentiel du Parti socialiste, rapporté par LCP le 16/09/2026",
-            "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
-            "date": "2026-09-16"
-          }
-        }
-      ]
     },
     {
       "id": "labib",
@@ -2641,7 +2746,7 @@
       "label": "Sylvain Durif",
       "sortName": "Durif",
       "party": "Elvita",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2676,12 +2781,12 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 03/12/2026 (programme « Zéro Défaut » sans volet retraite)",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "Programme « Zéro Défaut », recensé par PresiTracker2027 et Polradar",
+            "url": "https://presitracker2027.fr/candidats/durif/themes/inst",
+            "date": "2026-09-15"
           }
         }
       ],
@@ -2694,7 +2799,7 @@
       "label": "Clara Egger",
       "sortName": "Egger",
       "party": "Solution démocratique",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2729,11 +2834,29 @@
       },
       "measures": [
         {
-          "text": "Programme publié le 05/11/2026 : le système de retraite « doit être revu pour devenir durable », réformes soumises à référendum, enquête sur les régimes spéciaux (hauts fonctionnaires, responsables politiques) ; aucun paramètre chiffré (âge, durée, décote ou minimum)",
+          "text": "Soumettre à référendum les principales réformes des retraites, après explication systématique",
           "modelled": false,
           "source": {
-            "label": "Solution démocratique, communiqué de présentation du programme, 05/11/2026",
-            "url": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
+            "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-05"
+          }
+        },
+        {
+          "text": "Lancer des études puis des consultations sur l'avenir démographique de la France",
+          "modelled": false,
+          "source": {
+            "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-05"
+          }
+        },
+        {
+          "text": "Faire réaliser une enquête publique sur les régimes spéciaux, notamment ceux des hauts fonctionnaires et responsables politiques",
+          "modelled": false,
+          "source": {
+            "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
             "date": "2026-11-05"
           }
         }

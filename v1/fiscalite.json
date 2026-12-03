@@ -576,72 +576,252 @@
       "measures": [
         {
           "theme": "REVENU",
-          "text": "Baisse de la CSG sur les salaires au 1er septembre 2027 : gain annoncé d'environ 86 € par mois au Smic et 100 € pour 2 000 € brut ; taux non précisé",
+          "text": "Baisser la CSG sur les salaires au 1er septembre 2027 : gain annoncé d'environ 86 €/mois au Smic et 100 €/mois pour 2 000 €",
           "modelled": false,
           "source": {
-            "label": "Entrevue, propos tenus sur franceinfo le 22/11/2026",
-            "url": "https://entrevue.fr/politique/presidentielle-2027-raphael-glucksmann-promet-jusqua-100-euros/",
-            "date": "2026-11-23"
-          }
-        },
-        {
-          "theme": "PATRIMOINE",
-          "text": "Droits de succession : taux marginal porté de 45 % à 50 % au-delà de 2 M€ (15 Md€ attendus), d'après Les Echos et LCP",
-          "modelled": false,
-          "source": {
-            "label": "Kohen Avocats, « Droits de succession : supprimer, baisser ou plafonner l'héritage ? », 27/11/2026",
-            "url": "https://kohenavocats.com/droits-de-succession-supprimer-baisser-plafonner-heritage-presidentielle-2027-candidats-constitution/",
-            "date": "2026-11-27"
-          }
-        },
-        {
-          "theme": "PATRIMOINE",
-          "text": "Contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€",
-          "modelled": true,
-          "source": {
-            "label": "AFP via Public Sénat, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-11-09"
+            "label": "Politique Matin, propos tenus sur franceinfo le 22/11/2026",
+            "url": "https://www.politiquematin.fr/raphael-glucksmann-franceinfo-csg-salaires-grands-heritages-2027",
+            "date": "2026-11-22"
           }
         },
         {
           "theme": "REVENU",
-          "text": "Baisse de la CSG sur les salaires pour rapprocher le net du brut",
+          "text": "Rendre la CSG progressive, sur le modèle du contre-budget socialiste, pour rapprocher le net du brut",
           "modelled": false,
           "source": {
-            "label": "LCP, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-10-09"
+            "label": "Public Sénat, « Présidentielle : que proposent les candidats pour augmenter les salaires ? »",
+            "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+            "date": "2026-10-30"
           }
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Taxation des hauts patrimoines et des très grands héritages",
+          "text": "Hausser les droits de succession sur le 1 % des plus gros héritages (au-delà de 2 M€) pour 15 Md€ affectés aux salaires nets",
           "modelled": false,
           "source": {
-            "label": "Sud Radio, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-10-04"
+            "label": "Upside, chiffres de l'équipe de campagne : « Glucksmann veut lever 15 milliards sur les gros héritages »",
+            "url": "https://www.upside24.com/articles/glucksmann-veut-lever-15-milliards-sur-les-gros-heritages-pour-baisser-la-csg-de-370207",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Porter le taux marginal des droits de succession de 45 % à 50 %",
+          "modelled": false,
+          "source": {
+            "label": "Le JDD, « Présidentielle : la bataille de l'héritage est relancée »",
+            "url": "https://www.lejdd.fr/economie/presidentielle-la-bataille-de-lheritage-est-relancee-184131",
+            "date": "2026-09-22"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Taxer au décès les plus-values latentes sur les actions jamais cédées",
+          "modelled": false,
+          "source": {
+            "label": "Upside, chiffres de l'équipe de campagne : « Glucksmann veut lever 15 milliards sur les gros héritages »",
+            "url": "https://www.upside24.com/articles/glucksmann-veut-lever-15-milliards-sur-les-gros-heritages-pour-baisser-la-csg-de-370207",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Réformer le pacte Dutreil pour cibler les transmissions effectives d'entreprises, hors PME de moins de 60 M€ de CA",
+          "modelled": false,
+          "source": {
+            "label": "Upside, chiffres de l'équipe de campagne : « Glucksmann veut lever 15 milliards sur les gros héritages »",
+            "url": "https://www.upside24.com/articles/glucksmann-veut-lever-15-milliards-sur-les-gros-heritages-pour-baisser-la-csg-de-370207",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Contribution exceptionnelle climat de 5 % sur les patrimoines de plus de 100 M€, une seule année (50 Md€ attendus), versée à un fonds climat",
+          "modelled": true,
+          "source": {
+            "label": "Public Sénat, « Raphaël Glucksmann met 200 milliards sur la table… »",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+            "date": "2026-11-09"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Effort fiscal ciblant les très hauts patrimoines ; rééquilibrer la taxation du travail, du capital, de l'héritage et des retraites",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Fiscalité progressive sur la vacance longue des logements",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
+            "date": "2026-12-03"
           }
         },
         {
           "theme": "SOCIETES",
-          "text": "Taxation des superprofits, taxe européenne sur les superprofits pétroliers et gaziers",
+          "text": "Défendre une taxe européenne sur les superprofits pétroliers et gaziers",
           "modelled": false,
           "source": {
-            "label": "AFP via Public Sénat, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
+            "label": "Livret de campagne « Révolution pour sortir des énergies fossiles : les premiers 100 jours » (glucks2027.fr)",
+            "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+            "date": "2026-11-09"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Mécanisme automatique de taxation des superprofits des multinationales et des profiteurs de guerre",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les niches et avantages fiscaux inefficaces, notamment ceux des grandes entreprises et des ultra-riches",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Plafonner le crédit d'impôt recherche des grands groupes et le recentrer sur PME, ETI industrielles et jeunes entreprises innovantes",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème education",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/education",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Augmenter la taxe sur les géants du numérique (taxe GAFAM)",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème institutions",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/institutions",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer une « taxe Amazon » sur les grandes plateformes de commerce en ligne",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Contribution solidaire sur les transferts sportifs au-delà d'un seuil européen",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème institutions",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/institutions",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Exonérer de charges le premier contrat dans le sport féminin et le parasport",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème institutions",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/institutions",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer l'exonération de taxe sur le carburant des vols intérieurs et hausser la taxe sur les billets d'avion dans les 100 jours",
+          "modelled": false,
+          "source": {
+            "label": "Livret de campagne « Révolution pour sortir des énergies fossiles : les premiers 100 jours » (glucks2027.fr)",
+            "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
             "date": "2026-11-09"
           }
         },
         {
           "theme": "CONSOMMATION",
-          "text": "Fin de l'exonération du kérosène sur les vols intérieurs ; hausse de la taxe sur les billets d'avion ; jets privés et yachts ciblés",
+          "text": "Supprimer les exonérations de TVA et de taxe sur le kérosène",
           "modelled": false,
           "source": {
-            "label": "AFP via Public Sénat, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème climat",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/climat",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer la consommation ostentatoire : jets privés, yachts et SUV",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème climat",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/climat",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer les camions étrangers circulant en France",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème climat",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/climat",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Moratoire sur les hausses de taxes sur l'électricité ; annuler la hausse de 2024",
+          "modelled": false,
+          "source": {
+            "label": "Livret de campagne « Révolution pour sortir des énergies fossiles : les premiers 100 jours » (glucks2027.fr)",
+            "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
             "date": "2026-11-09"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Renforcer la taxation des boissons trop sucrées",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème sante",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/sante",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer les niches fiscales polluantes",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème climat",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/climat",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Outre-mer : affecter une part de l'octroi de mer à l'investissement local, avec un seuil minimum",
+          "modelled": false,
+          "source": {
+            "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
+            "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
+            "date": "2026-12-03"
           }
         }
       ]
@@ -1454,17 +1634,7 @@
       "id": "kazib",
       "params": {},
       "notComputable": {},
-      "measures": [
-        {
-          "theme": "SOCIETES",
-          "text": "Suppression des aides publiques aux grandes entreprises",
-          "modelled": false,
-          "source": {
-            "label": "anasse2027.fr, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
-          }
-        }
-      ]
+      "measures": []
     },
     {
       "id": "dupont-aignan",
@@ -1591,16 +1761,6 @@
           }
         },
         {
-          "theme": "PATRIMOINE",
-          "text": "Impôt sur les très grandes fortunes, hors résidence principale, sans taux publié ; donations exonérées relevées de 100 000 €",
-          "modelled": false,
-          "source": {
-            "label": "Projet économie et travail, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-10-10"
-          }
-        },
-        {
           "theme": "SOCIETES",
           "text": "Impôt sur les sociétés divisé par deux sur les bénéfices réinvestis",
           "modelled": true,
@@ -1611,23 +1771,443 @@
           }
         },
         {
-          "theme": "SOCIETES",
-          "text": "Multinationales imposées au prorata de leur chiffre d'affaires en France ; taxe sur les données personnelles",
+          "theme": "REVENU",
+          "text": "Défiscaliser et exonérer de cotisations salariales jusqu'à 300 heures supplémentaires par an au-delà de 1 607 heures",
           "modelled": false,
           "source": {
-            "label": "Projet économie et travail, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-10-10"
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Financer la hausse du Smic à 1 600 € net par une baisse dégressive des cotisations salariales",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Ramener le quotient familial et les prestations familiales à leur niveau de 2012 ; allègements pour les ménages de 9 Md€ puis 12,5 Md€ en fin de mandat",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, « Programme et plan de financement économique » (PDF, mis en ligne en novembre 2026, date exacte non indiquée)",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Accorder une part fiscale entière aux foyers ayant un enfant handicapé dès le premier enfant",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Famille »",
+            "url": "https://www.debout-la-france.fr/projet/famille/",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Rétablir la demi-part fiscale des veuves",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Retraites »",
+            "url": "https://www.debout-la-france.fr/projet/retraites/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Rétablir l'exonération d'impôt sur le revenu de la majoration de pension pour trois enfants ou plus",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Famille »",
+            "url": "https://www.debout-la-france.fr/projet/famille/",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer de cotisations sociales les jobs étudiants",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Enseignement supérieur »",
+            "url": "https://www.debout-la-france.fr/projet/enseignement-superieur/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Supprimer la CSG et la CRDS sur les revenus de source française des Français résidant hors de l'UE",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Français de l'étranger »",
+            "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Supprimer les droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Relever de 100 000 € l'abattement sur les donations par enfant ou petit-enfant et ramener le délai de rappel de 15 à 10 ans",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Logement »",
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Doubler les plafonds d'exonération des donations ; donations grands-parents-petits-enfants exonérées jusqu'à 62 000 € (31 000 €)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Porter l'exonération des titres d'entreprise transmis (pacte Dutreil) de 75 % à 90 %",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Revaloriser l'abattement en ligne directe (100 000 € par enfant) et l'indexer sur l'inflation ; rétablir la réduction pour les héritiers de familles nombreuses",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Famille »",
+            "url": "https://www.debout-la-france.fr/projet/famille/",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer les plus-values immobilières (IR et prélèvements sociaux) après 10 ans de détention (22 ans aujourd'hui pour l'IR)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Logement »",
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Supprimer les droits de mutation pour les primo-accédants (coût estimé 3 Md€ par an)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, « Programme et plan de financement économique » (PDF, mis en ligne en novembre 2026, date exacte non indiquée)",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Rétablir un dispositif fiscal de type Pinel pour le logement neuf",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Logement »",
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Permettre de passer à tout moment du micro-foncier au régime réel ; aligner l'abattement des meublés de tourisme sur la location classique",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Logement »",
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer temporairement de taxe foncière, avec compensation de l'État, les familles nombreuses après l'achat de leur résidence principale",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Famille »",
+            "url": "https://www.debout-la-france.fr/projet/famille/",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Créer une déduction fiscale de 66 % plafonnée à 7 500 € pour les dons aux communes de moins de 1 000 habitants pour leur patrimoine",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Culture et patrimoine »",
+            "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+            "date": "2026-11-13"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Pérenniser le dispositif Malraux et supprimer son plafond de déduction",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Culture et patrimoine »",
+            "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+            "date": "2026-11-13"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Rétablir un impôt sur la fortune excluant la résidence principale, avec déduction de 100 % des investissements dans l'ESS et les PME innovantes (pages non actualisées depuis 2024)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Sport et Associations »",
+            "url": "https://www.debout-la-france.fr/projet/sport-associations/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Supprimer la surtaxe de taxe d'habitation (1,5 %) et la majoration en zone tendue sur le logement en France des Français de l'étranger",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Français de l'étranger »",
+            "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+            "date": "2026-11-26"
           }
         },
         {
           "theme": "CONSOMMATION",
-          "text": "TVA supprimée sur 50 produits",
+          "text": "Appliquer une TVA à 0 % sur 50 produits de première nécessité (coût estimé 3,5 Md€ par an)",
           "modelled": false,
           "source": {
-            "label": "Projet économie et travail, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-10-10"
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser le carburant de 40 centimes par litre : suppression des CEE (17 c), de la TVA sur l'accise (13 c) et plafonnement des marges de raffinage (10 c)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Produire en France »",
+            "url": "https://www.debout-la-france.fr/projet/produire-en-france/",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser la TVA sur les travaux d'adaptation des logements des personnes âgées",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Logement »",
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer la TVA sur les frais vétérinaires",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Bien-être animal »",
+            "url": "https://www.debout-la-france.fr/projet/bien-etre-animal/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Maintenir les avantages fiscaux du gazole non routier pour les agriculteurs",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Agriculture »",
+            "url": "https://www.debout-la-france.fr/projet/agriculture/",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Étendre la TICPE au transport maritime",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Environnement et Énergie »",
+            "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+            "date": "2025-10-29"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Réformer l'octroi de mer en le remplaçant par la TVA sur les importations non concurrentes, reversée aux collectivités",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Outre-mer »",
+            "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+            "date": "2026-11-02"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Taxer les bénéfices des multinationales au prorata de leur chiffre d'affaires en France (10 Md€), créer une taxe sur les données personnelles (5 Md€/an) et une taxe anti-dumping (5 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Baisser le taux d'IS de 1 point par tranche de 5 % d'actionnariat salarié supplémentaire, dans la limite de 10 points",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Exonérer de forfait social les sommes versées au titre de la participation (coût 1 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Accorder un crédit d'impôt production aux entreprises qui réinvestissent leurs bénéfices en France",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Produire en France »",
+            "url": "https://www.debout-la-france.fr/projet/produire-en-france/",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Exonérer de cotisations patronales un premier CDI de moins de 26 ans (3 mois) et l'embauche de chômeurs de longue durée (2 ans)",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Économie et finances »",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Exonérer de cotisations patronales pendant deux ans l'embauche d'une personne avec un taux d'incapacité supérieur à 50 %",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Handicap »",
+            "url": "https://www.debout-la-france.fr/projet/handicap/",
+            "date": "2026-10-08"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les cotisations sociales agricoles, compensées par une taxe sur la grande distribution",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Agriculture »",
+            "url": "https://www.debout-la-france.fr/projet/agriculture/",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Augmenter la TASCOM sur les grandes surfaces au profit des départements et du commerce rural",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Équilibre du territoire »",
+            "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+            "date": "2026-02-16"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Imposer la domiciliation fiscale et la facturation en France aux géants du numérique",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Intelligence artificielle »",
+            "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+            "date": "2026-11-25"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer la taxe sur les véhicules de société produits en France",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Automobilistes et Motards »",
+            "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+            "date": "2026-10-15"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Réduire les cotisations patronales des entreprises labellisées « F-H » respectant l'égalité salariale",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Combat pour les femmes »",
+            "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+            "date": "2026-02-16"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les cotisations patronales sur les emplois à domicile",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Sport et Associations »",
+            "url": "https://www.debout-la-france.fr/projet/sport-associations/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Porter la réduction d'impôt pour mécénat en faveur de l'AEFE à 80 % du don, plafonnée à 1 % du chiffre d'affaires",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Français de l'étranger »",
+            "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Réduire les cotisations Urssaf des médecins s'installant dans les déserts médicaux",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Santé »",
+            "url": "https://www.debout-la-france.fr/projet/sante/",
+            "date": "2024-02-05"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Baisser les impôts de production (3,2 % du PIB), pour environ 5 Md€ par an",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, « Programme et plan de financement économique » (PDF, mis en ligne en novembre 2026, date exacte non indiquée)",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-12-03"
           }
         }
       ]
@@ -1744,23 +2324,6 @@
             "label": "Projet pour la France 2026-2027, recensé par PresiTracker2027",
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-09-15"
-          }
-        }
-      ]
-    },
-    {
-      "id": "bouamrane",
-      "params": {},
-      "notComputable": {},
-      "measures": [
-        {
-          "theme": "SOCIETES",
-          "text": "Aides aux entreprises conditionnées au paiement de leurs impôts en France",
-          "modelled": false,
-          "source": {
-            "label": "Oumma, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-07-02"
           }
         }
       ]
