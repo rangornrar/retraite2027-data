@@ -1067,7 +1067,7 @@
       "label": "David Lisnard",
       "sortName": "Lisnard",
       "party": "Nouvelle Énergie",
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1075,8 +1075,9 @@
         "legalAge": {
           "value": "65y0m",
           "source": {
-            "label": "Programme Nouvelle Énergie, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/candidats/lisnard/programme/retraite"
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         },
         "requiredQuarters": {
@@ -1106,49 +1107,151 @@
       },
       "measures": [
         {
-          "text": "Fixer l'âge légal de départ à 65 ans",
+          "text": "Porter l'âge légal de départ à 65 ans, préalable à la réforme d'ensemble",
           "modelled": true,
           "source": {
-            "label": "Programme Nouvelle Énergie, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/candidats/lisnard/programme/retraite"
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         },
         {
-          "text": "Socle universel par répartition garantissant un minimum vieillesse de 1 000 € par mois",
+          "text": "Maintenir un socle de pension par répartition versé sans condition à tous dès 65 ans",
           "modelled": false,
           "source": {
-            "label": "Programme Nouvelle Énergie, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/candidats/lisnard/programme/retraite"
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         },
         {
-          "text": "Faire évoluer les autres régimes vers la capitalisation",
+          "text": "Garantir un minimum vieillesse de 1 000 € par mois",
           "modelled": false,
           "source": {
-            "label": "Programme Nouvelle Énergie, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/candidats/lisnard/programme/retraite"
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         },
         {
-          "text": "Capitalisation développée progressivement, jusqu'à environ 40 % du financement des pensions",
+          "text": "Faire évoluer tous les autres régimes vers la capitalisation, financée par les cotisations obligatoires salariés et employeurs",
           "modelled": false,
           "source": {
-            "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
-            "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
-            "date": "2026-11-19"
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         },
         {
-          "text": "Désindexation des pensions supérieures à 2 000 € par mois ; capitalisation collective obligatoire visant un tiers des pensions (FAQ du parti)",
+          "text": "Atteindre en environ 8 tranches 116 Md€ capitalisés, soit environ 40 % du total des retraites",
           "modelled": false,
           "source": {
-            "label": "L'Essentiel de l'éco, « Moins d'État, plus de salaire : la promesse Lisnard », 15/11/2026",
-            "url": "https://lessentieldeleco.fr/9412-david-lisnard-un-programme-de-rupture-pour-la-droite/",
-            "date": "2026-11-15"
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         },
         {
-          "text": "Cet article écrit que le candidat « ne fixe pas de nouvel âge légal » et refuse de revenir sur la réforme de 2023, alors que le programme en ligne qualifie l'âge légal de 65 ans d'« impératif national urgent » : l'app garde 65 ans, la source primaire",
+          "text": "Affecter 3 points de cotisation à la capitalisation et 24 points à la répartition (sur 27-28)",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, FAQ « Quel âge de départ à la retraite David Lisnard défend-il ? » (BFMTV-Le Figaro, 22/11/2026) »",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "text": "Affecter un point de PIB par an à la capitalisation pour financer la transition (besoin estimé à 30 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Économie Matin, « Retraites : David Lisnard veut consacrer trois points de cotisation à la capitalisation » (Grand oral BFMTV-Le Figaro)",
+            "url": "https://www.economiematin.fr/david-lisnard-retraites-capitalisation-65-ans-bfmtv",
+            "date": "2026-11-22"
+          }
+        },
+        {
+          "text": "Laisser chacun choisir son dispositif individuel, une part des fonds étant investie dans les entreprises françaises",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Permettre de débloquer une partie de l'épargne retraite pour acheter sa résidence principale",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Créer une Agence centrale publique de retraite remplaçant tous les organismes existants",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Mener une dernière réforme paramétrique relevant l'âge de départ avant l'introduction de la capitalisation",
+          "modelled": false,
+          "source": {
+            "label": "Économie Matin, « Retraites : David Lisnard veut consacrer trois points de cotisation à la capitalisation » (Grand oral BFMTV-Le Figaro)",
+            "url": "https://www.economiematin.fr/david-lisnard-retraites-capitalisation-65-ans-bfmtv",
+            "date": "2026-11-22"
+          }
+        },
+        {
+          "text": "Ne plus indexer les pensions d'au moins 2 000 € par mois pour financer la transition",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, FAQ « David Lisnard est-il favorable à la retraite par capitalisation ? » (entretien au Crayon, 11/10/2026) »",
+            "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-est-il-favorable-a-la-retraite-par-capitalisation/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "text": "Revaloriser sous l'inflation certaines pensions au-delà de 2 200 € par mois si les comptes restent déséquilibrés",
+          "modelled": false,
+          "source": {
+            "label": "Économie Matin, « Retraites : David Lisnard veut consacrer trois points de cotisation à la capitalisation » (Grand oral BFMTV-Le Figaro)",
+            "url": "https://www.economiematin.fr/david-lisnard-retraites-capitalisation-65-ans-bfmtv",
+            "date": "2026-11-22"
+          }
+        },
+        {
+          "text": "Revaloriser les petites pensions",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Supprimer le certificat annuel de non-remariage pour les pensions de réversion",
+          "modelled": false,
+          "source": {
+            "label": "votons-2027.fr, thème Retraite (agrégateur citant le Livre noir de Nouvelle Énergie, non daté)",
+            "url": "https://votons-2027.fr/candidats/lisnard/programme/retraite",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Rétablir l'exonération de cotisations sociales des soignants libéraux en cumul emploi-retraite",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, Livret Santé (PDF, 2026, non daté précisément)",
+            "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Le 15/11/2026, un article écrit que le candidat « ne fixe pas de nouvel âge légal » ; le programme en ligne retient 65 ans : l'app garde 65 ans, la source primaire",
           "modelled": false,
           "source": {
             "label": "L'Essentiel de l'éco, « Moins d'État, plus de salaire : la promesse Lisnard », 15/11/2026",
@@ -2302,7 +2405,7 @@
       "label": "Selma Labib",
       "sortName": "Labib",
       "party": "NPA-Révolutionnaires",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2337,17 +2440,44 @@
       },
       "measures": [
         {
-          "text": "Hausse de 400 € par mois des salaires et des pensions pour tous",
+          "text": "Augmenter toutes les pensions de 400 € par mois",
           "modelled": false,
           "source": {
-            "label": "npa-revolutionnaires.org, Fête de l'Humanité 2026, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite",
-            "date": "2026-09"
+            "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-15"
+          }
+        },
+        {
+          "text": "Refuser la retraite à 67 ans et le report de l'âge de départ",
+          "modelled": false,
+          "source": {
+            "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-15"
+          }
+        },
+        {
+          "text": "Refuser la retraite par capitalisation",
+          "modelled": false,
+          "source": {
+            "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-15"
+          }
+        },
+        {
+          "text": "Refuser la baisse ou la suppression des cotisations sociales qui financent les retraites",
+          "modelled": false,
+          "source": {
+            "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-15"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "Pas d'âge ni de durée chiffrés."
+      "notComputableReason": "Pas d'âge, de durée ni de minimum chiffrés."
     },
     {
       "id": "asselineau",
@@ -2870,7 +3000,7 @@
       "label": "Francis Lalanne",
       "sortName": "Lalanne",
       "party": "Sans étiquette",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2905,12 +3035,12 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Aucune proposition sur les retraites trouvée au 03/12/2026",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "« Le Projet 2027 » (9 « étoiles »), site de campagne dieudolalanne2027.com (page non datée ; même contenu présenté au meeting du 22 août 2026, compte rendu publ",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-08-27"
           }
         }
       ],
@@ -2923,7 +3053,7 @@
       "label": "Mira Markovic",
       "sortName": "Markovic",
       "party": "Parti animaliste",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2958,12 +3088,12 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Aucune proposition sur les retraites trouvée au 03/12/2026",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "Pas de programme présidentiel 2027 publié : page de campagne Mira Markovic 2027 et priorités du communiqué du 2 octobre 2026 ; le parti affiche par ailleurs son",
+            "url": "https://parti-animaliste.fr/mira-markovic-2027",
+            "date": "2026-10-02"
           }
         }
       ],
@@ -2976,7 +3106,7 @@
       "label": "Benoît Mathieu",
       "sortName": "Mathieu",
       "party": "Sans étiquette",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3011,12 +3141,12 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Aucune proposition sur les retraites trouvée au 03/12/2026",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "« Le programme », site de campagne benoitmathieu2027.fr (non daté) — programme exclusivement institutionnel (refonte constitutionnelle par tirage au sort) ; le ",
+            "url": "https://benoitmathieu2027.fr/programme",
+            "date": "2026-12-03"
           }
         }
       ],

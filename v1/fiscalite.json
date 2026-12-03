@@ -963,8 +963,9 @@
             "cap": null
           },
           "source": {
-            "label": "Programme « L'ambition française », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         },
         "corporateTax": {
@@ -975,9 +976,9 @@
             "reducedMaxTurnover": 10000000
           },
           "source": {
-            "label": "Programme de David Lisnard (L'Hémicycle)",
-            "url": "https://lhemicycle.com/candidat/david-lisnard/",
-            "date": "2026-11-21"
+            "label": "Nouvelle Énergie, FAQ « Quel candidat veut baisser les impôts ? » (cite une tribune au JDD du 9/11/2024)",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-baisser-les-impots/",
+            "date": "2026-11-27"
           }
         },
         "c3s": {
@@ -1054,8 +1055,9 @@
           "text": "Déplafonnement du quotient familial",
           "modelled": true,
           "source": {
-            "label": "Programme « L'ambition française », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         },
         {
@@ -1063,19 +1065,19 @@
           "text": "Baisser la CSG des actifs au niveau de celle des retraités (taux cités : 9,2 % et 6,6 %)",
           "modelled": false,
           "source": {
-            "label": "Discours de La Gagne, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-08"
+            "label": "Nouvelle Énergie, FAQ « Quel candidat veut que le travail paie plus que l'assistanat ? »",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-que-le-travail-paie-plus-que-l-assistanat/",
+            "date": "2026-10-16"
           }
         },
         {
           "theme": "SOCIETES",
-          "text": "Impôt sur les sociétés à 20 %",
+          "text": "Abaisser l'impôt sur les sociétés de 25 % à 20 %, avec une part de 0 à 5 points modulable par les collectivités ; l'app applique 20 %",
           "modelled": true,
           "source": {
-            "label": "Programme de David Lisnard (L'Hémicycle)",
-            "url": "https://lhemicycle.com/candidat/david-lisnard/",
-            "date": "2026-11-21"
+            "label": "Nouvelle Énergie, FAQ « Quel candidat veut baisser les impôts ? » (cite une tribune au JDD du 9/11/2024)",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-baisser-les-impots/",
+            "date": "2026-11-27"
           }
         },
         {
@@ -1116,6 +1118,236 @@
             "label": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 veut supprimer les droits de succession ? » (reprend un message de David Lisnard du 10/11/2026), mis à jour le 27/11/2026",
             "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/",
             "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Baisser les cotisations patronales et salariales de 120 Md€ (60 % des économies), soit environ 250 € net par mois pour un revenu médian de 2 500 €",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, FAQ « Que propose David Lisnard pour le pouvoir d'achat ? » (meetings Saint-Raphaël 3/07, Benfeld 25/09/2026)",
+            "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-pour-le-pouvoir-d-achat/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Plafonner à 22 % la taxation des revenus du capital, avec engagement de stabilité",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, « Pépites françaises, carcans français : David Lisnard veut libérer l'innovation »",
+            "url": "https://www.unenouvelleenergie.fr/pepites-francaises-carcans-francais-david-lisnard-veut-liberer-linnovation/",
+            "date": "2026-05-29"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Instaurer une flat tax de 25 % sur les revenus du capital, loyers compris, avec option pour le barème",
+          "modelled": false,
+          "source": {
+            "label": "SeLoger Edito, « Présidentielles : focus sur les propositions de David Lisnard pour le logement » (reprend un entretien au Figaro)",
+            "url": "https://edito.seloger.com/actualites/presidentielles/presidentielles-focus-propositions-de-david-lisnard-logement-article",
+            "date": "2026-11-19"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer de cotisations patronales les particuliers employeurs au niveau du Smic",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Instaurer des charges patronales négatives pour l'embauche d'allocataires du RSA depuis plus de 2 ans",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer d'impôt les heures supplémentaires des soignants et réduire les prélèvements sociaux des médecins libéraux leurs 5 premières années",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, Livret Santé (PDF, 2026, non daté précisément)",
+            "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Relever de 3,91 € à 50 € d'intérêts le seuil de déclaration IFU",
+          "modelled": false,
+          "source": {
+            "label": "votons-2027.fr, thème Économie (agrégateur citant le Livre noir de la bureaucratie de Nouvelle Énergie, non daté)",
+            "url": "https://votons-2027.fr/candidats/lisnard/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Élargir l'amortissement fiscal des bailleurs et leur ouvrir une option pour la TVA",
+          "modelled": false,
+          "source": {
+            "label": "SeLoger Edito, « Présidentielles : focus sur les propositions de David Lisnard pour le logement » (reprend un entretien au Figaro)",
+            "url": "https://edito.seloger.com/actualites/presidentielles/presidentielles-focus-propositions-de-david-lisnard-logement-article",
+            "date": "2026-11-19"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Supprimer l'IFI et le remplacer par une taxe foncière fondée sur des valeurs de marché actualisées",
+          "modelled": false,
+          "source": {
+            "label": "votons-2027.fr, thème Économie (agrégateur citant le Livre noir de la bureaucratie de Nouvelle Énergie, non daté)",
+            "url": "https://votons-2027.fr/candidats/lisnard/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Imposer l'usufruitier sur la valeur de l'usufruit",
+          "modelled": false,
+          "source": {
+            "label": "votons-2027.fr, thème Économie (agrégateur citant le Livre noir de la bureaucratie de Nouvelle Énergie, non daté)",
+            "url": "https://votons-2027.fr/candidats/lisnard/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer automatiquement de taxe sur les logements vacants pendant des travaux autorisés",
+          "modelled": false,
+          "source": {
+            "label": "votons-2027.fr, thème Économie (agrégateur citant le Livre noir de la bureaucratie de Nouvelle Énergie, non daté)",
+            "url": "https://votons-2027.fr/candidats/lisnard/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer de plus-values la cession de patientèle en zone sous-dense",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, Livret Santé (PDF, 2026, non daté précisément)",
+            "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Exonérer les entreprises nouvelles de CFE et de cotisations Urssaf 12 mois, puis cotisations sur revenus réels sans assiette minimale avant la 3e année",
+          "modelled": false,
+          "source": {
+            "label": "votons-2027.fr, thème Économie (agrégateur citant le Livre noir de la bureaucratie de Nouvelle Énergie, non daté)",
+            "url": "https://votons-2027.fr/candidats/lisnard/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Exonérer de plus-values les cessions à des structures de reprise par les salariés",
+          "modelled": false,
+          "source": {
+            "label": "votons-2027.fr, thème Économie (agrégateur citant le Livre noir de la bureaucratie de Nouvelle Énergie, non daté)",
+            "url": "https://votons-2027.fr/candidats/lisnard/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Transférer vers la valeur ajoutée les charges fiscales et sociales non contributives des exploitations agricoles",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, Les Carnets 2026 : Agriculture (PDF, non daté précisément)",
+            "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Baisser les impôts de production de 40 Md€, en commençant par la C3S",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, FAQ « Que ferait David Lisnard des 200 milliards d'économies ? »",
+            "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Supprimer les impôts de production agricoles",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, Les Carnets 2026 : Agriculture (PDF, non daté précisément)",
+            "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Exonérer de CFE les médecins libéraux installés en zone sous-dense",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, Livret Santé (PDF, 2026, non daté précisément)",
+            "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Étudier un partage local/national de l'IS dans le cadre de la réforme de la fiscalité locale",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser de façon ciblée et temporaire les surtaxes sur les carburants (secteurs exposés)",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, FAQ « Quel candidat veut faire baisser le prix du carburant ? »",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
+            "date": "2026-10-16"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Créer une taxe forfaitaire par livraison à domicile du e-commerce, finançant un abattement de fiscalité locale des commerces",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, FAQ « Quel candidat défend les commerçants et les artisans ? »",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-commercants-et-les-artisans/",
+            "date": "2026-10-16"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer la pollution selon le principe pollueur-payeur à prélèvement total constant, avec redistribution",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Générer un renouveau civique » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Étudier une TVA « compétitivité/relocalisation » compensée par une baisse des charges (question ouverte)",
+          "modelled": false,
+          "source": {
+            "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-03"
           }
         }
       ]
@@ -2332,17 +2564,37 @@
       "id": "labib",
       "params": {},
       "notComputable": {
-        "PATRIMOINE": "Prélèvements sur les milliardaires non chiffrés"
+        "PATRIMOINE": "Prélèvements sur les actionnaires et les milliardaires non chiffrés"
       },
       "measures": [
         {
-          "theme": "PATRIMOINE",
-          "text": "Mesures sociales financées par des prélèvements sur actionnaires et milliardaires",
+          "theme": "REVENU",
+          "text": "Refuser la baisse ou la suppression des cotisations sociales et augmenter le brut et le super-brut avec les salaires",
           "modelled": false,
           "source": {
-            "label": "Fête de l'Humanité, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-09-12"
+            "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-15"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Faire payer en premier les actionnaires et les milliardaires pour financer les mesures sociales ; taxe Zucman de 2 % jugée insuffisante",
+          "modelled": false,
+          "source": {
+            "label": "NPA-R, « Intervention de Selma Labib au meeting du 28 novembre » (texte et vidéo)",
+            "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Refuser la suppression de la contribution sur les bénéfices des grands groupes",
+          "modelled": false,
+          "source": {
+            "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-15"
           }
         }
       ]
@@ -2838,13 +3090,135 @@
       "id": "lalanne",
       "params": {},
       "notComputable": {},
-      "measures": []
+      "measures": [
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser fortement les taxes sur les carburants",
+          "modelled": false,
+          "source": {
+            "label": "Le Projet 2027, site de campagne Dieudo Lalanne 2027 (non daté)",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Baisser fortement les impôts (impôts visés non précisés)",
+          "modelled": false,
+          "source": {
+            "label": "Le Projet 2027, site de campagne Dieudo Lalanne 2027 (non daté)",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Baisser fortement les charges des TPE/PME et des artisans",
+          "modelled": false,
+          "source": {
+            "label": "Le Projet 2027, site de campagne Dieudo Lalanne 2027 (non daté)",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-12-03"
+          }
+        }
+      ]
     },
     {
       "id": "markovic",
       "params": {},
       "notComputable": {},
-      "measures": []
+      "measures": [
+        {
+          "theme": "CONSOMMATION",
+          "text": "Moduler la TVA selon l'origine des produits : 0 % sur les produits végétaux, 20 % sur les produits alimentaires d'origine animale, 30 % sur les produits animaux non alimentaires",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Appliquer une TVA majorée aux produits d'origine animale à fort impact écologique et aux produits hors UE",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Instaurer une TVA à 0 % sur les produits 100 % recyclés et fabriqués en France",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer les produits importés issus de l'élevage intensif ou industriel à un taux intégrant leurs externalités négatives",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Exonérer de charges pendant 2 ans les entreprises innovantes dans les alternatives végétales",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Prendre en compte les animaux identifiés dans le quotient familial, avec un plafond par foyer",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Créer un crédit d'impôt pour le bénévolat associatif en protection animale",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Créer un crédit d'impôt pour l'adaptation des clôtures au passage de la faune",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer de droits de mutation les legs aux associations de protection animale",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        }
+      ]
     },
     {
       "id": "mathieu",
