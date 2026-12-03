@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-02",
+  "publishedAt": "2026-12-03",
   "constants": {
     "pass": 48060,
     "pointPurchase": 20.1877,
@@ -1562,85 +1562,6 @@
       ]
     },
     {
-      "id": "ruffin",
-      "type": "candidate",
-      "label": "François Ruffin",
-      "sortName": "Ruffin",
-      "party": "Debout !",
-      "subtitle": "Candidature retirée le 21/11/2026",
-      "updatedAt": "2026-11-22",
-      "params": {
-        "bareme": {
-          "status": "unspecified"
-        },
-        "legalAge": {
-          "value": "60y0m",
-          "source": {
-            "label": "CNews, 03/10/2026, cité par Selectra",
-            "url": "https://selectra.info/finance/actualites/marche/age-depart-retraite-propositions-candidats",
-            "date": "2026-10-03"
-          }
-        },
-        "requiredQuarters": {
-          "value": 160,
-          "source": {
-            "label": "CNews, 03/10/2026, cité par Selectra",
-            "url": "https://selectra.info/finance/actualites/marche/age-depart-retraite-propositions-candidats",
-            "date": "2026-10-03"
-          }
-        },
-        "startAgeRules": {
-          "status": "unspecified"
-        },
-        "decotePerQuarter": {
-          "status": "unspecified"
-        },
-        "decoteMaxQuarters": {
-          "status": "unspecified"
-        },
-        "fullRateAge": {
-          "status": "unspecified"
-        },
-        "surcotePerQuarter": {
-          "status": "unspecified"
-        },
-        "minimumNetMonthly": {
-          "status": "unspecified"
-        },
-        "earlyRetirement": {
-          "status": "unspecified"
-        }
-      },
-      "measures": [
-        {
-          "text": "Candidature retirée le 21/11/2026 (communiqué), sans soutien à un autre candidat ; propositions conservées pour mémoire",
-          "modelled": false,
-          "source": {
-            "label": "LCP (AFP), 21/11/2026",
-            "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
-            "date": "2026-11-21"
-          }
-        },
-        {
-          "text": "Retraite à 60 ans avec 40 annuités",
-          "modelled": true,
-          "source": {
-            "label": "CNews, 03/10/2026, cité par Selectra",
-            "url": "https://selectra.info/finance/actualites/marche/age-depart-retraite-propositions-candidats",
-            "date": "2026-10-03"
-          }
-        },
-        {
-          "text": "Statut de « travailleurs essentiels » avec départ anticipé ; un trimestre en plus par quatre trimestres en métier pénible",
-          "modelled": false,
-          "source": {
-            "label": "Site de campagne de François Ruffin (votons-2027.fr)",
-            "url": "https://votons-2027.fr/themes/retraite"
-          }
-        }
-      ]
-    },
-    {
       "id": "tondelier",
       "type": "candidate",
       "label": "Marine Tondelier",
@@ -1966,7 +1887,7 @@
       "label": "Xavier Bertrand",
       "sortName": "Bertrand",
       "party": "Nous France",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2001,17 +1922,62 @@
       },
       "measures": [
         {
-          "text": "Reculer l'âge légal, sans chiffre précisé",
+          "text": "Reculer l'âge légal de départ en raison de l'allongement de l'espérance de vie, sans âge chiffré",
           "modelled": false,
           "source": {
-            "label": "nousfrance.fr, août 2026, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite",
-            "date": "2026-08"
+            "label": "« Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne » (L'Opinion, repris sur nousfrance.fr)",
+            "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+            "date": "2026-08-19"
+          }
+        },
+        {
+          "text": "Permettre un départ avant l'âge légal avec application d'une décote",
+          "modelled": false,
+          "source": {
+            "label": "« Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne » (L'Opinion, repris sur nousfrance.fr)",
+            "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+            "date": "2026-08-19"
+          }
+        },
+        {
+          "text": "Abaisser l'âge d'annulation de la décote pour les femmes, sans âge chiffré",
+          "modelled": false,
+          "source": {
+            "label": "« Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne » (L'Opinion, repris sur nousfrance.fr)",
+            "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+            "date": "2026-08-19"
+          }
+        },
+        {
+          "text": "Ajouter au système un étage obligatoire de retraite par capitalisation",
+          "modelled": false,
+          "source": {
+            "label": "« Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne » (L'Opinion, repris sur nousfrance.fr)",
+            "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+            "date": "2026-08-19"
+          }
+        },
+        {
+          "text": "Confier la gestion du régime de base aux partenaires sociaux",
+          "modelled": false,
+          "source": {
+            "label": "« Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne » (L'Opinion, repris sur nousfrance.fr)",
+            "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+            "date": "2026-08-19"
+          }
+        },
+        {
+          "text": "Refuser la désindexation des pensions",
+          "modelled": false,
+          "source": {
+            "label": "« Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne » (L'Opinion, repris sur nousfrance.fr)",
+            "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+            "date": "2026-08-19"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "Le recul de l'âge légal n'est pas chiffré."
+      "notComputableReason": "Le recul de l'âge légal et la décote anticipée ne sont pas chiffrés."
     },
     {
       "id": "cazeneuve",
@@ -2019,7 +1985,7 @@
       "label": "Bernard Cazeneuve",
       "sortName": "Cazeneuve",
       "party": "La Convention",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2054,26 +2020,62 @@
       },
       "measures": [
         {
-          "text": "Privilégier une règle de durée de cotisation plutôt qu'un relèvement de l'âge légal, en renégociant la trajectoire de 2014",
+          "text": "Privilégier l'allongement de la durée de cotisation plutôt que le recul de l'âge légal, en renégociant la trajectoire de la réforme de 2014",
           "modelled": false,
           "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, 15/07/2026",
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
             "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
             "date": "2026-07-15"
           }
         },
         {
-          "text": "Rétablir les critères de pénibilité ; cohérence des règles de carrière longue ; corriger les pensions des carrières interrompues",
+          "text": "Rétablir les critères de pénibilité (postures, charges, vibrations, risques chimiques) ouvrant droit à un départ anticipé",
           "modelled": false,
           "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, 15/07/2026",
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
             "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
             "date": "2026-07-15"
+          }
+        },
+        {
+          "text": "Rendre sa cohérence au dispositif carrières longues : départ plus tôt pour ceux entrés au travail à 16 ou 18 ans",
+          "modelled": false,
+          "source": {
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
+            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "text": "Corriger les pensions des femmes pénalisées par des carrières interrompues",
+          "modelled": false,
+          "source": {
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
+            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "text": "Développer la retraite progressive et laisser la liberté de travailler plus longtemps à qui le souhaite",
+          "modelled": false,
+          "source": {
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
+            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "text": "Maintenir le système par répartition et négocier la réforme avec les partenaires sociaux, via une grande conférence sociale",
+          "modelled": false,
+          "source": {
+            "label": "Grand entretien. Bernard Cazeneuve : « La France n'a pas besoin de rompre, elle a besoin de renouer » (Destimed)",
+            "url": "https://www.destimed.fr/grand-entretien-bernard-cazeneuve-la-seule-urgence-aujourdhui-est-dempecher-la-victoire-du-rassemblement-national/",
+            "date": "2026-07-20"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "Ni âge ni durée chiffrés."
+      "notComputableReason": "Ni âge ni durée de cotisation chiffrés."
     },
     {
       "id": "philippot",
@@ -2134,7 +2136,7 @@
       "label": "Karim Bouamrane",
       "sortName": "Bouamrane",
       "party": "Parti socialiste",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2179,7 +2181,7 @@
       },
       "measures": [
         {
-          "text": "Âge légal ramené à 62 ans, sans en faire un critère central ; 43 ans de cotisation, adaptables selon la pénibilité (projet du PS, dont il est le candidat)",
+          "text": "Âge légal ramené à 62 ans, sans en faire un critère central ; 43 ans de cotisation, adaptables selon la pénibilité (projet présidentiel du PS ; Karim Bouamrane, membre du PS, se présente hors de la primaire remportée par R. Glucksmann)",
           "modelled": true,
           "source": {
             "label": "Projet présidentiel du Parti socialiste, rapporté par LCP le 16/09/2026",
@@ -2328,7 +2330,7 @@
       "label": "Juan Branco",
       "sortName": "Branco",
       "party": "Sans étiquette",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2363,11 +2365,21 @@
       },
       "measures": [
         {
-          "text": "Aligner les régimes et les taux de rendement entre générations ; taux selon l'espérance de vie par catégorie socioprofessionnelle ; renforcer les petits revenus",
+          "text": "Aligner les régimes de retraite et les taux de rendement intra et intergénérationnels, fixés selon l'espérance de vie par catégorie socioprofessionnelle",
           "modelled": false,
           "source": {
-            "label": "ruches.org/le-projet, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite"
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Rendre le taux de couverture dégressif, prendre en compte le patrimoine et renforcer les pensions des bas revenus",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
           }
         }
       ],
@@ -2567,7 +2579,7 @@
       "label": "Emmanuel Dubuisson",
       "sortName": "Dubuisson",
       "party": "Sans étiquette",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-03",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2602,17 +2614,26 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Prélever une capitalisation retraite de 10 % sur le salaire reçu (cas de référence : 298,38 € sur 2 983,81 €)",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "Ce qui change pour vous – dubuisson2027.fr",
+            "url": "https://www.dubuisson2027.fr/ce-qui-change-pour-vous",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "text": "Verser au retraité un complément s'ajoutant à la pension (cas type : 1 000 € de pension + 1 050 € de complément, avant impôt)",
+          "modelled": false,
+          "source": {
+            "label": "Ce qui change pour vous – dubuisson2027.fr",
+            "url": "https://www.dubuisson2027.fr/ce-qui-change-pour-vous",
+            "date": "2026-12-03"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "Aucune proposition sur les retraites publiée à la date de vérification."
+      "notComputableReason": "Capitalisation de 10 % et complément de pension annoncés, sans âge, durée ni règle de calcul publiés."
     },
     {
       "id": "durif",

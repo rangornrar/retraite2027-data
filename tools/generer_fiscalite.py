@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-02"
+MAJ = "2026-12-03"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -134,19 +134,51 @@ cand("becht", mesures=[
       src("becht2027.fr, « COP31 : Antalya a échoué, la France peut agir »", "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/", "2026-11-24")),
     m("PRODUCTION", "Impôt de production harmonisé au niveau européen pour taxer les géants du numérique", False, S_BECHT(9)),
     m("SOCIETES", "« Taxe data » sur les acteurs étrangers utilisant des données européennes, pour financer un budget de Confédération européenne", False, S_BECHT(9))])
-cand("bertrand", mesures=[m("CONSOMMATION", "Pas de taxation des voitures électriques", False, pt("L'Opinion", "2026-08-19"))])
+S_BER = src("« Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne » (L'Opinion, repris sur nousfrance.fr)", "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/", "2026-08-19")
+cand("bertrand", mesures=[
+    m("CONSOMMATION", "Pas de taxation des voitures électriques", False, S_BER),
+    m("REVENU", "Exonérer d'impôt et de cotisations sociales les heures travaillées au-delà de 35 heures, sans plafond publié", False,
+      src("Nous France, page « Vision » (non datée, consultée le 03/12/2026, relevé votons-2027.fr)", "https://www.nousfrance.fr/vision/", "2026-12-03"))])
 cand("bouamrane", mesures=[m("SOCIETES", "Aides aux entreprises conditionnées au paiement de leurs impôts en France", False, pt("Oumma", "2026-07-02"))])
 S_BRANCO = pt("« Le Projet 2027 » (Les Ruches)")
+S_BRA_E = src("« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)", "https://votons-2027.fr/candidats/branco/programme/economie", "2026-12-03")
+S_BRA_C = src("« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie (consulté le 03/12/2026)", "https://votons-2027.fr/candidats/branco/programme/climat", "2026-12-03")
 cand("branco", {"newCompanyMoratoriumYears": v(3, S_BRANCO)},
      {"PATRIMOINE": "ISF rétabli sans barème publié", "SUCCESSION": "Seuils annoncés sans barème des droits"}, [
     m("PATRIMOINE", "Droits de mutation supprimés pour 90 % des foyers ; taxation « confiscatoire » au-delà de 100 M€ (10 M€ hors ligne directe) ; ISF rétabli", False, S_BRANCO),
     m("SOCIETES", "Moratoire fiscal de trois ans pour les nouvelles entreprises ; suppression de 267 petites taxes", True, S_BRANCO),
-    m("CONSOMMATION", "TVA relevée de 10 points sur le luxe et les aliments ultra-transformés ; TVA sociale sur les biens non essentiels", False, S_BRANCO)])
-S_CAZ = pt("« Lettre aux Français »", "2026-07-15")
+    m("CONSOMMATION", "TVA relevée de 10 points sur le luxe et les aliments ultra-transformés ; TVA sociale sur les biens non essentiels", False, S_BRANCO),
+    m("PATRIMOINE", "Seuils des droits de succession relevés au-delà de 40 M€ ; exonération de la transmission d'une entreprise familiale sous condition de gouvernance et de présence de l'État au conseil d'administration", False, S_BRA_E),
+    m("PATRIMOINE", "ISF conçu comme un précompte sur les droits de succession, sans taux ni seuil publiés", False, S_BRA_E),
+    m("PATRIMOINE", "Valeurs cadastrales des taxes foncières actualisées tous les trois ans pour suivre le marché", False, S_BRA_E),
+    m("PATRIMOINE", "Surtaxe sur les 3 % de multipropriétaires, hors résidences principale et secondaire, sans taux publié", False, S_BRA_C),
+    m("REVENU", "Baisse des prélèvements obligatoires pour tous sauf le dernier décile, dont l'imposition effective serait renforcée ; sans barème publié", False, S_BRA_E),
+    m("REVENU", "Publication annuelle des revenus fiscaux de chaque citoyen, sur le modèle finlandais", False, S_BRA_E),
+    m("REVENU", "Suppression des avantages fiscaux des tickets restaurant, chèques vacances et chèques cadeaux, et de la prime de partage de la valeur", False, S_BRA_E),
+    m("CONSOMMATION", "Surtaxe sur les aliments ultra-transformés, sans taux publié", False, S_BRA_C),
+    m("CONSOMMATION", "TVA à 0 % sur les produits agricoles vendus en circuit court répondant à des critères environnementaux et sociaux", False, S_BRA_C),
+    m("CONSOMMATION", "Fin de l'exonération de taxe sur le carburant (TICPE) des vols intérieurs", False, S_BRA_C),
+    m("PRODUCTION", "Parmi les 267 taxes supprimées : 117 à rendement inconnu, 37 de moins de 10 M€ par an, 99 de 10 à 50 M€ ; 44 taxes de 50 à 175 M€ (environ 5 Md€) évaluées sous six mois", False, S_BRA_E),
+    m("SOCIETES", "Suppression du crédit d'impôt recherche, pour financer une hausse de 30 % de la R&D publique et le doublement du budget du CNRS", False, S_BRA_E),
+    m("SOCIETES", "Taux d'imposition réduit pour les SCOP, sans taux publié", False, S_BRA_E),
+    m("SOCIETES", "Taxe sur les transactions financières, sans taux publié", False, S_BRA_E)])
+S_CAZ = src("Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)", "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf", "2026-07-15")
 cand("cazeneuve", nc={"PATRIMOINE": "Contribution des très grandes fortunes non chiffrée", "PRODUCTION": "Baisse des impôts de production non chiffrée"}, mesures=[
-    m("PATRIMOINE", "Contribution des très grandes fortunes et des hauts revenus du capital ; critique de la flat tax", False, S_CAZ),
-    m("PRODUCTION", "Baisse des impôts de production", False, S_CAZ)])
-cand("dubuisson", mesures=[m("PATRIMOINE", "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€", False, pt("dubuisson2027.fr", "2026-10-19"))])
+    m("PATRIMOINE", "Faire payer effectivement l'impôt aux très grandes fortunes, sans taux ni seuil publiés", False, S_CAZ),
+    m("REVENU", "Accroître la contribution des plus hauts revenus du capital et des rentes ; rééquilibrer la taxation entre travail et capital (sans taux publié)", False, S_CAZ),
+    m("PRODUCTION", "Baisse des impôts de production au bénéfice des ETI, PME et TPE, financée par une réduction des aides fiscales ; impôts visés non précisés", False, S_CAZ),
+    m("REVENU", "Réduire les dérogations et niches fiscales pour simplifier l'impôt", False, S_CAZ),
+    m("SOCIETES", "Cibler les incitations fiscales sur la recherche et l'investissement productif", False, S_CAZ)])
+S_DUB = src("« Ce qui change pour vous », dubuisson2027.fr (non daté, consulté le 03/12/2026)", "https://www.dubuisson2027.fr/ce-qui-change-pour-vous", "2026-12-03")
+cand("dubuisson", mesures=[
+    m("PATRIMOINE", "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€ : rendement possible estimé à 20 Md€, pertes d'environ 15,6 Md€ et jusqu'à 46 400 emplois exposés selon le candidat", False,
+      src("Dossier 9 « Fiscalité et budget », dubuisson2027.fr", "https://www.dubuisson2027.fr/dossiers/9-fiscalite-budget", "2026-10-19")),
+    m("REVENU", "Réaffecter 70 % des cotisations sociales au salaire versé (cas de 2 500 € brut : +1 052,70 € par mois, coût employeur −13,13 %) ; mécanisme non décrit", False, S_DUB),
+    m("REVENU", "Impôt de 15 % sur le salaire reçu après la capitalisation retraite de 10 % (cas de référence) ; remplacement ou non de l'impôt sur le revenu non précisé", False, S_DUB),
+    m("CONSOMMATION", "Supprimer la TVA supportée par les communes sur leurs achats éligibles", False, S_DUB),
+    m("CONSOMMATION", "Baisser la fiscalité des carburants, du fioul et de l'électricité (simulation : gazole de 2,26 à 1,68 €/L) ; taxes visées non précisées", False, S_DUB),
+    m("PRODUCTION", "Alléger les charges fiscales et sociales des entreprises en contrepartie de la suppression des aides publiques, sans taux publié", False,
+      src("« Qui suis-je ? », dubuisson2027.fr (consulté le 03/12/2026)", "https://www.dubuisson2027.fr/qui-suis-je", "2026-12-03"))])
 S_NDA_L = pt("Programme, page logement", "2026-09-30")
 S_NDA_E = pt("Projet économie et travail", "2026-10-10")
 ifi_nda = dict(IFI); ifi_nda["residenceAllowance"] = 1.0
@@ -268,14 +300,6 @@ cand("roussel", {"inheritance": v({"childAllowance": 100000, "brackets": SUCC, "
      {"PATRIMOINE": "ISF rétabli sans barème publié"}, [
     m("PATRIMOINE", "Héritages de moins de 200 000 € exonérés", True, S_ROU),
     m("PATRIMOINE", "Rétablissement de l'ISF", False, S_ROU)])
-S_RUF = pt("« Pour un travaillisme écologique »", "2026-09-09")
-S_RUF_RET = src("LCP (AFP), 21/11/2026", "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de", "2026-11-21")
-cand("ruffin", {"topFortunes": v([{"threshold": 1e8, "rate": .02}], pt("Manifeste", "2026-04-10")),
-                "dividendTax": v([{"threshold": 0, "rate": .02}, {"threshold": 1e7, "rate": .04}], S_RUF)}, mesures=[
-    m("REVENU", "Candidature retirée le 21/11/2026 ; propositions conservées pour mémoire", False, S_RUF_RET),
-    m("PATRIMOINE", "Soutien à la taxe Zucman de 2 % sur les patrimoines de plus de 100 M€", True, pt("Manifeste", "2026-04-10")),
-    m("SOCIETES", "Taxe sur les dividendes soumise à référendum : 4 % au-delà de 10 M€ versés, 2 % en dessous", True, S_RUF),
-    m("PATRIMOINE", "Fin de l'abattement pour durée de détention sur les plus-values immobilières ; meublés touristiques imposés de 40 à 70 %", False, pt("Cahier logement", "2026-09-24"))])
 S_TON = pt("« Pour une prospérité écologique »", "2026-07-13")
 cand("tondelier", {"topFortunes": v([{"threshold": 1e8, "rate": .02}], S_TON)},
      {"PATRIMOINE": "ISF climatique sans barème publié",
@@ -287,6 +311,7 @@ cand("tondelier", {"topFortunes": v([{"threshold": 1e8, "rate": .02}], S_TON)},
     m("CONSOMMATION", "TVA « verte » modulée selon l'impact environnemental ; TVA réduite sur l'abonnement électrique", False, S_TON),
     m("PATRIMOINE", "Héritages : contribution de 10 % au-delà de 4 M€ et de 10 % supplémentaires au-delà de 13 M€ ; pacte Dutreil ramené de 75 % à 50 % d'exonération ; fin des avantages du démembrement (15 Md€ par an annoncés)", False,
       src("L'Info Durable, conférence de presse des Écologistes, 27/08/2026", "https://www.linfodurable.fr/politique/les-ecologistes-veulent-taxer-davantage-les-heritages-des-plus-fortunes-58714", "2026-08-27"))])
+S_VIL_LCP = src("LCP, « Conversation française » avec Dominique de Villepin, 01/12/2026", "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver", "2026-12-01")
 S_VIL = pt("« Big Bang : la règle républicaine » (La France humaniste)", "2026-08-28")
 S_VIL_E = pt("La France humaniste, « 20 propositions »")
 S_VIL_SUCC = src("Capital (via Yahoo Finance), « Héritage : zéro impôt jusqu'à 1 million d'euros mais 60 % au-delà de 5 millions », France 2 / franceinfo du 23/11/2026", "https://fr.finance.yahoo.com/actualites/h%C3%A9ritage-z%C3%A9ro-imp%C3%B4t-jusqu%C3%A0-1-225911601.html", "2026-11-23")
@@ -299,7 +324,9 @@ cand("villepin", {
     m("REVENU", "Transfert de plus de 200 Md€ de cotisations vers une CSG universelle, pour une hausse moyenne de 200 € nets par mois ; taux de CSG non publié", False,
       src("Var-Actu, 20/11/2026", "https://www.varactu.fr/dominique-de-villepin-se-lance-dans-la-course-a-lelysee-avec-258-propositions/", "2026-11-20")),
     m("REVENU", "Suppression d'environ 400 niches fiscales et sociales ; neuf grands impôts et un code fiscal de 40 pages", False, S_VIL),
-    m("PRODUCTION", "Suppression des impôts de production (l'app retire CVAE, C3S et CFE)", True, S_VIL_E)])
+    m("PRODUCTION", "Suppression des impôts de production (l'app retire CVAE, C3S et CFE)", True, S_VIL_E),
+    m("PATRIMOINE", "Créer une bourse pour donner une part d'héritage à ceux qui n'en ont pas, sans montant ni financement précisés", False, S_VIL_LCP),
+    m("REVENU", "Rendre l'impôt plus progressif et plus redistributif, sans barème publié", False, S_VIL_LCP)])
 S_ZEM = src("« Objectif Élysée 2027 » (CNews/Europe 1), annonces fiscales du 26/11/2026", "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685", "2026-11-26")
 cand("zemmour", {"inheritance": v({"abolished": True, "childAllowance": 100000, "brackets": SUCC}, pt("Entretien TV Agri, rapporté par Agra", "2026-10-07")),
                  "csgSalary": v({"rate": 0, "deductible": 0, "crds": .005, "base": .9825}, S_ZEM),

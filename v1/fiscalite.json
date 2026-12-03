@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-02",
+  "publishedAt": "2026-12-03",
   "cotisations": {
     "pass": 48060,
     "oldAgeCapped": 0.069,
@@ -1243,84 +1243,6 @@
       ]
     },
     {
-      "id": "ruffin",
-      "params": {
-        "topFortunes": {
-          "value": [
-            {
-              "threshold": 100000000.0,
-              "rate": 0.02
-            }
-          ],
-          "source": {
-            "label": "Manifeste, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-04-10"
-          }
-        },
-        "dividendTax": {
-          "value": [
-            {
-              "threshold": 0,
-              "rate": 0.02
-            },
-            {
-              "threshold": 10000000.0,
-              "rate": 0.04
-            }
-          ],
-          "source": {
-            "label": "« Pour un travaillisme écologique », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-09-09"
-          }
-        }
-      },
-      "notComputable": {},
-      "measures": [
-        {
-          "theme": "REVENU",
-          "text": "Candidature retirée le 21/11/2026 ; propositions conservées pour mémoire",
-          "modelled": false,
-          "source": {
-            "label": "LCP (AFP), 21/11/2026",
-            "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
-            "date": "2026-11-21"
-          }
-        },
-        {
-          "theme": "PATRIMOINE",
-          "text": "Soutien à la taxe Zucman de 2 % sur les patrimoines de plus de 100 M€",
-          "modelled": true,
-          "source": {
-            "label": "Manifeste, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-04-10"
-          }
-        },
-        {
-          "theme": "SOCIETES",
-          "text": "Taxe sur les dividendes soumise à référendum : 4 % au-delà de 10 M€ versés, 2 % en dessous",
-          "modelled": true,
-          "source": {
-            "label": "« Pour un travaillisme écologique », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-09-09"
-          }
-        },
-        {
-          "theme": "PATRIMOINE",
-          "text": "Fin de l'abattement pour durée de détention sur les plus-values immobilières ; meublés touristiques imposés de 40 à 70 %",
-          "modelled": false,
-          "source": {
-            "label": "Cahier logement, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-09-24"
-          }
-        }
-      ]
-    },
-    {
       "id": "tondelier",
       "params": {
         "topFortunes": {
@@ -1720,9 +1642,19 @@
           "text": "Pas de taxation des voitures électriques",
           "modelled": false,
           "source": {
-            "label": "L'Opinion, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
+            "label": "« Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne » (L'Opinion, repris sur nousfrance.fr)",
+            "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
             "date": "2026-08-19"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer d'impôt et de cotisations sociales les heures travaillées au-delà de 35 heures, sans plafond publié",
+          "modelled": false,
+          "source": {
+            "label": "Nous France, page « Vision » (non datée, consultée le 03/12/2026, relevé votons-2027.fr)",
+            "url": "https://www.nousfrance.fr/vision/",
+            "date": "2026-12-03"
           }
         }
       ]
@@ -1737,21 +1669,51 @@
       "measures": [
         {
           "theme": "PATRIMOINE",
-          "text": "Contribution des très grandes fortunes et des hauts revenus du capital ; critique de la flat tax",
+          "text": "Faire payer effectivement l'impôt aux très grandes fortunes, sans taux ni seuil publiés",
           "modelled": false,
           "source": {
-            "label": "« Lettre aux Français », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
+            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Accroître la contribution des plus hauts revenus du capital et des rentes ; rééquilibrer la taxation entre travail et capital (sans taux publié)",
+          "modelled": false,
+          "source": {
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
+            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
             "date": "2026-07-15"
           }
         },
         {
           "theme": "PRODUCTION",
-          "text": "Baisse des impôts de production",
+          "text": "Baisse des impôts de production au bénéfice des ETI, PME et TPE, financée par une réduction des aides fiscales ; impôts visés non précisés",
           "modelled": false,
           "source": {
-            "label": "« Lettre aux Français », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
+            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Réduire les dérogations et niches fiscales pour simplifier l'impôt",
+          "modelled": false,
+          "source": {
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
+            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Cibler les incitations fiscales sur la recherche et l'investissement productif",
+          "modelled": false,
+          "source": {
+            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
+            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
             "date": "2026-07-15"
           }
         }
@@ -1965,6 +1927,146 @@
             "label": "« Le Projet 2027 » (Les Ruches), recensé par PresiTracker2027",
             "url": "https://presitracker2027.fr/themes/fis"
           }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Seuils des droits de succession relevés au-delà de 40 M€ ; exonération de la transmission d'une entreprise familiale sous condition de gouvernance et de présence de l'État au conseil d'administration",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "ISF conçu comme un précompte sur les droits de succession, sans taux ni seuil publiés",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Valeurs cadastrales des taxes foncières actualisées tous les trois ans pour suivre le marché",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Surtaxe sur les 3 % de multipropriétaires, hors résidences principale et secondaire, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/climat",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Baisse des prélèvements obligatoires pour tous sauf le dernier décile, dont l'imposition effective serait renforcée ; sans barème publié",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Publication annuelle des revenus fiscaux de chaque citoyen, sur le modèle finlandais",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Suppression des avantages fiscaux des tickets restaurant, chèques vacances et chèques cadeaux, et de la prime de partage de la valeur",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Surtaxe sur les aliments ultra-transformés, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/climat",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "TVA à 0 % sur les produits agricoles vendus en circuit court répondant à des critères environnementaux et sociaux",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/climat",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Fin de l'exonération de taxe sur le carburant (TICPE) des vols intérieurs",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/climat",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Parmi les 267 taxes supprimées : 117 à rendement inconnu, 37 de moins de 10 M€ par an, 99 de 10 à 50 M€ ; 44 taxes de 50 à 175 M€ (environ 5 Md€) évaluées sous six mois",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Suppression du crédit d'impôt recherche, pour financer une hausse de 30 % de la R&D publique et le doublement du budget du CNRS",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Taux d'imposition réduit pour les SCOP, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Taxe sur les transactions financières, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
+            "url": "https://votons-2027.fr/candidats/branco/programme/economie",
+            "date": "2026-12-03"
+          }
         }
       ]
     },
@@ -2079,12 +2181,62 @@
       "measures": [
         {
           "theme": "PATRIMOINE",
-          "text": "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€",
+          "text": "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€ : rendement possible estimé à 20 Md€, pertes d'environ 15,6 Md€ et jusqu'à 46 400 emplois exposés selon le candidat",
           "modelled": false,
           "source": {
-            "label": "dubuisson2027.fr, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
+            "label": "Dossier 9 « Fiscalité et budget », dubuisson2027.fr",
+            "url": "https://www.dubuisson2027.fr/dossiers/9-fiscalite-budget",
             "date": "2026-10-19"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Réaffecter 70 % des cotisations sociales au salaire versé (cas de 2 500 € brut : +1 052,70 € par mois, coût employeur −13,13 %) ; mécanisme non décrit",
+          "modelled": false,
+          "source": {
+            "label": "« Ce qui change pour vous », dubuisson2027.fr (non daté, consulté le 03/12/2026)",
+            "url": "https://www.dubuisson2027.fr/ce-qui-change-pour-vous",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Impôt de 15 % sur le salaire reçu après la capitalisation retraite de 10 % (cas de référence) ; remplacement ou non de l'impôt sur le revenu non précisé",
+          "modelled": false,
+          "source": {
+            "label": "« Ce qui change pour vous », dubuisson2027.fr (non daté, consulté le 03/12/2026)",
+            "url": "https://www.dubuisson2027.fr/ce-qui-change-pour-vous",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer la TVA supportée par les communes sur leurs achats éligibles",
+          "modelled": false,
+          "source": {
+            "label": "« Ce qui change pour vous », dubuisson2027.fr (non daté, consulté le 03/12/2026)",
+            "url": "https://www.dubuisson2027.fr/ce-qui-change-pour-vous",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser la fiscalité des carburants, du fioul et de l'électricité (simulation : gazole de 2,26 à 1,68 €/L) ; taxes visées non précisées",
+          "modelled": false,
+          "source": {
+            "label": "« Ce qui change pour vous », dubuisson2027.fr (non daté, consulté le 03/12/2026)",
+            "url": "https://www.dubuisson2027.fr/ce-qui-change-pour-vous",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Alléger les charges fiscales et sociales des entreprises en contrepartie de la suppression des aides publiques, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "« Qui suis-je ? », dubuisson2027.fr (consulté le 03/12/2026)",
+            "url": "https://www.dubuisson2027.fr/qui-suis-je",
+            "date": "2026-12-03"
           }
         }
       ]
@@ -2282,6 +2434,26 @@
           "source": {
             "label": "La France humaniste, « 20 propositions », recensé par PresiTracker2027",
             "url": "https://presitracker2027.fr/themes/fis"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Créer une bourse pour donner une part d'héritage à ceux qui n'en ont pas, sans montant ni financement précisés",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Conversation française » avec Dominique de Villepin, 01/12/2026",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Rendre l'impôt plus progressif et plus redistributif, sans barème publié",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Conversation française » avec Dominique de Villepin, 01/12/2026",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
+            "date": "2026-12-01"
           }
         }
       ]
