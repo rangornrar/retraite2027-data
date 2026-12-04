@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-03",
+  "publishedAt": "2026-12-04",
   "constants": {
     "pass": 48060,
     "pointPurchase": 20.1877,
@@ -1365,7 +1365,7 @@
       "label": "Édouard Philippe",
       "sortName": "Philippe",
       "party": "Horizons",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-04",
       "params": {
         "bareme": {
           "value": [
@@ -1492,6 +1492,15 @@
           }
         },
         {
+          "text": "Ne pas augmenter les cotisations ni baisser de façon générale les pensions",
+          "modelled": false,
+          "source": {
+            "label": "Programme Édouard Philippe, thème Économie, repris d'edouardphilippe.fr par Votons 2027 (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-04"
+          }
+        },
+        {
           "text": "Départ entre 60 et 64 ans pour environ un tiers des Français (carrières longues, pénibilité)",
           "modelled": false,
           "source": {
@@ -1501,21 +1510,21 @@
           }
         },
         {
-          "text": "Volet de capitalisation",
+          "text": "Négocier la pénibilité avec les partenaires sociaux ; âges de départ maintenus pour mauvaise santé et carrières longues",
           "modelled": false,
           "source": {
-            "label": "Vidéo d'Édouard Philippe, 29/09/2026 (LCP)",
-            "url": "https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de",
-            "date": "2026-09-29"
+            "label": "Programme Édouard Philippe, thème Économie, repris d'edouardphilippe.fr par Votons 2027 (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-04"
           }
         },
         {
-          "text": "Plan d'épargne retraite pour chaque Français, avec 500 € versés par l'État au premier emploi",
+          "text": "Généraliser la retraite par capitalisation collective et ouvrir un plan d'épargne retraite à chaque Français, avec 500 € versés par l'État au premier emploi",
           "modelled": false,
           "source": {
-            "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
-            "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
-            "date": "2026-11-19"
+            "label": "Programme Édouard Philippe, thème Économie, repris d'edouardphilippe.fr par Votons 2027 (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-04"
           }
         },
         {
@@ -1525,6 +1534,33 @@
             "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
             "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
             "date": "2026-11-19"
+          }
+        },
+        {
+          "text": "Développer la retraite progressive et le cumul emploi-retraite, et former et accompagner les salariés de plus de 50 ans",
+          "modelled": false,
+          "source": {
+            "label": "Programme Édouard Philippe, thème Économie, repris d'edouardphilippe.fr par Votons 2027 (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "text": "Confier ensuite le pilotage du système de retraite aux partenaires sociaux",
+          "modelled": false,
+          "source": {
+            "label": "Édouard Philippe présente son projet (tome 1, 142 mesures) – Public Sénat",
+            "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "text": "Mobiliser la capitalisation retraite pour financer les champions technologiques",
+          "modelled": false,
+          "source": {
+            "label": "Programme Édouard Philippe, thème Économie, repris d'edouardphilippe.fr par Votons 2027 (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-04"
           }
         }
       ]
@@ -2352,7 +2388,7 @@
       "label": "Florian Philippot",
       "sortName": "Philippot",
       "party": "Les Patriotes",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-04",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2387,17 +2423,17 @@
       },
       "measures": [
         {
-          "text": "Abaisser l'âge de départ, sans chiffre précisé",
+          "text": "Abaisser l'âge de départ à la retraite après la sortie de l'UE, « si les Français le désirent », sans âge cible",
           "modelled": false,
           "source": {
-            "label": "Programme des Patriotes (septembre 2026), cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/themes/retraite",
-            "date": "2026-09"
+            "label": "Projet pour la France (Les Patriotes), mesures relayées par votons-2027.fr – Économie, non daté, consulté le 04/12/2026",
+            "url": "https://votons-2027.fr/candidats/philippot/programme/economie",
+            "date": "2026-12-04"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "La baisse de l'âge n'est pas chiffrée."
+      "notComputableReason": "La baisse de l'âge, conditionnée à la sortie de l'UE, n'est pas chiffrée."
     },
     {
       "id": "labib",
@@ -3159,7 +3195,7 @@
       "label": "Gilles Platret",
       "sortName": "Platret",
       "party": "Sans étiquette",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-04",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3194,7 +3230,7 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 04/12/2026",
           "modelled": false,
           "source": {
             "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
@@ -3265,7 +3301,7 @@
       "label": "Teddy Riner",
       "sortName": "Riner",
       "party": "Sans étiquette",
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-04",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3307,6 +3343,15 @@
             "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
             "date": "2026-11-10"
           }
+        },
+        {
+          "text": "Tenir compte de la démographie et de la pénibilité de certains métiers dans la réforme des retraites",
+          "modelled": false,
+          "source": {
+            "label": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l'Élysée — Public Sénat",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats",
+            "date": "2026-11-09"
+          }
         }
       ],
       "computable": false,
@@ -3318,7 +3363,7 @@
       "label": "Erwan Rohou",
       "sortName": "Rohou",
       "party": "Mouvement écologiste indépendant",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-04",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3353,17 +3398,44 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Préserver le système de retraite par répartition",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "Projet politique du MEI pour 2027 (Mouvement écologiste indépendant)",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          }
+        },
+        {
+          "text": "Ajuster le nombre d'annuités requises pour le taux plein afin d'équilibrer le système",
+          "modelled": false,
+          "source": {
+            "label": "Le programme du MEI (Mouvement écologiste indépendant)",
+            "url": "https://les-ecologistes-mei.org/programme-du-mei/",
+            "date": "2026-10-30"
+          }
+        },
+        {
+          "text": "Permettre un départ anticipé avec pension réduite ou le cumul emploi-retraite au-delà de l'âge du taux plein",
+          "modelled": false,
+          "source": {
+            "label": "Le programme du MEI (Mouvement écologiste indépendant)",
+            "url": "https://les-ecologistes-mei.org/programme-du-mei/",
+            "date": "2026-10-30"
+          }
+        },
+        {
+          "text": "Plafonner les pensions, à un niveau à définir par les partenaires sociaux",
+          "modelled": false,
+          "source": {
+            "label": "Le programme du MEI (Mouvement écologiste indépendant)",
+            "url": "https://les-ecologistes-mei.org/programme-du-mei/",
+            "date": "2026-10-30"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "Aucune proposition sur les retraites publiée à la date de vérification."
+      "notComputableReason": "Le projet ne chiffre ni l'âge, ni la durée, ni le plafond des pensions."
     },
     {
       "id": "villepin",

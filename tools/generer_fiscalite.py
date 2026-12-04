@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-03"
+MAJ = "2026-12-04"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -362,6 +362,8 @@ cand("melenchon", nc={
       src("L'Avenir en commun, « Faire la révolution fiscale » (édition 2027)", "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/")),
     m("SOCIETES", "IS progressif selon les bénéfices et leur usage ; taxe sur les superprofits ; taxe sur les multinationales ; fin des exonérations de cotisations au-dessus de 2 Smic", False, S_LFI),
     m("CONSOMMATION", "TVA réduite sur les produits de première nécessité, « TVA grand luxe »", False, S_LFI)])
+S_PHI_ECO = src("Programme d'Édouard Philippe, thème Économie, relevé par votons-2027.fr (non daté, consulté le 04/12/2026)", "https://votons-2027.fr/candidats/philippe/programme/economie", "2026-12-04")
+S_PHI_LOG = src("La Gazette France, « Édouard Philippe veut mettre en pause l'interdiction de location des passoires thermiques », 19/11/2026", "https://www.lagazettefrance.fr/article/edouard-philippe-veut-mettre-en-pause-l-interdiction-de-location-des-passoires-thermiques", "2026-11-19")
 cand("philippe", {"youngChildReduction": v(3000, src("Programme « Pour une France plus attentive à ses enfants » ; Public Sénat, 18/11/2026, recensé par PresiTracker2027", PT, "2026-11-18"))},
      {"PRODUCTION": "Baisse de 50 Md€ par an des impôts de production sans répartition par impôt"}, [
     m("REVENU", "Pas d'impôt sur le revenu pendant les trois premières années d'un enfant pour les classes moyennes (4e au 7e décile), réduction de 3 000 €/an au-delà. L'app retient une réduction plafonnée à 3 000 €", True,
@@ -370,10 +372,22 @@ cand("philippe", {"youngChildReduction": v(3000, src("Programme « Pour une Fran
     m("PRODUCTION", "Impôts de production baissés de 50 Md€ par an, compensés par 50 Md€ d'aides en moins", False, pt("Public Sénat", "2026-11-18")),
     m("PATRIMOINE", "Pacte Dutreil maintenu ; plafonds de donation relevés les trois premières années", False, pt("Programme Horizons")),
     m("PATRIMOINE", "Suppression des droits de mutation (« frais de notaire ») pour le premier achat de résidence principale des moins de 35 ans, sans plafond publié", False,
-      src("Programme d'Édouard Philippe, page logement (mise à jour du 20/11/2026)", "https://www.edouardphilippe.fr/programme", "2026-11-20"))])
+      src("Programme d'Édouard Philippe, page logement (mise à jour du 20/11/2026)", "https://www.edouardphilippe.fr/programme", "2026-11-20")),
+    m("REVENU", "Exonérer de cotisations sociales et d'impôt sur le revenu les heures supplémentaires décidées par l'entreprise (gain d'environ 1 000 € par an au Smic pour 2 h par semaine selon le candidat)", False, S_PHI_ECO),
+    m("SOCIETES", "Supprimer les cotisations patronales au-delà de la 37e heure, le temps de travail étant fixé par l'entreprise", False, S_PHI_ECO),
+    m("REVENU", "Élargir le financement de la protection sociale au-delà du travail pour augmenter le salaire net, sans assiette ni taux publiés", False, S_PHI_ECO),
+    m("SOCIETES", "Garantir aux entreprises un pacte de stabilité fiscale et réglementaire de cinq ans", False,
+      src("Public Sénat, « Entreprises : un deal à 250 milliards d'euros sur un quinquennat », 06/11/2025", "https://www.publicsenat.fr/actualites/economie/entreprises-un-deal-a-250-milliards-deuros-sur-un-quinquennat-que-represente-la-proposition-dedouard-philippe", "2025-11-06")),
+    m("PATRIMOINE", "Imposer les revenus locatifs à un taux forfaitaire de 30 %, comme les revenus des placements financiers", False, S_PHI_LOG),
+    m("PATRIMOINE", "Exonérer d'IFI les logements loués en location longue durée (durée non précisée)", False, S_PHI_LOG)])
+S_FP = src("« Projet pour la France 2026-2027 » (Les Patriotes), relevé par votons-2027.fr – Économie (non daté, consulté le 04/12/2026)", "https://votons-2027.fr/candidats/philippot/programme/economie", "2026-12-04")
 cand("philippot", nc={"SUCCESSION": "Baisse des droits sur les petits héritages sans seuil"}, mesures=[
     m("PATRIMOINE", "Moindre taxation des petits héritages", False, pt("Projet pour la France 2026-2027", "2026-09-15")),
-    m("SOCIETES", "Allègement fiscal pour les indépendants et les TPE, non chiffré", False, pt("Projet pour la France 2026-2027", "2026-09-15"))])
+    m("SOCIETES", "Allègement fiscal pour les indépendants, artisans et TPE, non chiffré", False, pt("Projet pour la France 2026-2027", "2026-09-15")),
+    m("SOCIETES", "Lutter contre l'optimisation et la fraude fiscales des grands groupes et contre la fraude sociale, pour 20 Md€ et 5 Md€ de recettes par an", False,
+      src("« Projet pour la France 2026-2027 » (Les Patriotes, PDF), relevé par PresiTracker2027", "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf", "2026-09-15")),
+    m("REVENU", "Rétablir la justice fiscale pour les classes moyennes, sans hausse du niveau global d'imposition ni barème publié", False, S_FP),
+    m("CONSOMMATION", "Revoir la fiscalité propre à l'outre-mer pour alléger les charges des ménages et des entreprises locales", False, S_FP)])
 cand("platret")
 cand("polony", mesures=[m("SOCIETES", "Taxe sur les superprofits des groupes pétroliers, sans mécanisme détaillé", False, pt("Sud Radio", "2026-09-15"))])
 S_RET = pt("Projet industrie et entreprises (LR)", "2026-10-19")
@@ -387,9 +401,14 @@ cand("retailleau", {"c3s": v(None, S_RET), "cvae": v(None, S_RET), "cfeIndustria
       src("Yahoo Finance, « Trois enfants, zéro intérêt sur votre crédit immobilier », 03/11/2026", "https://fr.finance.yahoo.com/actualites/trois-enfants-z%C3%A9ro-int%C3%A9r%C3%AAt-cr%C3%A9dit-082625050.html", "2026-11-03")),
     m("REVENU", "Revenu familial de 240 € par mois et par enfant dès le premier, remplaçant douze dispositifs dont le quotient familial (non modélisé : l'app garde le quotient familial)", False,
       src("Kohen Avocats, synthèse des propositions sur l'impôt sur le revenu, 29/11/2026", "https://kohenavocats.com/impot-sur-le-revenu-exoneration-moins-30-ans-14-tranches-quotient-familial-presidentielle-2027-candidats-constitution/", "2026-11-29"))])
-cand("riner", mesures=[m("REVENU", "Augmenter le salaire net par des allègements de charges (réduire l'écart entre brut et net) et alléger les taxes sur les entreprises, sans chiffrage", False,
-                       src("LCP, 10/11/2026", "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935", "2026-11-10"))])
-cand("rohou")
+S_RIN = src("LCP, 10/11/2026", "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935", "2026-11-10")
+cand("riner", mesures=[m("REVENU", "Augmenter le salaire net par des allègements de charges (réduire l'écart entre brut et net), sans chiffrage", False, S_RIN),
+                       m("PRODUCTION", "Alléger les taxes et prélèvements pesant sur les entreprises, sans chiffrage", False, S_RIN)])
+S_MEI = src("Le programme du MEI (Mouvement écologiste indépendant), 30/10/2026", "https://les-ecologistes-mei.org/programme-du-mei/", "2026-10-30")
+cand("rohou", mesures=[
+    m("CONSOMMATION", "Taxer la consommation d'énergie au-delà d'un seuil par personne, sans seuil ni taux publiés", False, S_MEI),
+    m("REVENU", "Amplifier les déductions fiscales pour l'isolation et les énergies renouvelables dans l'habitat ancien", False, S_MEI),
+    m("CONSOMMATION", "Accorder un avantage fiscal aux matériaux de construction économes (bois, argile, pierre) par rapport au béton et à l'aluminium", False, S_MEI)])
 S_ROU = pt("Fête de l'Humanité", "2026-09-15")
 cand("roussel", {"inheritance": v({"childAllowance": 100000, "brackets": SUCC, "exemptBelow": 200000}, S_ROU)},
      {"PATRIMOINE": "ISF rétabli sans barème publié"}, [

@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-03",
+  "publishedAt": "2026-12-04",
   "cotisations": {
     "pass": 48060,
     "oldAgeCapped": 0.069,
@@ -1488,6 +1488,66 @@
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-20"
           }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer de cotisations sociales et d'impôt sur le revenu les heures supplémentaires décidées par l'entreprise (gain d'environ 1 000 € par an au Smic pour 2 h par semaine selon le candidat)",
+          "modelled": false,
+          "source": {
+            "label": "Programme d'Édouard Philippe, thème Économie, relevé par votons-2027.fr (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les cotisations patronales au-delà de la 37e heure, le temps de travail étant fixé par l'entreprise",
+          "modelled": false,
+          "source": {
+            "label": "Programme d'Édouard Philippe, thème Économie, relevé par votons-2027.fr (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Élargir le financement de la protection sociale au-delà du travail pour augmenter le salaire net, sans assiette ni taux publiés",
+          "modelled": false,
+          "source": {
+            "label": "Programme d'Édouard Philippe, thème Économie, relevé par votons-2027.fr (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Garantir aux entreprises un pacte de stabilité fiscale et réglementaire de cinq ans",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, « Entreprises : un deal à 250 milliards d'euros sur un quinquennat », 06/11/2025",
+            "url": "https://www.publicsenat.fr/actualites/economie/entreprises-un-deal-a-250-milliards-deuros-sur-un-quinquennat-que-represente-la-proposition-dedouard-philippe",
+            "date": "2025-11-06"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Imposer les revenus locatifs à un taux forfaitaire de 30 %, comme les revenus des placements financiers",
+          "modelled": false,
+          "source": {
+            "label": "La Gazette France, « Édouard Philippe veut mettre en pause l'interdiction de location des passoires thermiques », 19/11/2026",
+            "url": "https://www.lagazettefrance.fr/article/edouard-philippe-veut-mettre-en-pause-l-interdiction-de-location-des-passoires-thermiques",
+            "date": "2026-11-19"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer d'IFI les logements loués en location longue durée (durée non précisée)",
+          "modelled": false,
+          "source": {
+            "label": "La Gazette France, « Édouard Philippe veut mettre en pause l'interdiction de location des passoires thermiques », 19/11/2026",
+            "url": "https://www.lagazettefrance.fr/article/edouard-philippe-veut-mettre-en-pause-l-interdiction-de-location-des-passoires-thermiques",
+            "date": "2026-11-19"
+          }
         }
       ]
     },
@@ -2550,12 +2610,42 @@
         },
         {
           "theme": "SOCIETES",
-          "text": "Allègement fiscal pour les indépendants et les TPE, non chiffré",
+          "text": "Allègement fiscal pour les indépendants, artisans et TPE, non chiffré",
           "modelled": false,
           "source": {
             "label": "Projet pour la France 2026-2027, recensé par PresiTracker2027",
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-09-15"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Lutter contre l'optimisation et la fraude fiscales des grands groupes et contre la fraude sociale, pour 20 Md€ et 5 Md€ de recettes par an",
+          "modelled": false,
+          "source": {
+            "label": "« Projet pour la France 2026-2027 » (Les Patriotes, PDF), relevé par PresiTracker2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "date": "2026-09-15"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Rétablir la justice fiscale pour les classes moyennes, sans hausse du niveau global d'imposition ni barème publié",
+          "modelled": false,
+          "source": {
+            "label": "« Projet pour la France 2026-2027 » (Les Patriotes), relevé par votons-2027.fr – Économie (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippot/programme/economie",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Revoir la fiscalité propre à l'outre-mer pour alléger les charges des ménages et des entreprises locales",
+          "modelled": false,
+          "source": {
+            "label": "« Projet pour la France 2026-2027 » (Les Patriotes), relevé par votons-2027.fr – Économie (non daté, consulté le 04/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippot/programme/economie",
+            "date": "2026-12-04"
           }
         }
       ]
@@ -3256,7 +3346,17 @@
       "measures": [
         {
           "theme": "REVENU",
-          "text": "Augmenter le salaire net par des allègements de charges (réduire l'écart entre brut et net) et alléger les taxes sur les entreprises, sans chiffrage",
+          "text": "Augmenter le salaire net par des allègements de charges (réduire l'écart entre brut et net), sans chiffrage",
+          "modelled": false,
+          "source": {
+            "label": "LCP, 10/11/2026",
+            "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+            "date": "2026-11-10"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Alléger les taxes et prélèvements pesant sur les entreprises, sans chiffrage",
           "modelled": false,
           "source": {
             "label": "LCP, 10/11/2026",
@@ -3270,7 +3370,38 @@
       "id": "rohou",
       "params": {},
       "notComputable": {},
-      "measures": []
+      "measures": [
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer la consommation d'énergie au-delà d'un seuil par personne, sans seuil ni taux publiés",
+          "modelled": false,
+          "source": {
+            "label": "Le programme du MEI (Mouvement écologiste indépendant), 30/10/2026",
+            "url": "https://les-ecologistes-mei.org/programme-du-mei/",
+            "date": "2026-10-30"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Amplifier les déductions fiscales pour l'isolation et les énergies renouvelables dans l'habitat ancien",
+          "modelled": false,
+          "source": {
+            "label": "Le programme du MEI (Mouvement écologiste indépendant), 30/10/2026",
+            "url": "https://les-ecologistes-mei.org/programme-du-mei/",
+            "date": "2026-10-30"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Accorder un avantage fiscal aux matériaux de construction économes (bois, argile, pierre) par rapport au béton et à l'aluminium",
+          "modelled": false,
+          "source": {
+            "label": "Le programme du MEI (Mouvement écologiste indépendant), 30/10/2026",
+            "url": "https://les-ecologistes-mei.org/programme-du-mei/",
+            "date": "2026-10-30"
+          }
+        }
+      ]
     },
     {
       "id": "villepin",
