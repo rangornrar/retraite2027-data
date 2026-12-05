@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-04",
+  "publishedAt": "2026-12-05",
   "constants": {
     "pass": 48060,
     "pointPurchase": 20.1877,
@@ -902,7 +902,7 @@
       "label": "Marine Le Pen",
       "sortName": "Le Pen",
       "party": "Rassemblement national",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-05",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1051,12 +1051,93 @@
           }
         },
         {
-          "text": "Coût brut estimé à 18,6 milliards d'euros en 2032, chiffre encore à confirmer selon la presse",
+          "text": "Coût brut estimé par J.-P. Tanguy à 18,6 Md€, ramené à 10,1 Md€ net ; amélioration du solde de 4,8 Md€ en 2032 par rapport au COR, déficit résiduel de 4,7 Md€",
           "modelled": false,
           "source": {
-            "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
-            "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
-            "date": "2026-11-19"
+            "label": "Euronews, réforme des retraites présentée le 17/11/2026",
+            "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Verser environ 500 € par an sur un compte de capitalisation obligatoire de chaque actif de moins de 52 ans, sans hausse de cotisations, dès le 01/01/2028",
+          "modelled": false,
+          "source": {
+            "label": "LCP, capitalisation obligatoire, 17/11/2026",
+            "url": "https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Financer la capitalisation par le Fonds de réserve des retraites (~20 Md€) et ~12 Md€/an réorientés (1 % logement, Fnal, moitié formation pro), gérés par la CDC",
+          "modelled": false,
+          "source": {
+            "label": "LCP, capitalisation obligatoire, 17/11/2026",
+            "url": "https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Viser un capital d'environ 81 000 € en fin de carrière au Smic, soit environ 340 € de complément mensuel ; capital mobilisable pour des formations",
+          "modelled": false,
+          "source": {
+            "label": "LCP, capitalisation obligatoire, 17/11/2026",
+            "url": "https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Indexer toutes les pensions pendant les cinq années suivantes",
+          "modelled": false,
+          "source": {
+            "label": "Euronews, réforme des retraites présentée le 17/11/2026",
+            "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Supprimer les critères de pénibilité, remplacés par des règles fondées sur l'âge d'entrée dans l'emploi stable",
+          "modelled": false,
+          "source": {
+            "label": "LCP, critères de pénibilité, 17/11/2026",
+            "url": "https://lcp.fr/actualites/reforme-des-retraites-pourquoi-le-rn-veut-supprimer-les-criteres-de-penibilite-du",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Définir l'emploi stable comme six mois à temps plein, apprentissage validé inclus",
+          "modelled": false,
+          "source": {
+            "label": "Euronews, réforme des retraites présentée le 17/11/2026",
+            "url": "https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Instaurer des incitations au travail des seniors",
+          "modelled": false,
+          "source": {
+            "label": "LCP, critères de pénibilité, 17/11/2026",
+            "url": "https://lcp.fr/actualites/reforme-des-retraites-pourquoi-le-rn-veut-supprimer-les-criteres-de-penibilite-du",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Adopter la réforme après débat au Parlement, avec possibilité de référendum",
+          "modelled": false,
+          "source": {
+            "label": "LCP, critères de pénibilité, 17/11/2026",
+            "url": "https://lcp.fr/actualites/reforme-des-retraites-pourquoi-le-rn-veut-supprimer-les-criteres-de-penibilite-du",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Maintenir des règles de calcul distinctes : six derniers mois hors primes dans la fonction publique, 25 meilleures années dans le privé",
+          "modelled": false,
+          "source": {
+            "label": "Acteurs publics, réforme des retraites RN (non daté, consulté le 05/12/2026)",
+            "url": "https://acteurspublics.fr/articles/reforme-des-retraites-le-rn-nenvisage-pas-de-convergence-entre-les-regles-de-calcul-du-prive-et-de-la-fonction-publique/",
+            "date": "2026-12-05"
           }
         }
       ]
@@ -1691,7 +1772,7 @@
       "label": "Fabien Roussel",
       "sortName": "Roussel",
       "party": "Parti communiste français",
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-12-05",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1760,6 +1841,105 @@
             "url": "https://www.economiematin.fr/retraites-capitalisation-roussel-lci-17-novembre-2026",
             "date": "2026-11-17"
           }
+        },
+        {
+          "text": "Abroger totalement la réforme des retraites de 2023",
+          "modelled": false,
+          "source": {
+            "label": "fabienroussel2027.fr – « Retraite à 60 ans » (non daté, consulté le 05/12/2026)",
+            "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Indexer les pensions sur l'inflation et refuser tout gel des pensions",
+          "modelled": false,
+          "source": {
+            "label": "fabienroussel2027.fr – « Indexation des salaires et des retraites sur l'inflation » (non daté, consulté le 05/12/2026)",
+            "url": "https://www.fabienroussel2027.fr/pages/3y5HsW7NY2yUhNpYEyb1xa/indexation-des-salaires-et-des-retraites-sur-l-inflation",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Financer les retraites par une contribution des revenus financiers des entreprises égale à celle des salaires et par la fin des exonérations de cotisations",
+          "modelled": false,
+          "source": {
+            "label": "fabienroussel2027.fr – « Retraite à 60 ans » (non daté, consulté le 05/12/2026)",
+            "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Garantir un taux de remplacement net de 75 % du revenu net d'activité, primes comprises",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Calculer la pension sur les 10 meilleures années et indexer les pensions sur les salaires et l'inflation",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Garantir qu'aucune pension ne soit inférieure au Smic",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Valider les années d'études dès 18 ans, les périodes d'implication familiale et d'inactivité subie (chômage, maladie, maternité, invalidité)",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Reconnaître la pénibilité et les carrières longues pour des départs anticipés",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Mobiliser 100 Md€ de financement supplémentaire par an pour les retraites",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Réaliser l'égalité salariale femmes-hommes, estimée à 6 à 10 Md€ de cotisations supplémentaires pour la CNAV",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Rejeter la retraite par points",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
         }
       ]
     },
@@ -1769,7 +1949,7 @@
       "label": "Marine Tondelier",
       "sortName": "Tondelier",
       "party": "Les Écologistes",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-05",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1858,6 +2038,51 @@
             "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
             "date": "2026-11-19"
           }
+        },
+        {
+          "text": "Porter progressivement le minimum contributif et l'ASPA au seuil de pauvreté et améliorer les pensions agricoles",
+          "modelled": false,
+          "source": {
+            "label": "programmes-2027.fr, fiche Marine Tondelier recensant « Pour une prospérité écologique » (données au 04/12/2026)",
+            "url": "https://programmes-2027.fr/candidats/tondelier/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "text": "Relever les cotisations retraite : extension à l'épargne salariale et à l'intéressement, +1 point au-dessus du plafond, +0,2 point par an",
+          "modelled": false,
+          "source": {
+            "label": "programmes-2027.fr, fiche Marine Tondelier recensant « Pour une prospérité écologique » (données au 04/12/2026)",
+            "url": "https://programmes-2027.fr/candidats/tondelier/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "text": "Refuser la retraite par capitalisation et la retraite à points",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier citant « Pour une prospérité écologique » avec pagination (non daté, consulté le 05/12/2026)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Ajouter aux critères de pénibilité un critère relatif aux risques psychosociaux",
+          "modelled": false,
+          "source": {
+            "label": "programmes-2027.fr, fiche Marine Tondelier recensant « Pour une prospérité écologique » (données au 04/12/2026)",
+            "url": "https://programmes-2027.fr/candidats/tondelier/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "text": "Viser le retour à la retraite à 60 ans avec 40 annuités, en commençant par abroger la réforme de 2023 (accord LFI-Écologistes)",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Ce que contient l'accord entre les insoumis et les écologistes », 01/12/2026",
+            "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+            "date": "2026-12-01"
+          }
         }
       ]
     },
@@ -1867,7 +2092,7 @@
       "label": "Éric Zemmour",
       "sortName": "Zemmour",
       "party": "Reconquête",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-05",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1939,6 +2164,24 @@
           "source": {
             "label": "Politique Matin, « Éric Zemmour sur CNEWS propose la retraite à 65 ans », 26/11/2026",
             "url": "https://www.politiquematin.fr/eric-zemmour-cnews-europe-1-retraite-65-ans-26-novembre-2026",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "text": "Viser à terme un système de retraite intégralement par capitalisation, la transition étant financée par la baisse des dépenses publiques et la hausse du taux d'emploi",
+          "modelled": false,
+          "source": {
+            "label": "Europe 1 via Head Topics, « Éric Zemmour : programme, retraites, Ukraine et médias lors de son passage à Objectif Élysée 2027 », 26/11/2026",
+            "url": "https://fr.headtopics.com/news/eric-zemmour-programme-retraites-ukraine-et-medias-lors-90220967",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "text": "Écarter un relèvement de l'âge légal à 70 ans",
+          "modelled": false,
+          "source": {
+            "label": "Europe 1 via Head Topics, « Éric Zemmour : programme, retraites, Ukraine et médias lors de son passage à Objectif Élysée 2027 », 26/11/2026",
+            "url": "https://fr.headtopics.com/news/eric-zemmour-programme-retraites-ukraine-et-medias-lors-90220967",
             "date": "2026-11-26"
           }
         }
@@ -3443,7 +3686,7 @@
       "label": "Dominique de Villepin",
       "sortName": "Villepin",
       "party": "La France humaniste",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-05",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3511,6 +3754,42 @@
             "label": "Econostrum, entretien France Inter du 23/06/2025",
             "url": "https://econostrum.info/traumatisme-64-ans-vision-de-villepin-retraite/",
             "date": "2025-06-24"
+          }
+        },
+        {
+          "text": "Laisser chacun partir à l'âge de son choix selon une formule universelle (points, valeur du point, espérance de vie selon le métier) ; point fixé chaque année par les partenaires sociaux",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 16, proposition 162 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "text": "Fusionner régime général et Agirc-Arrco dans un étage par points géré par les partenaires sociaux ; compenser pénibilité et écarts d'espérance de vie par des points financés par un fonds dédié",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 16, proposition 162 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "text": "Accorder des trimestres associatifs pour la retraite aux bénévoles exerçant des responsabilités régulières pendant plusieurs années",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 17, proposition 166 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "text": "Verser les dividendes des autoroutes renationalisées sur les livrets personnels des Français au Fonds France, au titre de la retraite par capitalisation publique",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 23, proposition 231 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+            "date": "2026-11-20"
           }
         }
       ],

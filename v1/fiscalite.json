@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-04",
+  "publishedAt": "2026-12-05",
   "cotisations": {
     "pass": 48060,
     "oldAgeCapped": 0.069,
@@ -823,6 +823,16 @@
             "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
             "date": "2026-12-03"
           }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Étendre l'assiette de financement du modèle social à l'IA, en prélevant là où l'IA crée de la valeur",
+          "modelled": false,
+          "source": {
+            "label": "Maddyness (débat IA du 4 décembre)",
+            "url": "https://www.maddyness.com/2026/12/04/presidentielle-2027-ce-quil-faut-retenir-du-debat-sur-lia-avec-le-pen-retailleau-attal-philippe-et-glucksmann/",
+            "date": "2026-12-04"
+          }
         }
       ]
     },
@@ -841,9 +851,9 @@
         "qfFullShareSecondChild": {
           "value": true,
           "source": {
-            "label": "Part fiscale pleine dès le deuxième enfant (contre-budget ; Europe 1, 25/10/2026), recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-10-25"
+            "label": "LCP, mesures jeunes et familles du contre-budget RN 2027, 06/10/2026",
+            "url": "https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-co",
+            "date": "2026-10-06"
           }
         },
         "youngFounderExemptionYears": {
@@ -862,30 +872,32 @@
       "measures": [
         {
           "theme": "SOCIETES",
-          "text": "Impôt sur les sociétés à cinq tranches, la plus haute « supérieure à celle qui existe actuellement » pour les grandes entreprises ; surtaxe des grands groupes supprimée ; taux et seuils non publiés",
+          "text": "Impôt sur les sociétés progressif à cinq tranches, à recettes constantes : baisse pour les PME, hausse pour les ETI et grandes entreprises ; surtaxe des grands groupes supprimée ; taux et seuils non publiés",
           "modelled": false,
           "source": {
-            "label": "Upside24, débat de Reims diffusé sur LCI le 25/11/2026",
-            "url": "https://www.upside24.com/articles/marine-le-pen-impot-societes-cinq-tranches",
-            "date": "2026-11-26"
+            "label": "Légifiscal, proposition RN d'IS à cinq tranches (débat LCI), 27/11/2026",
+            "url": "https://www.legifiscal.fr/actualites-fiscales/4748-proposition-rn-bareme-progressif-is-5-t",
+            "date": "2026-11-27"
           }
         },
         {
           "theme": "REVENU",
-          "text": "Exonération d'impôt sur le revenu pour les moins de 30 ans (l'app l'applique au salaire du déclarant)",
+          "text": "Exonération d'impôt sur le revenu pour les moins de 30 ans, jusqu'à quatre fois le Smic (2 Md€ par an) ; l'app l'applique au salaire du déclarant, sans le plafond",
           "modelled": true,
           "source": {
-            "label": "Livret « La France entreprend », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "LCP, mesures jeunes et familles du contre-budget RN 2027, 06/10/2026",
+            "url": "https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-co",
+            "date": "2026-10-06"
           }
         },
         {
           "theme": "REVENU",
-          "text": "Part fiscale pleine dès le deuxième enfant ; barème de l'impôt et CSG indexés sur l'inflation",
+          "text": "Part fiscale pleine dès le deuxième enfant (3,5 Md€ en 2027) ; barème de l'impôt et CSG indexés sur l'inflation",
           "modelled": true,
           "source": {
-            "label": "Contre-budget RN 2026, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "LCP, mesures jeunes et familles du contre-budget RN 2027, 06/10/2026",
+            "url": "https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-co",
+            "date": "2026-10-06"
           }
         },
         {
@@ -951,6 +963,116 @@
             "label": "Politique Matin, entretien LCI du 25/11/2026",
             "url": "https://www.politiquematin.fr/marine-le-pen-lci-salaires-cotisations-petits-patrons-25-novembre-2026",
             "date": "2026-11-25"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer pendant cinq ans des cotisations afférentes les hausses de salaire de 10 % décidées par l'employeur, jusqu'à 3 Smic",
+          "modelled": false,
+          "source": {
+            "label": "Économie Matin, entretien LCI du 25/11/2026",
+            "url": "https://www.economiematin.fr/?p=244478",
+            "date": "2026-11-25"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Supprimer la contribution de vie étudiante et de campus (CVEC, 105 €)",
+          "modelled": false,
+          "source": {
+            "label": "LCP, mesures jeunes et familles du contre-budget RN, 06/10/2026",
+            "url": "https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-comment-le-rn-veut",
+            "date": "2026-10-06"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Relever le plafond d'exonération des dons familiaux en argent (montant non précisé)",
+          "modelled": false,
+          "source": {
+            "label": "LCP, mesures jeunes et familles du contre-budget RN, 06/10/2026",
+            "url": "https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-comment-le-rn-veut",
+            "date": "2026-10-06"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Instaurer une taxe sur les bureaux vacants (taux non précisé)",
+          "modelled": false,
+          "source": {
+            "label": "SeLoger, programme logement de M. Le Pen, 28/09/2026",
+            "url": "https://edito.seloger.com/actualites/france/hlm-dpe-bureaux-vides-programme-de-marine-pen-logement-article-23716.html",
+            "date": "2026-09-28"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Réformer le malus automobile pour pénaliser les véhicules produits dans des conditions polluantes et favoriser ceux fabriqués en France",
+          "modelled": false,
+          "source": {
+            "label": "Vert, contre-budget RN 2027 (énergie, agences), 07/10/2026",
+            "url": "https://vert.eco/chaleurs-actuelles/marine-le-pen-presente-le-contre-budget-du-rn-pour-2027-une-attaque-contre-les-renouvelables-et-les-agences-environnementales/",
+            "date": "2026-10-07"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Réformer l'octroi de mer dans les outre-mer (modalités non précisées)",
+          "modelled": false,
+          "source": {
+            "label": "LCP, propositions pour les outre-mer, 27/11/2026",
+            "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Pour les carburants, combiner un taux de TVA intermédiaire et une baisse d'accise, le droit européen excluant un taux réduit",
+          "modelled": false,
+          "source": {
+            "label": "Les Énergies renouvelables (ECOinfos), programme énergie RN, 19/10/2026",
+            "url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/baisse-de-la-tva-arret-du-photovoltaique-ce-que-le-programme-energie-du-rn-changerait-pour-les-menages-2302/",
+            "date": "2026-10-19"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Supprimer plus de 120 taxes jugées complexes, peu rentables ou inutiles",
+          "modelled": false,
+          "source": {
+            "label": "France Transactions, contre-budget RN 2027, 06/10/2026",
+            "url": "https://www.francetransactions.com/actus/actualites-socio-economiques/proposition-rn-budget-2027.html",
+            "date": "2026-10-06"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Surtaxer les parcs éoliens terrestres et en mer (amendements RN)",
+          "modelled": false,
+          "source": {
+            "label": "Vert, contre-budget RN 2027 (énergie, agences), 07/10/2026",
+            "url": "https://vert.eco/chaleurs-actuelles/marine-le-pen-presente-le-contre-budget-du-rn-pour-2027-une-attaque-contre-les-renouvelables-et-les-agences-environnementales/",
+            "date": "2026-10-07"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Supprimer la redevance versée à l'État par les exploitants de gisements de pétrole et de gaz (amendement RN)",
+          "modelled": false,
+          "source": {
+            "label": "Vert, contre-budget RN 2027 (énergie, agences), 07/10/2026",
+            "url": "https://vert.eco/chaleurs-actuelles/marine-le-pen-presente-le-contre-budget-du-rn-pour-2027-une-attaque-contre-les-renouvelables-et-les-agences-environnementales/",
+            "date": "2026-10-07"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer une taxe sur les transactions financières intrajournalières (3 Md€, contre-budget 2026)",
+          "modelled": false,
+          "source": {
+            "label": "DetteDeLaFrance.fr, annexe du contre-budget RN 2026 (non daté, consulté le 05/12/2026)",
+            "url": "https://dettedelafrance.fr/presidentielle-2027/rassemblement-national",
+            "date": "2026-12-05"
           }
         }
       ]
@@ -1711,6 +1833,116 @@
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-09-15"
           }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser la TVA sur les carburants de 20 % à 5,5 %, soit environ 30 centimes de moins par litre d'essence selon le candidat",
+          "modelled": false,
+          "source": {
+            "label": "AFP via Connaissance des énergies – « Prix de l'énergie : Roussel (PCF) appelle à se mobiliser sur les ronds-points », 11/09/2026",
+            "url": "https://www.connaissancedesenergies.org/afp/prix-de-lenergie-roussel-pcf-appelle-a-se-mobiliser-sur-les-ronds-points-260911",
+            "date": "2026-09-11"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser la TVA sur l'énergie (gaz et électricité), taux non précisé sur le site de campagne",
+          "modelled": false,
+          "source": {
+            "label": "fabienroussel2027.fr – « Diminution de 30 % des prix du gaz et de l'électricité » (non daté, consulté le 05/12/2026)",
+            "url": "https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer le kérosène et instaurer une taxation progressive des billets d'avion selon le nombre de voyages, plus une taxe sur l'aviation d'affaires",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Mobilité » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Renforcer le malus écologique sur les très gros véhicules et modifier le barème de la taxe sur la masse en ordre de marche",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Mobilité » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Taxer davantage les transmissions de patrimoines importants (seuil et taux non précisés)",
+          "modelled": false,
+          "source": {
+            "label": "FranceTransactions – « Présidentielle 2027 : impôt sur le revenu, droits de succession… Que proposent les candidats ? », 26/11/2026",
+            "url": "https://www.francetransactions.com/actus/actualites-socio-economiques/presidentielle-2027-impot-fiscalite.html",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Supprimer progressivement la CSG au profit des cotisations sociales",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Supprimer progressivement les exonérations de cotisations patronales (80 Md€ en 2024) et les conditionner à des créations d'emplois",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Moduler les taux de cotisations patronales selon le rapport masse salariale / valeur ajoutée de l'entreprise",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer une contribution sur les revenus financiers des entreprises (base de 592 Md€ ; un taux de 10 % rapporterait 59 Md€ la première année)",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Sécurité sociale » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/33060/attachments/original/1758719782/document_-_cahier_se%CC%81cu_v2.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Majorer la taxation des sociétés concessionnaires d'autoroutes pour financer le permis gratuit des moins de 25 ans",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Mobilité » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Doubler la taxe sur les bureaux en zone premium pour financer les transports",
+          "modelled": false,
+          "source": {
+            "label": "PCF – cahier programmatique « Mobilité » (non daté, consulté le 05/12/2026)",
+            "url": "https://assets.nationbuilder.com/pcf/pages/36198/attachments/original/1766073432/document_-_cahier_mobilite_ppp.pdf",
+            "date": "2026-12-05"
+          }
         }
       ]
     },
@@ -1775,6 +2007,156 @@
             "label": "L'Info Durable, conférence de presse des Écologistes, 27/08/2026",
             "url": "https://www.linfodurable.fr/politique/les-ecologistes-veulent-taxer-davantage-les-heritages-des-plus-fortunes-58714",
             "date": "2026-08-27"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer un impôt minimal sur les bénéfices des sociétés de plus de 1 Md€ de chiffre d'affaires et porter la taxe sur les services numériques de 3 % à 5 %",
+          "modelled": false,
+          "source": {
+            "label": "programmes-2027.fr, fiche Marine Tondelier recensant « Pour une prospérité écologique » (données au 04/12/2026)",
+            "url": "https://programmes-2027.fr/candidats/tondelier/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Porter la taxe sur les transactions financières de 0,4 % à 0,7 %",
+          "modelled": false,
+          "source": {
+            "label": "Vert, « Ce que contient le programme de Marine Tondelier sur l'écologie », 18/11/2026",
+            "url": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Instaurer une taxe exceptionnelle sur les superprofits pétroliers, gaziers et du transport maritime",
+          "modelled": false,
+          "source": {
+            "label": "Vert, « Ce que contient le programme de Marine Tondelier sur l'écologie », 18/11/2026",
+            "url": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Taxer à 3 % les recettes publicitaires des plateformes pour financer l'audiovisuel public",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier citant « Pour une prospérité écologique » avec pagination (non daté, consulté le 05/12/2026)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Étendre aux plateformes de streaming la taxe finançant le CNC",
+          "modelled": false,
+          "source": {
+            "label": "programmes-2027.fr, fiche Marine Tondelier recensant « Pour une prospérité écologique » (données au 04/12/2026)",
+            "url": "https://programmes-2027.fr/candidats/tondelier/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Financer la recherche en santé environnementale par une taxe sur le chiffre d'affaires des industries les plus polluantes",
+          "modelled": false,
+          "source": {
+            "label": "Observatoire 2027 du cabinet Devorsine, fiche Marine Tondelier (non daté, consulté le 05/12/2026)",
+            "url": "https://www.devorsine.com/publications/observatoire-2027/marine-tondelier.html",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Relever de 3 points la CSG sur les revenus du capital",
+          "modelled": false,
+          "source": {
+            "label": "programmes-2027.fr, fiche Marine Tondelier recensant « Pour une prospérité écologique » (données au 04/12/2026)",
+            "url": "https://programmes-2027.fr/candidats/tondelier/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Rationaliser et désindexer les exonérations de cotisations sociales et supprimer celles au-delà de 1,6 Smic",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier citant « Pour une prospérité écologique » avec pagination (non daté, consulté le 05/12/2026)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Créer une cotisation patronale additionnelle de 0,1 %, modulable selon la prévention, pour financer le congé climatique",
+          "modelled": false,
+          "source": {
+            "label": "Économie Matin, congé climatique défendu par M. Tondelier sur franceinfo le 02/12/2026 (non daté, consulté le 05/12/2026)",
+            "url": "https://www.economiematin.fr/conge-climatique-canicule-cinq-jours-cotisation-patronale-decembre-2026",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Rétablir l'impôt sur la fortune avec une composante climatique et étendre l'exit tax",
+          "modelled": false,
+          "source": {
+            "label": "programmes-2027.fr, fiche Marine Tondelier recensant « Pour une prospérité écologique » (données au 04/12/2026)",
+            "url": "https://programmes-2027.fr/candidats/tondelier/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Taxer au barème les plus-values latentes lors des héritages supérieurs à 4 M€",
+          "modelled": false,
+          "source": {
+            "label": "Observatoire 2027 du cabinet Devorsine, fiche Marine Tondelier (non daté, consulté le 05/12/2026)",
+            "url": "https://www.devorsine.com/publications/observatoire-2027/marine-tondelier.html",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Instaurer une surtaxe sur les logements vacants modulée selon le nombre de logements détenus",
+          "modelled": false,
+          "source": {
+            "label": "programmes-2027.fr, fiche Marine Tondelier recensant « Pour une prospérité écologique » (données au 04/12/2026)",
+            "url": "https://programmes-2027.fr/candidats/tondelier/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Relever la taxe sur les billets d'avion et le taux de TVA applicable au transport aérien, et taxer davantage les jets privés",
+          "modelled": false,
+          "source": {
+            "label": "Vert, « Ce que contient le programme de Marine Tondelier sur l'écologie », 18/11/2026",
+            "url": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Réduire les niches fiscales favorables aux énergies fossiles",
+          "modelled": false,
+          "source": {
+            "label": "Vert, « Ce que contient le programme de Marine Tondelier sur l'écologie », 18/11/2026",
+            "url": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Instaurer un malus sur la mode jetable (fast fashion)",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier citant « Pour une prospérité écologique » avec pagination (non daté, consulté le 05/12/2026)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-05"
           }
         }
       ]
@@ -1918,6 +2300,16 @@
             "label": "« Objectif Élysée 2027 » (CNews/Europe 1), annonces fiscales du 26/11/2026",
             "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
             "date": "2026-11-26"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer d'impôt sur le revenu les revenus d'activité des médecins retraités qui reprennent une activité",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, « Présidentielle 2027 : santé, justice, éducation, culture… que retenir du grand oral des candidats sur les services publics », 12/11/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "date": "2026-11-12"
           }
         }
       ]
@@ -3432,22 +3824,25 @@
         "cvae": {
           "value": null,
           "source": {
-            "label": "La France humaniste, « 20 propositions », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 23",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+            "date": "2026-11-20"
           }
         },
         "c3s": {
           "value": null,
           "source": {
-            "label": "La France humaniste, « 20 propositions », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 23",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+            "date": "2026-11-20"
           }
         },
         "cfeCoefficient": {
           "value": 0,
           "source": {
-            "label": "La France humaniste, « 20 propositions », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 23",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+            "date": "2026-11-20"
           }
         }
       },
@@ -3477,41 +3872,42 @@
         },
         {
           "theme": "REVENU",
-          "text": "Transfert de plus de 200 Md€ de cotisations vers une CSG universelle, pour une hausse moyenne de 200 € nets par mois ; taux de CSG non publié",
+          "text": "Bascule sur dix ans de plus de 200 Md€ de cotisations non contributives vers la CSG : environ 200 € nets par mois en moyenne, plus de 100 € au Smic ; taux de CSG non publié",
           "modelled": false,
           "source": {
-            "label": "Var-Actu, 20/11/2026",
-            "url": "https://www.varactu.fr/dominique-de-villepin-se-lance-dans-la-course-a-lelysee-avec-258-propositions/",
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 12",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
             "date": "2026-11-20"
           }
         },
         {
           "theme": "REVENU",
-          "text": "Suppression d'environ 400 niches fiscales et sociales ; neuf grands impôts et un code fiscal de 40 pages",
+          "text": "Suppression en cinq ans de toutes les niches fiscales et sociales, par paliers d'environ 35 Md€ par an ; plus de 400 taxes remplacées par neuf impôts",
           "modelled": false,
           "source": {
-            "label": "« Big Bang : la règle républicaine » (La France humaniste), recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-08-28"
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 5",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+            "date": "2026-11-20"
           }
         },
         {
           "theme": "PRODUCTION",
-          "text": "Suppression des impôts de production (l'app retire CVAE, C3S et CFE)",
+          "text": "Suppression des impôts de production, intégrés à l'impôt sur les sociétés ; le programme ne nomme pas les impôts visés, l'app retire CVAE, C3S et CFE",
           "modelled": true,
           "source": {
-            "label": "La France humaniste, « 20 propositions », recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 23",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+            "date": "2026-11-20"
           }
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Créer une bourse pour donner une part d'héritage à ceux qui n'en ont pas, sans montant ni financement précisés",
+          "text": "Part d'héritage pour ceux qui n'en ont pas : surcroît de droits de succession versé à parts égales sur des comptes bloqués ouverts à chaque naissance ; montant non chiffré",
           "modelled": false,
           "source": {
-            "label": "LCP, « Conversation française » avec Dominique de Villepin, 01/12/2026",
-            "url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
-            "date": "2026-12-01"
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
           }
         },
         {
@@ -3522,6 +3918,166 @@
             "label": "LCP, « Conversation française » avec Dominique de Villepin, 01/12/2026",
             "url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
             "date": "2026-12-01"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Instaurer une CSG à taux unique pour tous, assiette élargie aux dépenses d'intelligence artificielle ; taux non publié",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Dominique Villepin veut une \"nouvelle abolition des privilèges\" et un \"big bang\" fiscal », 28/08/2026",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un",
+            "date": "2026-08-28"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Créer un chèque fiscal associatif de 30 € par contribuable déclarant, à verser à des associations ou à un fonds citoyen",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 17, proposition 168 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Accorder aux retraités titulaires de la carte du citoyen engagé un abattement de 10 % de l'impôt sur le revenu",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 17, proposition 165 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Redéployer une partie des exonérations de cotisations patronales supprimées pour financer 150 000 emplois associatifs",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 17, proposition 170 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Remplacer la taxe foncière par une taxe sur le foncier nu (non bâti), affectée aux collectivités qui en modulent le taux, avec péréquation entre communes",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 12, proposition 109 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer jusqu'à 100 000 € par bénéficiaire les successions et donations à des personnes hors famille sans lien de subordination",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 17, proposition 172 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer de droits de succession la transmission de son vivant du capital et de la direction d'une entreprise, sous conservation des titres (réforme du pacte Dutreil)",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 23, proposition 235 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Défiscaliser intégralement les transmissions réalisées de son vivant, en contrepartie d'une imposition unique et renforcée des successions",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Dominique Villepin veut une \"nouvelle abolition des privilèges\" et un \"big bang\" fiscal », 28/08/2026",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un",
+            "date": "2026-08-28"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Moduler les accises pour maintenir le carburant entre 1,75 et 2,50 €/litre et encadrer le prix du gaz entre une et deux fois celui de l'électricité",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 1, proposition 004 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Créer une taxe environnementale intégrant une tarification carbone et une taxe de prévention regroupant les taxes comportementales et sanitaires",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 5, proposition 048 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Réorienter la fiscalité gaz/électricité en faveur de l'électricité, supprimer les CEE sur l'électricité et la part abonnement de la CTA",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 12, proposition 116 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Instaurer une taxe à l'acte sur les contenus culturels ou de divertissement générés par IA, finançant la création humaine",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 24, proposition 245 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer les billets d'entrée des grandes salles et festivals lucratifs pour financer les petites salles de spectacle",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 24, proposition 248 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Assujettir à la CSG la consommation de tokens d'IA des entreprises pour financer la protection sociale",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 16, proposition 159 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Scinder le crédit d'impôt recherche en deux options : taux majoré et contrôlé pour la deeptech, abattement semi-automatique plus faible pour les autres",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 21, proposition 213 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Financer un fonds européen de la création par des prélèvements sur les profits des plateformes, maisons de vente et moteurs d'IA",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 11, proposition 103 (présenté le 20/11/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+            "date": "2026-11-20"
           }
         }
       ]
