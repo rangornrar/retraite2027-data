@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-05",
+  "publishedAt": "2026-12-07",
   "cotisations": {
-    "pass": 48060,
+    "pass": 48900,
     "oldAgeCapped": 0.069,
     "oldAgeUncapped": 0.004,
     "agircT1": 0.0401,
     "agircT2": 0.0972,
     "cet": 0.0014,
-    "source": "Taux salariés 2026 du secteur privé : vieillesse 6,90 % + 0,40 %, Agirc-Arrco et CEG 4,01 % / 9,72 %, CET 0,14 %"
+    "source": "PASS 2027 : 48 900 € (arrêté du 18 novembre 2026, JO du 28 novembre 2026) ; taux salariés 2026 du secteur privé : vieillesse 6,90 % + 0,40 %, Agirc-Arrco et CEG 4,01 % / 9,72 %, CET 0,14 %"
   },
   "reference": {
     "id": "loi-actuelle",
@@ -1544,6 +1544,246 @@
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-10-14"
           }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Porter la taxe sur les services numériques (« taxe GAFAM ») à 15 %",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles », 14/10/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Relever la taxe sur les transactions financières et la taxation des rachats d'actions",
+          "modelled": false,
+          "source": {
+            "label": "LFI, « Comment nous allons remettre de l'ordre dans les comptes publics » (contre-budget 2027, présenté le 14/10/2026)",
+            "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Taxer les crypto-actifs",
+          "modelled": false,
+          "source": {
+            "label": "LFI, « Comment nous allons remettre de l'ordre dans les comptes publics » (contre-budget 2027, présenté le 14/10/2026)",
+            "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Raboter ou supprimer les niches fiscales et sociales jugées injustes ou inefficaces, dont le pacte Dutreil et le crédit d'impôt recherche",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles », 14/10/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer le crédit d'impôt recherche au profit de dotations récurrentes à la recherche publique",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 4, ch. 2 « Élever le niveau d'éducation et de savoirs »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Transformer les réductions d'impôt restantes en crédits d'impôt",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 2, ch. 2 « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Rendements annoncés : taxe Zucman 15 Md€, réforme des successions 20 Md€ la 1re année, taxe multinationales 5 Md€, superprofits 5 Md€, lutte contre la fraude 2 Md€",
+          "modelled": false,
+          "source": {
+            "label": "LFI, « Comment nous allons remettre de l'ordre dans les comptes publics » (contre-budget 2027, présenté le 14/10/2026)",
+            "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Instaurer un impôt universel lié à la nationalité pour les personnes et fondé sur l'activité réelle en France pour les entreprises",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 2, ch. 2 « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Fusionner cotisations sociales et CSG dans une cotisation sociale universelle avec une part progressive",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer la CJIP pour la fraude fiscale, le « verrou de Bercy » et les montages d'arbitrage de dividendes ; augmenter fortement les effectifs du contrôle fiscal",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 2, ch. 2 « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les avantages fiscaux des rachats par endettement (LBO)",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 2, ch. 3 « Un pacte productif pour répondre aux besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Défiscaliser les pensions alimentaires, jusqu'aux 25 ans de l'enfant en études",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Comment nous allons garantir les droits des enfants »",
+            "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+            "date": "2026-11-19"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Rétablir une taxe d'habitation progressive selon les revenus et la valeur du logement, dont 80 % des ménages seraient exonérés",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 5, ch. 3 « Une France sans déserts de droits »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Instaurer une taxe unique sur les logements vacants, progressive selon le nombre de logements vacants détenus",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 5, ch. 3 « Une France sans déserts de droits »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Supprimer la niche fiscale des meublés de tourisme",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 5, ch. 3 « Une France sans déserts de droits »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Renforcer l'exit tax en complément de la garantie d'impôt de 2 % sur le patrimoine des centimillionnaires (« taxe Zucman »)",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 2, chap. 2 « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Intégrer dans les droits de succession l'ensemble des dons et héritages reçus au cours de la vie",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 2, chap. 2 « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Supprimer les avantages fiscaux sur l'épargne investie à l'étranger, notamment l'assurance-vie",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 1, chap. 2 « Produire nous-mêmes pour répondre aux besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les privilèges fiscaux liés au mécénat culturel",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 4, chap. 3 « Humaniser par la culture et le sport »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Augmenter la taxation des retransmissions sportives et créer une taxe sur les transferts de joueurs",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 4, chap. 3 « Humaniser par la culture et le sport »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Réformer la taxation des armateurs, y compris la taxe au tonnage",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 4, chap. 5 « Entrer en mer sans saccage »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer les niches fiscales sur le kérosène",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 1, chap. 2 « Produire nous-mêmes pour répondre aux besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Financer l'audiovisuel public par une contribution dédiée, universelle et progressive",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 5, chap. 1 « Le pouvoir au peuple »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Financer les droits sociaux des artistes-auteurs par une hausse de cotisation des diffuseurs",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 4, chap. 3 « Humaniser par la culture et le sport »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+            "date": "2026-11-07"
+          }
         }
       ]
     },
@@ -1762,6 +2002,146 @@
             "label": "Kohen Avocats, synthèse des propositions sur l'impôt sur le revenu, 29/11/2026",
             "url": "https://kohenavocats.com/impot-sur-le-revenu-exoneration-moins-30-ans-14-tranches-quotient-familial-presidentielle-2027-candidats-constitution/",
             "date": "2026-11-29"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer de cotisations salariales et patronales (hors CSG-CRDS) les heures au-delà d'un seuil « zéro cotisation » de 1 623 heures par an, avec annualisation",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer le forfait social sur l'intéressement et l'épargne retraite, maintenu à 20 % sur la participation obligatoire",
+          "modelled": false,
+          "source": {
+            "label": "Les Républicains, livret « Produire plus : nos propositions pour la France »",
+            "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+            "date": "2026-02-01"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Instaurer un suramortissement fiscal des investissements industriels productifs",
+          "modelled": false,
+          "source": {
+            "label": "Les Républicains, livret « Produire plus : nos propositions pour la France »",
+            "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+            "date": "2026-02-01"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Instaurer un suramortissement de 100 % sur trois ans des investissements productifs dans l'IA et la robotique",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer un crédit d'impôt de 30 % pour la dépollution des friches et un malus pour les terrains laissés en l'état",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Différer le paiement des droits de donation et de succession sur les entreprises productives jusqu'à leur cession",
+          "modelled": false,
+          "source": {
+            "label": "Les Républicains, livret « Produire plus : nos propositions pour la France »",
+            "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+            "date": "2026-02-01"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Créer un différé automatique des droits de transmission des exploitations agricoles jusqu'à la cession ou la liquidation, à côté du Dutreil",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Créer un statut unique du bailleur privé avec amortissement du bâti de 4 % par an et option au prélèvement forfaitaire de 30 % pour les biens amortis",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer sur cinq ans l'exonération d'impôt sur les sociétés des bailleurs sociaux, le produit étant reversé au Fonds national des aides à la pierre",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exonérer d'impôt sur le revenu pendant cinq ans les talents tech expatriés qui reviennent en France",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer la contribution patronale sur l'actionnariat salarié, le gain étant imposé en plus-value si le salarié prend un risque réel",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer le plafond de 500 000 € du crédit d'impôt famille et relever le plafond d'exonération de l'aide à la garde d'enfant de 2 421 à 7 000 € par salarié",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Porter le plafond de déduction des versements PER à 50 000 € par an, avec crédit d'impôt de 30 % pour les non-imposables et rente défiscalisée à 25 %",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Réduire les cotisations patronales non contributives et garantir la stabilité des prélèvements sur les entreprises pendant au moins cinq ans",
+          "modelled": false,
+          "source": {
+            "label": "Les Républicains, livret « Produire plus : nos propositions pour la France »",
+            "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+            "date": "2026-02-01"
           }
         }
       ]
@@ -3727,6 +4107,36 @@
             "label": "Sud Radio, recensé par PresiTracker2027",
             "url": "https://presitracker2027.fr/themes/fis",
             "date": "2026-09-15"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Baisser les cotisations salariales et patronales en basculant une partie de leur financement vers la CSG",
+          "modelled": false,
+          "source": {
+            "label": "RMC – entretien (vidéo)",
+            "url": "https://www.youtube.com/watch?v=bCJ6pPsDXMI&t=894s",
+            "date": "2026-10-22"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Instaurer une « taxe flottante » sur les carburants, dont le niveau baisse quand les prix montent",
+          "modelled": false,
+          "source": {
+            "label": "Chaîne de Natacha Polony – Taxe flottante sur les carburants (vidéo)",
+            "url": "https://www.npolony.fr/videos?v=wmRDCxnwNQs",
+            "date": "2026-09-17"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Porter le crédit d'impôt pour services à la personne à 70 % pour les services essentiels et 30 % pour les services d'agrément",
+          "modelled": false,
+          "source": {
+            "label": "RMC/BFM – émission sur les services à la personne (vidéo)",
+            "url": "https://www.youtube.com/watch?v=TbV4YmuRMjY&t=730s",
+            "date": "2026-11-04"
           }
         }
       ]

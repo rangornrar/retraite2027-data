@@ -1,8 +1,8 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-05",
+  "publishedAt": "2026-12-07",
   "constants": {
-    "pass": 48060,
+    "pass": 48900,
     "pointPurchase": 20.1877,
     "pointValue": 1.4587,
     "rateT1": 0.062,
@@ -11,9 +11,9 @@
     "socialComplementary": 0.101,
     "sources": [
       {
-        "label": "PASS 2026 : 48 060 €",
-        "url": "https://www.legisocial.fr/reperes-sociaux/plafond-securite-sociale-2026.html",
-        "date": "2026-01-01"
+        "label": "PASS 2027 : 48 900 € (arrêté du 18 novembre 2026, JO du 28 novembre 2026, applicable au 1er janvier 2027)",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15386",
+        "date": "2026-12-02"
       },
       {
         "label": "Point Agirc-Arrco : prix d'achat 20,1877 €, valeur de service 1,4587 € au 1er novembre 2026 (+1,4 %)",
@@ -1348,7 +1348,7 @@
       "label": "Jean-Luc Mélenchon",
       "sortName": "Mélenchon",
       "party": "La France insoumise",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-07",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1356,22 +1356,29 @@
         "legalAge": {
           "value": "60y0m",
           "source": {
-            "label": "Programme LFI, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/candidats/melenchon/programme/retraite"
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
           }
         },
         "requiredQuarters": {
           "value": 160,
           "source": {
-            "label": "Programme LFI, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/candidats/melenchon/programme/retraite"
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
           }
         },
         "startAgeRules": {
           "status": "unspecified"
         },
         "decotePerQuarter": {
-          "status": "unspecified"
+          "value": 0,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
+          }
         },
         "decoteMaxQuarters": {
           "status": "unspecified"
@@ -1399,8 +1406,9 @@
           "text": "Abroger la réforme portant l'âge à 64 ans et rétablir la retraite à 60 ans à taux plein avec 40 annuités",
           "modelled": true,
           "source": {
-            "label": "Programme LFI, cité par votons-2027.fr",
-            "url": "https://votons-2027.fr/candidats/melenchon/programme/retraite"
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
           }
         },
         {
@@ -1436,6 +1444,114 @@
             "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
             "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
             "date": "2026-11-19"
+          }
+        },
+        {
+          "text": "Abroger la réforme de 2023 par décret, avec un retour d'abord à 62 ans (coût annoncé 9 Md€), puis atteindre 60 ans et 40 annuités au cours du mandat",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, « Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles », 14/10/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "text": "Supprimer la décote",
+          "modelled": true,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "text": "Revenir sur la non-compensation par l'État des exonérations de cotisations sociales",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "text": "Interdire au Fonds de réserve pour les retraites d'investir dans des secteurs polluants",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "text": "Refuser la désindexation des pensions et les indexer sur l'inflation",
+          "modelled": false,
+          "source": {
+            "label": "LFI, « Comment nous allons remettre de l'ordre dans les comptes publics » (contre-budget 2027, présenté le 14/10/2026)",
+            "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "text": "Interdire les « retraites chapeau »",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 2, ch. 2 « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "text": "Rétablir les facteurs de pénibilité supprimés en 2017 et créer des critères liés aux contraintes émotionnelles",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 3 « Entrer pleinement dans l'ère de l'émancipation des femmes »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "text": "Intégrer les périodes de stage et d'apprentissage dans le calcul des droits à retraite",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 3, ch. 1 « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "text": "Maintenir l'AAH pour les retraités dont la pension est inférieure à son montant",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Comment nous allons lever les obstacles à l'accès aux droits et en finir avec le validisme »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "text": "Réformer la protection sociale agricole pour garantir une retraite digne aux agriculteurs",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun (éd. 2027), partie 1, ch. 3 « Les grands chantiers de la bifurcation écologique »",
+            "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "text": "Préserver la retraite anticipée des travailleurs forestiers et reconnaître la pénibilité de leurs métiers",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun 2027, partie 4, chap. 1 « Les nouveaux droits de l'espèce : protéger les biens communs »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+            "date": "2026-11-07"
+          }
+        },
+        {
+          "text": "Accorder des trimestres de retraite aux élus locaux dans un statut de l'élu",
+          "modelled": false,
+          "source": {
+            "label": "Mélenchon 2027, plan thématique « Ruralité »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+            "date": "2026-10-09"
           }
         }
       ]
@@ -1652,7 +1768,7 @@
       "label": "Bruno Retailleau",
       "sortName": "Retailleau",
       "party": "Les Républicains",
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-07",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1666,7 +1782,12 @@
           }
         },
         "requiredQuarters": {
-          "status": "unspecified"
+          "value": 172,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
         },
         "startAgeRules": {
           "status": "unspecified"
@@ -1762,6 +1883,87 @@
             "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
             "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
             "date": "2026-11-19"
+          }
+        },
+        {
+          "text": "Annuler la décote dès 65 ans (au lieu de 67) et garantir le taux plein à 65 ans pour les carrières incomplètes",
+          "modelled": true,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "text": "Accorder le taux plein dès 63 ans après une carrière complète de 43 ans, et exonérer de cotisations retraite et chômage ceux qui continuent (+14 % de salaire net environ)",
+          "modelled": true,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "text": "Majorer la pension de 5 % par année travaillée à temps plein après 65 ans",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "text": "Permettre après 65 ans le cumul pension-salaire jusqu'à 24 heures par semaine sans cotisations ni délai de carence",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "text": "Remplacer la surcote et le cumul emploi-retraite par un dispositif unique, la pension étant réduite de 30 % des revenus d'activité après l'âge légal",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, « La fête est finie » : Retailleau veut supprimer les 35 heures…, 07/01/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi",
+            "date": "2026-01-07"
+          }
+        },
+        {
+          "text": "Maintenir les départs à 62 ans pour inaptitude et à 55 ans pour les travailleurs handicapés ; aménagements de fin de carrière dès 63 ans",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "text": "Créer un capital retraite individuel bloqué jusqu'au départ et protégé par la Constitution, pour salariés du privé et du public, sans hausse des prélèvements",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "text": "Créer un compte d'épargne retraite individuel paritaire pour chaque actif, alimenté par participation, intéressement et épargne volontaire",
+          "modelled": false,
+          "source": {
+            "label": "Les Républicains, livret « Produire plus : nos propositions pour la France »",
+            "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+            "date": "2026-02-01"
+          }
+        },
+        {
+          "text": "Aligner les régimes avec l'Agirc-Arrco, placer les réserves et supprimer les derniers régimes spéciaux (42 Md€ d'amélioration au total avec la décote)",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, plan d'économies de près de 200 Md€, 12/10/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+            "date": "2026-10-12"
           }
         }
       ]
@@ -3491,7 +3693,7 @@
       "label": "Natacha Polony",
       "sortName": "Polony",
       "party": "Nous sommes la France",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-07",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3526,17 +3728,17 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 18/11/2026",
+          "text": "Remplacer la réforme fondée sur l'âge de 64 ans par un système de retraite à points tenant compte des carrières longues et de la pénibilité",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "Le Grand Jury RTL-Public Sénat-Ouest-France-M6 (vidéo)",
+            "url": "https://www.youtube.com/watch?v=LcC11i20EPA&t=2190s",
+            "date": "2026-11-01"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "Aucune proposition sur les retraites publiée à la date de vérification."
+      "notComputableReason": "Système de retraite à points annoncé, sans âge, durée ni autre paramètre chiffré à la date de vérification."
     },
     {
       "id": "riner",
