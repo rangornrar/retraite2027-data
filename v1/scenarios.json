@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-07",
+  "publishedAt": "2026-12-08",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -635,7 +635,7 @@
       "label": "Gabriel Attal",
       "sortName": "Attal",
       "party": "Renaissance",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-08",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -746,6 +746,24 @@
             "label": "France Mag, propositions de Gabriel Attal, 17/11/2026",
             "url": "https://www.francemag.fr/article/4104/retraites-logement-familles-les-propositions-de-gabriel-attal",
             "date": "2026-11-17"
+          }
+        },
+        {
+          "text": "Confier la gestion du système de retraite aux partenaires sociaux",
+          "modelled": false,
+          "source": {
+            "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+            "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "text": "Les 1 000 € versés à chaque naissance alimenteraient un fonds d'investissement d'environ 660 M€ par an",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr – Vision économique (conférence de presse)",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-vision-economique-liberer-innover-independance-france",
+            "date": "2026-10-28"
           }
         }
       ],
@@ -3108,7 +3126,7 @@
       "label": "Delphine Batho",
       "sortName": "Batho",
       "party": "Génération écologie",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-08",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3143,7 +3161,7 @@
       },
       "measures": [
         {
-          "text": "Aucune proposition sur les retraites trouvée au 02/12/2026 sur le site de campagne (pages « Priorités »)",
+          "text": "Aucune proposition sur les retraites trouvée au 08/12/2026 sur le site de campagne (pages « Priorités »)",
           "modelled": false,
           "source": {
             "label": "delphinebatho.fr, Priorités",

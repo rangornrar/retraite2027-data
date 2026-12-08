@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-07"
+MAJ = "2026-12-08"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -79,6 +79,7 @@ S_ATTAL_EM = src("Economie Matin, « ce que recouvrent les 270 euros », 17/11/2
 # Gain annoncé « jusqu'à 270 € net par mois » : CSG supprimée sur la tranche de salaire qui donne ce gain,
 # soit 270 × 12 / (9,2 % × 98,25 %) = 35 845 € brut par an.
 S_ATTAL_FIS = src("Site de campagne, « Une loi de stabilité fiscale » (annonce à la REF, 27/08/2026)", "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale", "2026-08-27")
+S_ATTAL_DP = src("Campagne Attal, dossier de presse « Prenons un temps d'avance : les 20 mesures principales »", "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf", "2026-12-02")
 S_ATTAL_SO = src("attalpresident.fr, entretien à Sud Ouest", "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement", "2026-11-11")
 cand("attal", {"csgSalary": v({"rate": .092, "deductible": .068, "crds": .005, "base": .9825, "exemptUpTo": 35845}, S_ATTAL),
                "cvae": v(None, S_ATTAL_FIS)}, mesures=[
@@ -94,7 +95,7 @@ cand("attal", {"csgSalary": v({"rate": .092, "deductible": .068, "crds": .005, "
     m("REVENU", "Pensions alimentaires reçues pour les enfants exclues du revenu imposable du parent qui les perçoit", False,
       src("attalpresident.fr, mesures pour les familles monoparentales", "https://attalpresident.fr/actualites/gabriel-attal-annonce-ses-premieres-mesures-pour-les-familles-monoparentales-a-la-premiere-universite-d-ete", "2026-08-28")),
     m("PATRIMOINE", "Exonération totale de plus-value pendant deux ans sur la vente de résidences secondaires ; statut fiscal du bailleur privé avec amortissement élargi contre un engagement de location", False, S_ATTAL_SO),
-    m("PATRIMOINE", "Donations des grands-parents aux petits-enfants alignées sur celles des parents aux enfants (abattement non précisé)", False, S_ATTAL_SO),
+    m("PATRIMOINE", "Donations des grands-parents aux petits-enfants exonérées jusqu'à 100 000 €, comme celles des parents aux enfants", False, S_ATTAL_DP),
     m("PATRIMOINE", "Pacte Dutreil sanctuarisé ; cadre fiscal des dons aux associations maintenu ; incitations fiscales pour les cédants agricoles", False,
       src("attalpresident.fr, Attal face aux petits patrons (LCI)", "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci", "2026-11-12")),
     m("SOCIETES", "Loi de programmation économique, fiscale et énergétique sur dix ans votée dès 2027, garantissant le crédit d'impôt recherche et le pacte Dutreil", False, S_ATTAL_FIS),
@@ -239,7 +240,7 @@ cand("egger")
 S_GLU = pt("AFP via Public Sénat", "2026-11-09")
 cand("glucksmann", {"topFortunes": v([{"threshold": 1e8, "rate": .05}], S_GLU)},
      {"SALAIRE": "Baisse de la CSG sur les salaires annoncée sans taux", "SUCCESSION": "Taux marginal relevé de 45 % à 50 % au-delà de 2 M€ selon la presse, sans barème complet publié"}, [
-    m("REVENU", "Baisser la CSG sur les salaires au 1er septembre 2027 : gain annoncé d'environ 86 €/mois au Smic et 100 €/mois pour 2 000 €", False, src("Politique Matin, propos tenus sur franceinfo le 22/11/2026", "https://www.politiquematin.fr/raphael-glucksmann-franceinfo-csg-salaires-grands-heritages-2027", "2026-11-22")),
+    m("REVENU", "Rendre la CSG progressive pour les salariés jusqu'à 4 000 € net par mois : gain de 85 à 150 € net par mois selon le salaire, au 1er septembre 2027, financé par la taxation des gros héritages", False, src("Echos Plus, « Raphaël Glucksmann promet de baisser la CSG sur les salaires » (meeting de Paris du 06/12/2026)", "https://echosplus.com/2026/12/07/presidentielle-2027-raphael-glucksmann-promet-de-baisser-la-csg-sur-les-salaires/", "2026-12-07")),
     m("REVENU", "Rendre la CSG progressive, sur le modèle du contre-budget socialiste, pour rapprocher le net du brut", False, src("Public Sénat, « Présidentielle : que proposent les candidats pour augmenter les salaires ? »", "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires", "2026-10-30")),
     m("PATRIMOINE", "Hausser les droits de succession sur le 1 % des plus gros héritages (au-delà de 2 M€) pour 15 Md€ affectés aux salaires nets", False, src("Upside, chiffres de l'équipe de campagne : « Glucksmann veut lever 15 milliards sur les gros héritages »", "https://www.upside24.com/articles/glucksmann-veut-lever-15-milliards-sur-les-gros-heritages-pour-baisser-la-csg-de-370207", "2026-10-12")),
     m("PATRIMOINE", "Porter le taux marginal des droits de succession de 45 % à 50 %", False, src("Le JDD, « Présidentielle : la bataille de l'héritage est relancée »", "https://www.lejdd.fr/economie/presidentielle-la-bataille-de-lheritage-est-relancee-184131", "2026-09-22")),
@@ -560,6 +561,31 @@ C['villepin']["measures"] += [
     m('SOCIETES', "Financer un fonds européen de la création par des prélèvements sur les profits des plateformes, maisons de vente et moteurs d'IA", False, src('La France humaniste, programme « Réussir à nouveau », chapitre 11, proposition 103 (présenté le 20/11/2026)', 'https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html', '2026-11-20')),
 ]
 C['glucksmann']["measures"].append(m('SOCIETES', "Étendre l'assiette de financement du modèle social à l'IA, en prélevant là où l'IA crée de la valeur", False, src('Maddyness (débat IA du 4 décembre)', 'https://www.maddyness.com/2026/12/04/presidentielle-2027-ce-quil-faut-retenir-du-debat-sur-lia-avec-le-pen-retailleau-attal-philippe-et-glucksmann/', '2026-12-04')))
+
+# Revue et veille du 08/12/2026
+C['attal']["measures"] += [
+    m("PRODUCTION", "Plafonnement des impôts de production à 3 % de la valeur ajoutée", False, src("FEDOM, lettre n°699 (audition France Industrie du 02/12/2026)", "https://fedom.org/2026/12/07/lettre-hebdomadaire-dinformation-de-la-fedom-n699-lundi-7-decembre-2026/", "2026-12-07")),
+    m("PATRIMOINE", "Fiscalité adaptée au portage du foncier agricole (modalités non précisées)", False, src("attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)", "https://attalpresident.fr/programme", "2026-11-27")),
+    m("PATRIMOINE", "Assurance-vie orientée vers le financement des PME (modalités non précisées)", False, src("attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)", "https://attalpresident.fr/programme", "2026-11-27")),
+]
+C['branco']["measures"] += [
+    m("REVENU", "Suppression de l'abattement fiscal de 10 % sur les pensions de retraite", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("REVENU", "Baisse des cotisations sur les salaires financée par la TVA sociale, sans taux publié", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("REVENU", "Non-déclaration d'un compte à l'étranger érigée en délit ; récompense des signalements de fraude fiscale, toute fraude de plus de 50 000 € signalée au parquet", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("REVENU", "« Taxation universelle » sur le modèle américain, sans précision publiée", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("SOCIETES", "Suppression des allègements de cotisations hérités du CICE", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("SOCIETES", "Suppression des niches fiscales liées au mécénat", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("PRODUCTION", "Suppression de 30 cotisations et 20 petits impôts, dont les cotisations de formation professionnelle (15 Md€ selon le programme)", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("PRODUCTION", "Taxe sur les fournisseurs d'accès à internet pour financer les médias, répartie selon le choix des contribuables, sans taux publié", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("CONSOMMATION", "Collecte automatique de la TVA par les banques", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+    m("PATRIMOINE", "Assurance-vie ramenée au droit commun des droits de succession", False, src("Programme de Juan Branco 2027 (Les Ruches, « La Voie »), relevé monpresident2027.fr", "https://monpresident2027.fr/programme-juan-branco-2027.html", "2026-12-04")),
+    m("PATRIMOINE", "Taxe foncière modulée selon le nombre de biens détenus dans le monde, sans barème publié", False, src("« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com", "https://swipeyourpresident.com/programmes/juan-branco", "2026-12-04")),
+]
+C['lisnard']["measures"] += [
+    m("SOCIETES", "Instaurer un amortissement accéléré des investissements, notamment d'innovation et de robotique, éventuellement immédiat pour les robots", False, src("Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions… » (rencontre du 02/12/2026)", "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/", "2026-12-04")),
+    m("CONSOMMATION", "Préserver la taxe de séjour comme taxe affectée au tourisme", False, src("Nouvelle Énergie, « Grand Oral du tourisme : David Lisnard veut libérer les entreprises… » (Grand Oral du 01/12/2026)", "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/", "2026-12-04")),
+    m("SOCIETES", "Garantir la stabilité fiscale pendant cinq ans, sauf circonstances exceptionnelles", False, src("Nouvelle Énergie, « Grand Oral du tourisme : David Lisnard veut libérer les entreprises… » (Grand Oral du 01/12/2026)", "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/", "2026-12-04")),
+]
 
 ids_retraite = [s["id"] for s in json.load(open(sys.argv[2], encoding="utf-8"))["scenarios"] if s["type"] == "candidate"]
 manquants = set(ids_retraite) - set(C); en_trop = set(C) - set(ids_retraite)

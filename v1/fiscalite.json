@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-07",
+  "publishedAt": "2026-12-08",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -482,12 +482,12 @@
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Donations des grands-parents aux petits-enfants alignées sur celles des parents aux enfants (abattement non précisé)",
+          "text": "Donations des grands-parents aux petits-enfants exonérées jusqu'à 100 000 €, comme celles des parents aux enfants",
           "modelled": false,
           "source": {
-            "label": "attalpresident.fr, entretien à Sud Ouest",
-            "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
-            "date": "2026-11-11"
+            "label": "Campagne Attal, dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+            "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+            "date": "2026-12-02"
           }
         },
         {
@@ -549,6 +549,36 @@
             "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
             "date": "2026-06-15"
           }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Plafonnement des impôts de production à 3 % de la valeur ajoutée",
+          "modelled": false,
+          "source": {
+            "label": "FEDOM, lettre n°699 (audition France Industrie du 02/12/2026)",
+            "url": "https://fedom.org/2026/12/07/lettre-hebdomadaire-dinformation-de-la-fedom-n699-lundi-7-decembre-2026/",
+            "date": "2026-12-07"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Fiscalité adaptée au portage du foncier agricole (modalités non précisées)",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+            "url": "https://attalpresident.fr/programme",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Assurance-vie orientée vers le financement des PME (modalités non précisées)",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+            "url": "https://attalpresident.fr/programme",
+            "date": "2026-11-27"
+          }
         }
       ]
     },
@@ -576,12 +606,12 @@
       "measures": [
         {
           "theme": "REVENU",
-          "text": "Baisser la CSG sur les salaires au 1er septembre 2027 : gain annoncé d'environ 86 €/mois au Smic et 100 €/mois pour 2 000 €",
+          "text": "Rendre la CSG progressive pour les salariés jusqu'à 4 000 € net par mois : gain de 85 à 150 € net par mois selon le salaire, au 1er septembre 2027, financé par la taxation des gros héritages",
           "modelled": false,
           "source": {
-            "label": "Politique Matin, propos tenus sur franceinfo le 22/11/2026",
-            "url": "https://www.politiquematin.fr/raphael-glucksmann-franceinfo-csg-salaires-grands-heritages-2027",
-            "date": "2026-11-22"
+            "label": "Echos Plus, « Raphaël Glucksmann promet de baisser la CSG sur les salaires » (meeting de Paris du 06/12/2026)",
+            "url": "https://echosplus.com/2026/12/07/presidentielle-2027-raphael-glucksmann-promet-de-baisser-la-csg-sur-les-salaires/",
+            "date": "2026-12-07"
           }
         },
         {
@@ -1470,6 +1500,36 @@
             "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
             "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
             "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Instaurer un amortissement accéléré des investissements, notamment d'innovation et de robotique, éventuellement immédiat pour les robots",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions… » (rencontre du 02/12/2026)",
+            "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Préserver la taxe de séjour comme taxe affectée au tourisme",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, « Grand Oral du tourisme : David Lisnard veut libérer les entreprises… » (Grand Oral du 01/12/2026)",
+            "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Garantir la stabilité fiscale pendant cinq ans, sauf circonstances exceptionnelles",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, « Grand Oral du tourisme : David Lisnard veut libérer les entreprises… » (Grand Oral du 01/12/2026)",
+            "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+            "date": "2026-12-04"
           }
         }
       ]
@@ -3743,6 +3803,116 @@
             "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)",
             "url": "https://votons-2027.fr/candidats/branco/programme/economie",
             "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Suppression de l'abattement fiscal de 10 % sur les pensions de retraite",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Baisse des cotisations sur les salaires financée par la TVA sociale, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Non-déclaration d'un compte à l'étranger érigée en délit ; récompense des signalements de fraude fiscale, toute fraude de plus de 50 000 € signalée au parquet",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "« Taxation universelle » sur le modèle américain, sans précision publiée",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Suppression des allègements de cotisations hérités du CICE",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Suppression des niches fiscales liées au mécénat",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Suppression de 30 cotisations et 20 petits impôts, dont les cotisations de formation professionnelle (15 Md€ selon le programme)",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Taxe sur les fournisseurs d'accès à internet pour financer les médias, répartie selon le choix des contribuables, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Collecte automatique de la TVA par les banques",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Assurance-vie ramenée au droit commun des droits de succession",
+          "modelled": false,
+          "source": {
+            "label": "Programme de Juan Branco 2027 (Les Ruches, « La Voie »), relevé monpresident2027.fr",
+            "url": "https://monpresident2027.fr/programme-juan-branco-2027.html",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Taxe foncière modulée selon le nombre de biens détenus dans le monde, sans barème publié",
+          "modelled": false,
+          "source": {
+            "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+            "url": "https://swipeyourpresident.com/programmes/juan-branco",
+            "date": "2026-12-04"
           }
         }
       ]

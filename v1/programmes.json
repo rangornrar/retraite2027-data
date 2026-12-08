@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-07",
+  "publishedAt": "2026-12-08",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -2465,8 +2465,8 @@
       "id": "attal",
       "programme": {
         "status": "published",
-        "label": "Livret-programme de 74 engagements (70 pages), présenté le 02/12/2026 (LCP)",
-        "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+        "label": "Livret « Prenons un temps d'avance » (74 engagements, 70 p.) présenté le 02/12/2026 ; 173 mesures en ligne sur attalpresident.fr/programme",
+        "url": "https://attalpresident.fr/programme",
         "date": "2026-12-02"
       },
       "themes": {
@@ -2659,9 +2659,64 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-pouvoir-achat-18",
+              "text": "Réduire d'un quart la charge normative des entreprises, soit 20 Md€ par an rendus aux entreprises selon la campagne",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-pouvoir-achat-19",
+              "text": "Viser 2,4 % de croissance par an, 3 millions d'emplois créés et une hausse des salaires de 50 % en dix ans (salaire médian proche de 3 300 € net)",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-pouvoir-achat-20",
+              "text": "Planifier sur dix ans cinq filières (IA et quantique, biotechnologies, énergie, spatial, défense), avec prises de participation de l'État et transferts de technologie exigés",
+              "source": {
+                "label": "attalpresident.fr – Vision économique (conférence de presse)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-vision-economique-liberer-innover-independance-france",
+                "date": "2026-10-28"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-pouvoir-achat-21",
+              "text": "Supprimer les surtranspositions des normes européennes",
+              "source": {
+                "label": "FEDOM, lettre n°699 (audition France Industrie du 02/12/2026)",
+                "url": "https://fedom.org/2026/12/07/lettre-hebdomadaire-dinformation-de-la-fedom-n699-lundi-7-decembre-2026/",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-pouvoir-achat-22",
+              "text": "Diviser par deux le nombre d'accidents du travail en dix ans",
+              "source": {
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "finances-publiques": {
           "status": "measures",
@@ -2734,14 +2789,14 @@
             },
             {
               "id": "attal-finances-publiques-7",
-              "text": "Instaurer un « frein d'urgence » sur l'ensemble des dépenses sociales",
+              "text": "Instaurer un « frein d'urgence » de 20 Md€ sur les dépenses sociales dès l'élection",
               "source": {
-                "label": "Votons 2027 – Attal, Économie (reprise attalpresident.fr)",
-                "url": "https://votons-2027.fr/candidats/attal/programme/economie",
-                "date": "2026-12-02"
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "attal-finances-publiques-8",
@@ -2841,9 +2896,20 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-finances-publiques-17",
+              "text": "Instaurer une règle interdisant que les dépenses de fonctionnement dépassent les dépenses d'avenir",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "sante": {
           "status": "measures",
@@ -2946,23 +3012,67 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-sante-10",
+              "text": "Dégager 15 à 20 millions de consultations médicales supplémentaires chaque année",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-sante-11",
+              "text": "Lancer un plan de lutte contre l'infertilité",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-sante-12",
+              "text": "Lancer un plan pour la santé mentale et la psychiatrie",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-sante-13",
+              "text": "Maintenir la liberté d'installation des médecins généralistes",
+              "source": {
+                "label": "What's up doc – Ce que propose Gabriel Attal pour la santé",
+                "url": "https://www.whatsupdoc-lemag.fr/article/presidentielle-2027-liberte-dinstallation-des-generalistes-vaccination-hpv-obligatoire",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "education": {
           "status": "measures",
           "measures": [
             {
               "id": "attal-education-1",
-              "text": "Ramener les classes du primaire à moins de 20 élèves",
+              "text": "Ramener les classes du primaire à moins de 20 élèves en moyenne d'ici cinq ans, sans fermeture de classes",
               "source": {
-                "label": "attalpresident.fr – Éducation",
-                "url": "https://attalpresident.fr/programme/education",
-                "date": "2026-12-02"
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "attal-education-2",
@@ -3076,14 +3186,14 @@
             },
             {
               "id": "attal-education-12",
-              "text": "Instaurer un service civique obligatoire d'au moins un mois à partir de 2027",
+              "text": "Instaurer un mois d'engagement civique obligatoire pour chaque jeune avant 25 ans, à partir de 2027",
               "source": {
-                "label": "attalpresident.fr – Rencontres de l'avenir, Saint-Raphaël",
-                "url": "https://attalpresident.fr/actualites/gabriel-attal-rencontres-avenir-saint-raphael-france-premiere-puissance-europe-dix-ans",
-                "date": "2026-11-08"
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "attal-education-13",
@@ -3208,25 +3318,25 @@
             },
             {
               "id": "attal-education-24",
-              "text": "Mieux rémunérer les accompagnants d'élèves en situation de handicap (AESH)",
+              "text": "Créer un corps professionnel dédié aux accompagnants d'élèves en situation de handicap (AESH) et les revaloriser",
               "source": {
-                "label": "attalpresident.fr – Éducation",
-                "url": "https://attalpresident.fr/programme/education",
-                "date": "2026-12-02"
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "attal-education-25",
-              "text": "Adapter les rythmes scolaires à la santé mentale des élèves",
+              "text": "Revoir les rythmes scolaires après concertation : enseignements fondamentaux le matin, activités sportives et culturelles à partir de 15 h",
               "source": {
-                "label": "attalpresident.fr – Éducation",
-                "url": "https://attalpresident.fr/programme/education",
-                "date": "2026-12-02"
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "attal-education-26",
@@ -3260,9 +3370,108 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-education-29",
+              "text": "Apprendre à lire dès la maternelle",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-education-30",
+              "text": "Augmenter le budget de l'Éducation nationale",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-education-31",
+              "text": "Ouvrir le recrutement des professeurs aux professionnels du secteur privé",
+              "source": {
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-education-32",
+              "text": "Lier dès la classe de première chaque lycéen professionnel à une entreprise par un contrat garantissant un emploi ou une alternance après le diplôme",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-education-33",
+              "text": "Augmenter le nombre d'épreuves terminales au baccalauréat",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-education-34",
+              "text": "Faire de Parcoursup un outil d'accompagnement avec mentorat, tutorat et stages",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-education-35",
+              "text": "Créer un parcours d'orientation pour les élèves et orienter les formations supérieures vers les métiers qui recrutent",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-education-36",
+              "text": "Évaluer les licences et les masters tous les trois ans",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-education-37",
+              "text": "Généraliser dès le plus jeune âge l'apprentissage du respect de l'intégrité du corps",
+              "source": {
+                "label": "attalpresident.fr – Dans Le Figaro, une « Nouvelle Justice »",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-le-figaro-appelle-a-une-nouvelle-justice",
+                "date": "2026-06-12"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "logement": {
           "status": "measures",
@@ -3367,7 +3576,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "securite-justice": {
           "status": "measures",
@@ -3605,14 +3814,14 @@
             },
             {
               "id": "attal-securite-justice-22",
-              "text": "Facturer tout terrain occupé illégalement au minimum au tarif des campings voisins et multiplier les amendes",
+              "text": "Facturer tout terrain occupé illégalement au minimum au tarif des campings voisins, majorer les amendes et saisir les véhicules",
               "source": {
-                "label": "attalpresident.fr – En Vendée, gens du voyage",
-                "url": "https://attalpresident.fr/actualites/en-vendee-gabriel-attal-exige-le-respect-du-droit-par-tous-face-aux-occupations-illegales-des-gens-du-voyage-et-fait-des-propositions",
-                "date": "2026-08-04"
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "attal-securite-justice-23",
@@ -3646,9 +3855,86 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-securite-justice-26",
+              "text": "Augmenter le nombre de policiers sur le terrain en divisant par deux, grâce à l'IA, le nombre de policiers affectés aux tâches de bureau",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-securite-justice-27",
+              "text": "Lutter contre le narcotrafic en frappant à la source",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-securite-justice-28",
+              "text": "Réformer le Conseil supérieur de la magistrature",
+              "source": {
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-securite-justice-29",
+              "text": "Engager la responsabilité des deux parents pour les actes de leurs enfants mineurs",
+              "source": {
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-securite-justice-30",
+              "text": "Soutenir une loi intégrale contre les violences faites aux femmes et aux enfants",
+              "source": {
+                "label": "attalpresident.fr – Dans Le Figaro, une « Nouvelle Justice »",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-le-figaro-appelle-a-une-nouvelle-justice",
+                "date": "2026-06-12"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-securite-justice-31",
+              "text": "Renforcer les incitations pour les communes qui accueillent une prison",
+              "source": {
+                "label": "attalpresident.fr – Dans Le Figaro, une « Nouvelle Justice »",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-le-figaro-appelle-a-une-nouvelle-justice",
+                "date": "2026-06-12"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-securite-justice-32",
+              "text": "Envoyer des renforts de police et de gendarmerie dans les zones de grands passages de gens du voyage",
+              "source": {
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "immigration": {
           "status": "measures",
@@ -3718,9 +4004,20 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-immigration-7",
+              "text": "Prononcer une interdiction du territoire pour tout délit commis par un étranger en situation irrégulière",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -3999,9 +4296,20 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-ecologie-energie-26",
+              "text": "Viser une voiture électrique française ou européenne à 10 000 €",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "agriculture": {
           "status": "measures",
@@ -4128,7 +4436,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "institutions": {
           "status": "measures",
@@ -4242,9 +4550,64 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-institutions-11",
+              "text": "Instaurer un « fédéralisme à la française » partageant le pouvoir avec les élus locaux et les partenaires sociaux",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-institutions-12",
+              "text": "Voter des lois de programmation pour l'école, l'énergie, l'adaptation au changement climatique et la justice",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-institutions-13",
+              "text": "Évaluer publiquement chaque mesure chaque année",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-institutions-14",
+              "text": "Publier un calendrier précis pour les 100 premiers jours du mandat",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-institutions-15",
+              "text": "Réduire les échelons administratifs et donner plus de pouvoir aux chefs de terrain",
+              "source": {
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "europe-defense": {
           "status": "measures",
@@ -4468,9 +4831,31 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-europe-defense-21",
+              "text": "Porter le budget des armées à 3,5 % du PIB d'ici 2035",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-europe-defense-22",
+              "text": "Préparer le retour du Royaume-Uni dans l'Union européenne",
+              "source": {
+                "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
+                "url": "https://attalpresident.fr/programme",
+                "date": "2026-11-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "numerique-societe": {
           "status": "measures",
@@ -4521,14 +4906,14 @@
             },
             {
               "id": "attal-numerique-societe-5",
-              "text": "Instaurer une régulation internationale de l'IA sur le modèle du nucléaire",
+              "text": "Créer une agence internationale de l'IA et instaurer une régulation internationale de l'IA sur le modèle du nucléaire",
               "source": {
-                "label": "attalpresident.fr – Mesure : régulation internationale de l'IA",
-                "url": "https://attalpresident.fr/programme/mesures/regulation-internationale-ia",
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
                 "date": "2026-12-02"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "attal-numerique-societe-6",
@@ -4617,9 +5002,42 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "attal-numerique-societe-14",
+              "text": "Développer des alternatives européennes dans le cloud, les systèmes de paiement et les algorithmes des réseaux sociaux",
+              "source": {
+                "label": "attalpresident.fr – Vision économique (conférence de presse)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-vision-economique-liberer-innover-independance-france",
+                "date": "2026-10-28"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-numerique-societe-15",
+              "text": "Réformer l'Aide sociale à l'enfance",
+              "source": {
+                "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+                "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "attal-numerique-societe-16",
+              "text": "Imposer l'affichage des fourchettes de salaire dans les offres d'emploi",
+              "source": {
+                "label": "attalpresident.fr – Mesures pour la jeunesse et l'avenir (meeting de Lyon)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+                "date": "2026-10-11"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         }
       }
     },
@@ -4669,7 +5087,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "finances-publiques": {
           "status": "measures",
@@ -4708,21 +5126,21 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "sante": {
           "status": "measures",
           "measures": [
             {
               "id": "batho-sante-1",
-              "text": "Réguler l'installation des médecins pour lutter contre les déserts médicaux, via une proposition de loi transpartisane déjà rédigée",
+              "text": "Réguler l'installation des médecins et créer des centres de santé contre les déserts médicaux, via une proposition de loi transpartisane déjà rédigée",
               "source": {
                 "label": "delphinebatho.fr – La pleine santé",
                 "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
                 "date": "2026-11-12"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "batho-sante-2",
@@ -4747,7 +5165,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "education": {
           "status": "measures",
@@ -4797,7 +5215,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "logement": {
           "status": "measures",
@@ -4823,9 +5241,20 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "batho-logement-3",
+              "text": "Maintenir le programme ACTEE, qui finance l'ingénierie de rénovation des bâtiments publics des collectivités (dont les écoles), dont le gouvernement a décidé la suppression",
+              "source": {
+                "label": "delphinebatho.fr – Non à l'abandon écologique des communes",
+                "url": "https://www.delphinebatho.fr/non-a-labandon-ecologique-des-communes/",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "securite-justice": {
           "status": "measures",
@@ -4864,6 +5293,17 @@
               "updatedAt": "2026-12-02"
             },
             {
+              "id": "batho-securite-justice-5",
+              "text": "Renforcer les moyens contre les mégafeux : engins de feux de forêt, Canadair et autres moyens aériens, tenues adaptées à la protection de la santé des pompiers",
+              "source": {
+                "label": "delphinebatho.fr – Manifestation aux côtés des sapeurs-pompiers de France",
+                "url": "https://www.delphinebatho.fr/manifestation-aux-cotes-des-sapeurs-pompiers-de-france/",
+                "date": "2026-09-29"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
               "id": "batho-securite-justice-4",
               "text": "Reconnaître pleinement le volontariat, le bénévolat et la participation citoyenne dans la sécurité civile, avec une gouvernance ancrée dans les territoires",
               "source": {
@@ -4873,14 +5313,35 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "batho-securite-justice-6",
+              "text": "Généraliser les réserves communales de sécurité civile (présentes dans 755 communes, 2 % du total) et donner aux communes les moyens de structurer les réseaux d'entraide",
+              "source": {
+                "label": "generationecologie.fr – Canicule : vingt ans de leçons non apprises",
+                "url": "https://www.generationecologie.fr/2026/05/27/canicule-vingt-ans-de-lecons-non-apprises/",
+                "date": "2026-05-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "batho-securite-justice-7",
+              "text": "Établir un plan de mise à l'abri en cas de canicule recensant les lieux frais accessibles gratuitement",
+              "source": {
+                "label": "generationecologie.fr – Canicule : vingt ans de leçons non apprises",
+                "url": "https://www.generationecologie.fr/2026/05/27/canicule-vingt-ans-de-lecons-non-apprises/",
+                "date": "2026-05-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "immigration": {
           "status": "nothingPublished",
-          "measures": [],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -4994,23 +5455,78 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "batho-ecologie-energie-11",
+              "text": "Renforcer l'adaptation et la résilience des réseaux énergétiques (production, transport, distribution) vers un modèle plus local et redondant",
+              "source": {
+                "label": "generationecologie.fr – Quelle politique énergétique pour la France ? (Entretiens de Terra Nova)",
+                "url": "https://www.generationecologie.fr/2026/06/22/quelle-politique-energetique-pour-la-france/",
+                "date": "2026-06-22"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "batho-ecologie-energie-12",
+              "text": "Développer la chaleur et le froid renouvelables",
+              "source": {
+                "label": "generationecologie.fr – Quelle politique énergétique pour la France ? (Entretiens de Terra Nova)",
+                "url": "https://www.generationecologie.fr/2026/06/22/quelle-politique-energetique-pour-la-france/",
+                "date": "2026-06-22"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "batho-ecologie-energie-13",
+              "text": "Végétaliser les villes face aux canicules, en écartant un plan national de climatisation",
+              "source": {
+                "label": "generationecologie.fr – Canicule : vingt ans de leçons non apprises",
+                "url": "https://www.generationecologie.fr/2026/05/27/canicule-vingt-ans-de-lecons-non-apprises/",
+                "date": "2026-05-27"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "batho-ecologie-energie-14",
+              "text": "Maintenir les agences de l'environnement (Ademe, Cerema, OFB, IFP, IGN) et placer l'écologie et la santé au cœur de l'appareil d'État",
+              "source": {
+                "label": "delphinebatho.fr – Fin du grand ministère : un démantèlement de l'écologie au sommet de l'État !",
+                "url": "https://www.delphinebatho.fr/fin-du-grand-ministere-un-demantelement-de-lecologie-au-sommet-de-letat/",
+                "date": "2026-12-01"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "agriculture": {
           "status": "measures",
           "measures": [
             {
               "id": "batho-agriculture-1",
-              "text": "Retirer immédiatement les pesticides cancérogènes, mutagènes, reprotoxiques et perturbateurs endocriniens, et sortir des pesticides en cinq ans",
+              "text": "Retirer immédiatement les autorisations des pesticides cancérogènes, mutagènes, reprotoxiques et perturbateurs endocriniens",
               "source": {
                 "label": "delphinebatho.fr – La pleine santé",
                 "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
                 "date": "2026-11-12"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "batho-agriculture-7",
+              "text": "Convertir l'agriculture à l'agroécologie en cinq ans, avec des aides publiques conditionnées à cette conversion",
+              "source": {
+                "label": "delphinebatho.fr – Une nouvelle alliance entre la République et son agriculture",
+                "url": "https://www.delphinebatho.fr/une-nouvelle-alliance-entre-la-republique-et-son-agriculture/",
+                "date": "2026-11-03"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "batho-agriculture-2",
@@ -5068,7 +5584,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "institutions": {
           "status": "measures",
@@ -5140,7 +5656,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "europe-defense": {
           "status": "measures",
@@ -5177,9 +5693,42 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "batho-europe-defense-4",
+              "text": "Maintenir et renforcer l'aide humanitaire, civile, financière et militaire à l'Ukraine et mobiliser les avoirs russes gelés pour sa reconstruction",
+              "source": {
+                "label": "generationecologie.fr – Soutien indéfectible à la résistance de l'Ukraine",
+                "url": "https://www.generationecologie.fr/2026/02/24/soutien-indefectible-a-la-resistance-de-lukraine/",
+                "date": "2026-02-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "batho-europe-defense-5",
+              "text": "Renforcer les sanctions contre la Russie sur les énergies fossiles et les engrais, et mettre fin à la dépendance européenne au gaz, au pétrole et à l'uranium russes",
+              "source": {
+                "label": "generationecologie.fr – Soutien indéfectible à la résistance de l'Ukraine",
+                "url": "https://www.generationecologie.fr/2026/02/24/soutien-indefectible-a-la-resistance-de-lukraine/",
+                "date": "2026-02-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "batho-europe-defense-6",
+              "text": "Saisir la Cour de justice de l'Union européenne pour contester l'accord UE-Mercosur, jugé incompatible avec les traités et l'Accord de Paris",
+              "source": {
+                "label": "generationecologie.fr – Accord avec le Mercosur : la France doit saisir la CJUE",
+                "url": "https://www.generationecologie.fr/2026/01/09/accord-avec-le-mercosur-la-france-doit-saisir-la-cour-de-justice-de-lunion-europeenne/",
+                "date": "2026-01-09"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "numerique-societe": {
           "status": "measures",
@@ -5229,7 +5778,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         }
       }
     },
@@ -5387,9 +5936,31 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-pouvoir-achat-14",
+              "text": "Viser deux points de croissance supplémentaires, soit environ 70 Md€ de richesse produite en plus chaque année",
+              "source": {
+                "label": "Le Projet France, partie 4 (modèle économique)",
+                "url": "https://becht2027.fr/chapitre/partie-4/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-pouvoir-achat-15",
+              "text": "Développer outre-mer des hubs économiques, des concessions aquacoles, des filières sous label et les biotechnologies marines",
+              "source": {
+                "label": "Le Projet France, partie 8 (République et libertés)",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "finances-publiques": {
           "status": "measures",
@@ -5494,7 +6065,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "sante": {
           "status": "measures",
@@ -5600,14 +6171,14 @@
             },
             {
               "id": "becht-sante-10",
-              "text": "Relever de 20 % les quotas d'étudiants en santé et ouvrir une faculté de médecine adossée à un hôpital dans presque chaque département",
+              "text": "Relever de 20 % les quotas d'étudiants en santé pour ne plus les envoyer se former à l'étranger, et ouvrir une faculté de médecine adossée à un hôpital dans presque chaque département",
               "source": {
                 "label": "Le Projet France, partie 6 (santé)",
                 "url": "https://becht2027.fr/chapitre/partie-6/",
                 "date": "2026-09-24"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "becht-sante-11",
@@ -5795,9 +6366,53 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-sante-28",
+              "text": "Réduire le nombre de spécialités médicales (plus de 45 en France contre une trentaine en Europe) et développer la coopération entre CHU et hôpitaux ruraux",
+              "source": {
+                "label": "Le Projet France, partie 6 (santé)",
+                "url": "https://becht2027.fr/chapitre/partie-6/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-sante-29",
+              "text": "Renforcer les laboratoires de biologie médicale, mieux rembourser leurs actes et revoir la tarification des équipements (imagerie, PCR)",
+              "source": {
+                "label": "Le Projet France, partie 6 (santé)",
+                "url": "https://becht2027.fr/chapitre/partie-6/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-sante-30",
+              "text": "Revaloriser les chercheurs en santé et les médicaments innovants",
+              "source": {
+                "label": "Le Projet France, partie 6 (santé)",
+                "url": "https://becht2027.fr/chapitre/partie-6/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-sante-31",
+              "text": "Introduire la sophrologie, la méditation et une éducation au bien-être à l'école dès l'élémentaire",
+              "source": {
+                "label": "Le Projet France, partie 6 (santé)",
+                "url": "https://becht2027.fr/chapitre/partie-6/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "education": {
           "status": "measures",
@@ -6043,9 +6658,42 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-education-23",
+              "text": "Enseigner à l'école le respect, la non-violence, l'empathie et les valeurs républicaines",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-education-24",
+              "text": "Créer des classes préparatoires avec bourses pour les concours nationaux d'art",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-education-25",
+              "text": "Simplifier les normes encadrant les activités de jeunesse",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "logement": {
           "status": "measures",
@@ -6126,9 +6774,20 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-logement-8",
+              "text": "Cesser de financer des nuits d'hôtel pour l'hébergement lorsque des logements restent vides en zone rurale",
+              "source": {
+                "label": "Le Projet France, partie 5 (modèle social)",
+                "url": "https://becht2027.fr/chapitre/partie-5/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "securite-justice": {
           "status": "measures",
@@ -6157,14 +6816,14 @@
             },
             {
               "id": "becht-securite-justice-3",
-              "text": "Fixer un délai maximal de jugement de 18 mois par niveau d'instance et doter chaque magistrat d'un assistant de justice",
+              "text": "Fixer un délai maximal de jugement de 18 mois par niveau d'instance, former davantage de magistrats et doter chacun d'un assistant de justice",
               "source": {
                 "label": "Le Projet France, partie 7 (sécurité)",
                 "url": "https://becht2027.fr/chapitre/partie-7/",
                 "date": "2026-09-24"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "becht-securite-justice-4",
@@ -6300,14 +6959,14 @@
             },
             {
               "id": "becht-securite-justice-16",
-              "text": "Imposer une obligation de soins sous surveillance médicale aux auteurs de troubles psychiatriques présentant un danger et aux condamnés pour crimes sexuels",
+              "text": "Imposer une obligation de soins aux auteurs de troubles psychiatriques présentant un danger et aux condamnés pour crimes sexuels, avec hospitalisation d'office en cas de refus",
               "source": {
                 "label": "Le Projet France, partie 7 (sécurité)",
                 "url": "https://becht2027.fr/chapitre/partie-7/",
                 "date": "2026-09-24"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "becht-securite-justice-17",
@@ -6407,9 +7066,75 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-securite-justice-26",
+              "text": "Poursuivre systématiquement agressions, dégradations, squats, rodéos urbains et grande délinquance routière, et mettre fin à l'impunité des bandes et des black blocs",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-securite-justice-27",
+              "text": "Renforcer les pouvoirs des polices municipales et leur coordination avec la police et la gendarmerie nationales",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-securite-justice-28",
+              "text": "Créer des groupes interministériels d'enquête financière pour saisir les avoirs des réseaux de narcotrafic",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-securite-justice-29",
+              "text": "Orienter les consommateurs de drogue vers la justice résolutive pour réduire la demande",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-securite-justice-30",
+              "text": "Créer une police spécialisée contre la radicalisation sur internet et les chaînes satellitaires",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-securite-justice-31",
+              "text": "Créer des tribunaux itinérants, y compris en Polynésie, et prendre en charge les frais de transport des avocats outre-mer",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "immigration": {
           "status": "measures",
@@ -6600,9 +7325,31 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-immigration-18",
+              "text": "Faire primer les lois et valeurs républicaines (laïcité, égalité femmes-hommes) sur les religions et coutumes d'origine dans le parcours d'intégration",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-immigration-19",
+              "text": "Scolariser les enfants des étrangers accueillis dans les écoles de la République et non dans des écoles religieuses hors contrat",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -6749,9 +7496,20 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-ecologie-energie-14",
+              "text": "Protéger les territoires d'outre-mer contre les cyclones, les submersions, les séismes et les volcans",
+              "source": {
+                "label": "Le Projet France, partie 8 (République et libertés)",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "agriculture": {
           "status": "measures",
@@ -6769,14 +7527,14 @@
             },
             {
               "id": "becht-agriculture-2",
-              "text": "Garantir 15 services de proximité avec des délais : école en moins de 20 min, médecin et pharmacie en moins de 30 min, maternité en moins de 50 min",
+              "text": "Garantir 15 services de proximité : école à moins de 20 min, collège et lycée à 40 min, médecin et pharmacie à 30 min, secours à 20 min, maternité à 50 min, tribunal à 1 h 30",
               "source": {
                 "label": "Le Projet France, partie 8 (République et libertés)",
                 "url": "https://becht2027.fr/chapitre/partie-8/",
                 "date": "2026-09-24"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "becht-agriculture-3",
@@ -6834,7 +7592,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "institutions": {
           "status": "measures",
@@ -7025,9 +7783,20 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-institutions-18",
+              "text": "Remplacer dans les normes les obligations de moyens par des obligations de résultats",
+              "source": {
+                "label": "Le Projet France, partie 4 (modèle économique)",
+                "url": "https://becht2027.fr/chapitre/partie-4/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "europe-defense": {
           "status": "measures",
@@ -7089,14 +7858,14 @@
             },
             {
               "id": "becht-europe-defense-6",
-              "text": "Construire un second porte-avions, et ajouter 3 frégates et un escadron de Rafale dans l'Indo-Pacifique, ainsi que 2 SNA et 2 SNLE",
+              "text": "Construire un second porte-avions de nouvelle génération, 3 frégates pour le groupe aéronaval, 2 SNA et 2 SNLE, et stationner 3 frégates et un escadron de Rafale en Indo-Pacifique",
               "source": {
                 "label": "Le Projet France, partie 7 (sécurité)",
                 "url": "https://becht2027.fr/chapitre/partie-7/",
                 "date": "2026-09-24"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "becht-europe-defense-7",
@@ -7229,9 +7998,86 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-europe-defense-19",
+              "text": "Organiser l'Europe en trois cercles : Confédération, Union à 27 et Conseil de l'Europe à 46 États doté d'une communauté des énergies nouvelles",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-europe-defense-20",
+              "text": "Faire élire par le Parlement confédéral (proportionnelle avec prime majoritaire) un président du Conseil confédéral nommant cinq ministres",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-europe-defense-21",
+              "text": "Cesser la sur-transposition systématique des directives européennes",
+              "source": {
+                "label": "Le Projet France, partie 4 (modèle économique)",
+                "url": "https://becht2027.fr/chapitre/partie-4/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-europe-defense-22",
+              "text": "Poursuivre la modernisation des armées : programme Titan, système de combat aérien du futur, hypersonique, spatial, cyber et dissuasion",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-europe-defense-23",
+              "text": "Développer la robotisation militaire, un cloud de combat, les réserves et l'hybridation avec le civil",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-europe-defense-24",
+              "text": "Installer des générateurs dans tous les bâtiments, inciter les foyers à stocker eau et nourriture et organiser des exercices de vie en conditions dégradées",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-europe-defense-25",
+              "text": "Transformer le porte-avions Charles de Gaulle en musée à son retrait du service",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         },
         "numerique-societe": {
           "status": "measures",
@@ -7480,14 +8326,14 @@
             },
             {
               "id": "becht-numerique-societe-23",
-              "text": "Créer un Ordre national de l'Engagement civil pour récompenser le bénévolat",
+              "text": "Créer un Ordre national de l'Engagement civil pour le bénévolat et une médaille pour les exploits sportifs, et attribuer davantage de décorations aux anciens combattants",
               "source": {
                 "label": "Le Projet France, partie 8 (République et libertés)",
                 "url": "https://becht2027.fr/chapitre/partie-8/",
                 "date": "2026-09-24"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "becht-numerique-societe-24",
@@ -7499,9 +8345,185 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "becht-numerique-societe-25",
+              "text": "Imposer que les tenues religieuses portées dans l'espace public soient compatibles avec les valeurs républicaines",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-26",
+              "text": "Sanctionner les collectivités qui cèdent à des demandes communautaires",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-27",
+              "text": "Permettre aux collectivités de mettre des locaux à disposition des cultes et de contrôler la propriété des lieux de culte",
+              "source": {
+                "label": "Le Projet France, partie 7 (sécurité)",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-28",
+              "text": "Prolonger la prise en charge du handicap des jeunes devenus adultes pour assurer la continuité de l'accompagnement",
+              "source": {
+                "label": "Le Projet France, partie 5 (modèle social)",
+                "url": "https://becht2027.fr/chapitre/partie-5/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-29",
+              "text": "Aider les familles monoparentales par l'intermédiaire des Maisons de Vie",
+              "source": {
+                "label": "Le Projet France, partie 8 (République et libertés)",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-30",
+              "text": "Favoriser l'inclusion des personnes handicapées par le sport et le para-sport",
+              "source": {
+                "label": "Le Projet France, partie 8 (République et libertés)",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-31",
+              "text": "Assurer la maîtrise du français pour toute personne vivant en France, promouvoir la langue à l'étranger et maintenir les langues régionales",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-32",
+              "text": "Soutenir la création (ateliers, résidences, achats publics d'œuvres) et renforcer les centres socioculturels",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-33",
+              "text": "Aider la transformation numérique des rédactions et prévenir les concentrations dans la presse",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-34",
+              "text": "Soutenir les librairies françaises à l'étranger et renforcer les médias publics à l'international",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-35",
+              "text": "Soutenir le jeu vidéo et le film d'animation",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-36",
+              "text": "Protéger les métiers d'art par la propriété intellectuelle et les indications géographiques",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-37",
+              "text": "Mettre en valeur les œuvres créées par des femmes",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-38",
+              "text": "Lancer un programme spatial de vaisseau non habité vers d'autres étoiles",
+              "source": {
+                "label": "Le Projet France, partie 4 (modèle économique)",
+                "url": "https://becht2027.fr/chapitre/partie-4/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-39",
+              "text": "Envisager que l'Arcom demande aux médias un meilleur équilibre entre bonnes et mauvaises nouvelles",
+              "source": {
+                "label": "Le Projet France, partie 8 (République et libertés)",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "becht-numerique-societe-40",
+              "text": "Installer le drapeau français dans chaque club sportif",
+              "source": {
+                "label": "Le Projet France, partie 9 (rayonnement)",
+                "url": "https://becht2027.fr/chapitre/partie-9/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-02"
+          "checkedAt": "2026-12-08"
         }
       }
     },
@@ -7509,9 +8531,9 @@
       "id": "bertrand",
       "programme": {
         "status": "partial",
-        "label": "Nous France – pages « Vision » et « Programme » (axes thématiques, sans programme présidentiel 2027 publié)",
+        "label": "Nous France – page « Vision » et pages thématiques « Programme » (contributions) ; aucun programme présidentiel 2027 publié au 08/12/2026",
         "url": "https://www.nousfrance.fr/vision/",
-        "date": "2026-12-03"
+        "date": "2026-12-08"
       },
       "themes": {
         "pouvoir-achat": {
@@ -7551,7 +8573,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "finances-publiques": {
           "status": "measures",
@@ -7601,7 +8623,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "sante": {
           "status": "measures",
@@ -7640,7 +8662,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "education": {
           "status": "measures",
@@ -7679,11 +8701,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "securite-justice": {
           "status": "measures",
@@ -7843,7 +8865,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "immigration": {
           "status": "measures",
@@ -7960,14 +8982,14 @@
             },
             {
               "id": "bertrand-immigration-11",
-              "text": "Conditionner l'aide au développement à la coopération migratoire des pays d'origine",
+              "text": "Conditionner l'aide au développement à la coopération migratoire : plus d'aide aux pays qui limitent les départs et reprennent leurs ressortissants, retrait des aides et visas aux autres",
               "source": {
-                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr ; page non datée, consultée le 2026-12-03)",
-                "url": "https://www.nousfrance.fr/vision/",
-                "date": "2026-12-03"
+                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr, thème Immigration ; page non datée, consultée le 2026-12-08)",
+                "url": "https://votons-2027.fr/candidats/bertrand/programme/immigration",
+                "date": "2026-12-08"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "bertrand-immigration-12",
@@ -7990,34 +9012,56 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "bertrand-immigration-14",
+              "text": "Continuer d'accueillir des étudiants étrangers, en écartant l'objectif d'« immigration zéro »",
+              "source": {
+                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr, thème Immigration ; page non datée, consultée le 2026-12-08)",
+                "url": "https://votons-2027.fr/candidats/bertrand/programme/immigration",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "ecologie-energie": {
           "status": "measures",
           "measures": [
             {
               "id": "bertrand-ecologie-energie-1",
-              "text": "Limiter le développement des éoliennes et privilégier le photovoltaïque",
+              "text": "Limiter le développement des éoliennes et privilégier le photovoltaïque, sans l'implanter sur des terres agricoles ni en défrichant des forêts",
               "source": {
-                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr ; page non datée, consultée le 2026-12-03)",
-                "url": "https://www.nousfrance.fr/vision/",
-                "date": "2026-12-03"
+                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr, thème Écologie ; page non datée, consultée le 2026-12-08)",
+                "url": "https://votons-2027.fr/candidats/bertrand/programme/climat",
+                "date": "2026-12-08"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "bertrand-ecologie-energie-4",
+              "text": "Mener la transition écologique sans en faire supporter le coût aux classes moyennes et populaires",
+              "source": {
+                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr, thème Écologie ; page non datée, consultée le 2026-12-08)",
+                "url": "https://votons-2027.fr/candidats/bertrand/programme/climat",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "bertrand-ecologie-energie-2",
-              "text": "Permettre à chaque commune ou intercommunalité de décider d'installer des sites de production d'énergie sur son territoire",
+              "text": "Permettre à chaque commune ou intercommunalité d'accueillir une production locale d'énergie, avec des citoyens actionnaires des sociétés de projet financées par la Caisse des dépôts",
               "source": {
-                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr ; page non datée, consultée le 2026-12-03)",
-                "url": "https://www.nousfrance.fr/vision/",
-                "date": "2026-12-03"
+                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr, thème Écologie ; page non datée, consultée le 2026-12-08)",
+                "url": "https://votons-2027.fr/candidats/bertrand/programme/climat",
+                "date": "2026-12-08"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "bertrand-ecologie-energie-3",
@@ -8031,7 +9075,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "agriculture": {
           "status": "measures",
@@ -8048,43 +9092,43 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "institutions": {
           "status": "measures",
           "measures": [
             {
               "id": "bertrand-institutions-1",
-              "text": "Instaurer un mandat présidentiel unique",
+              "text": "N'exercer qu'un seul mandat de cinq ans s'il est élu en 2027, puis proposer par référendum un septennat présidentiel unique non renouvelable",
               "source": {
-                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr ; page non datée, consultée le 2026-12-03)",
-                "url": "https://www.nousfrance.fr/vision/",
-                "date": "2026-12-03"
+                "label": "« Présidentielle 2027 : Xavier Bertrand devrait officialiser sa candidature à la fin de l'année » (Entrevue)",
+                "url": "https://entrevue.fr/elections/presidentielle-2027-xavier-bertrand-devrait-officialiser-sa-candidature-a-la-fin-de-lannee/",
+                "date": "2026-08-03"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "bertrand-institutions-2",
-              "text": "Recourir régulièrement au référendum, au plan national comme local",
+              "text": "Recourir régulièrement au référendum, au plan national (immigration, sécurité) comme local (implantation d'éoliennes par exemple)",
               "source": {
-                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr ; page non datée, consultée le 2026-12-03)",
-                "url": "https://www.nousfrance.fr/vision/",
-                "date": "2026-12-03"
+                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr, thème Institutions ; page non datée, consultée le 2026-12-08)",
+                "url": "https://votons-2027.fr/candidats/bertrand/programme/institutions",
+                "date": "2026-12-08"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "bertrand-institutions-3",
-              "text": "Faire siéger les mêmes élus aux conseils départementaux et régionaux",
+              "text": "Rapprocher départements et régions en faisant siéger une partie des conseillers départementaux comme conseillers régionaux",
               "source": {
-                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr ; page non datée, consultée le 2026-12-03)",
-                "url": "https://www.nousfrance.fr/vision/",
-                "date": "2026-12-03"
+                "label": "« Vision » de Xavier Bertrand, site Nous France (relevé via votons-2027.fr, thème Institutions ; page non datée, consultée le 2026-12-08)",
+                "url": "https://votons-2027.fr/candidats/bertrand/programme/institutions",
+                "date": "2026-12-08"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "bertrand-institutions-4",
@@ -8109,7 +9153,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "europe-defense": {
           "status": "measures",
@@ -8148,7 +9192,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "numerique-societe": {
           "status": "measures",
@@ -8176,7 +9220,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         }
       }
     },
@@ -8249,14 +9293,14 @@
             },
             {
               "id": "branco-pouvoir-achat-6",
-              "text": "Rendre les allocations chômage dégressives dès la première année et créer une caisse de sécurité professionnelle remplaçant l'Unédic et France Travail",
+              "text": "Rendre les allocations chômage dégressives dès la première année, créer une caisse de sécurité professionnelle remplaçant Unédic et France Travail, et indemniser 3 mois une démission tous les 5 ans",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie",
-                "url": "https://votons-2027.fr/candidats/branco/programme/economie",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-pouvoir-achat-7",
@@ -8282,14 +9326,14 @@
             },
             {
               "id": "branco-pouvoir-achat-9",
-              "text": "Réserver au moins 75 % des appels d'offres de l'État et des collectivités aux entreprises nationales",
+              "text": "Réserver au moins 75 % des appels d'offres de l'État et des collectivités aux entreprises nationales et créer une plateforme d'aide à l'export « Made-in-france.com »",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie",
-                "url": "https://votons-2027.fr/candidats/branco/programme/economie",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-pouvoir-achat-10",
@@ -8378,9 +9422,97 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-pouvoir-achat-18",
+              "text": "Fondre RSA, AAH, allocations familiales, ASPA et autres aides dans un revenu minimal universel",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-pouvoir-achat-19",
+              "text": "Supprimer la prime d'activité",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-pouvoir-achat-20",
+              "text": "Supprimer l'allocation de rentrée scolaire et le chèque énergie",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-pouvoir-achat-21",
+              "text": "Soumettre à référendum une réforme « à la suisse » : unification des statuts de travail, licenciement simplifié avec préavis, statut social unique des actifs",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-pouvoir-achat-22",
+              "text": "Rendre la syndicalisation obligatoire pour tout travailleur et retirer aux CSE leurs activités sociales et culturelles",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-pouvoir-achat-23",
+              "text": "Supprimer le CPF et réserver les aides à la formation aux organismes publics pour les salariés de moins de 2 Smic",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-pouvoir-achat-24",
+              "text": "Créer un guichet unique pour les sites industriels, avec décision sous six mois et recours jugés sous trois mois",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-pouvoir-achat-25",
+              "text": "Développer une filière complète de robotique, y compris humanoïde",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "finances-publiques": {
           "status": "measures",
@@ -8483,9 +9615,53 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-finances-publiques-10",
+              "text": "Confier à un Commissaire du Plan un budget quinquennal voté par les assemblées, reprenant les fonctions non judiciaires de la Cour des comptes",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-finances-publiques-11",
+              "text": "Relever l'objectif d'inflation",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-finances-publiques-12",
+              "text": "Créer une alternative française à SWIFT, compatible avec CIPS (Chine) et SPFS (Russie)",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-finances-publiques-13",
+              "text": "Réformer la directive européenne MiFID II, sans précision publiée",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "sante": {
           "status": "measures",
@@ -8833,14 +10009,14 @@
             },
             {
               "id": "branco-sante-32",
-              "text": "Créer une plateforme unique de médecine scolaire et former les infirmières scolaires au repérage des violences et troubles",
+              "text": "Créer des équipes itinérantes de médecine scolaire (généraliste, psychologue, ophtalmologue, kinésithérapeute, gynécologue dès le collège) et former les infirmières scolaires au repérage",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Santé & social",
-                "url": "https://votons-2027.fr/candidats/branco/programme/sante",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-sante-33",
@@ -8885,9 +10061,108 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-sante-37",
+              "text": "Placer immédiatement l'ASE sous tutelle de l'État, avec un préfet délégué par département et des commissions citoyennes de contrôle",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-sante-38",
+              "text": "Réduire les placements d'enfants au profit d'un soutien dans les familles et prendre en charge les jeunes de l'ASE jusqu'à 25 ans",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-sante-39",
+              "text": "Créer un Code de l'enfance unique",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-sante-40",
+              "text": "Organiser les foyers par tranche d'âge pour garder les fratries et rendre gratuits les soins psychologiques des enfants placés",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-sante-41",
+              "text": "Créer une commission de réparation pour les enfants placés victimes d'abus",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-sante-42",
+              "text": "Soumettre à autorisation administrative renouvelable toute personne travaillant auprès d'enfants",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-sante-43",
+              "text": "Créer un statut de l'aidant contrôlé tous les cinq ans",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-sante-44",
+              "text": "Titulariser les AESH par concours",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-sante-45",
+              "text": "Mener un audit flash des hôpitaux supprimant un quart à la moitié des postes administratifs d'encadrement",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "education": {
           "status": "measures",
@@ -8927,14 +10202,14 @@
             },
             {
               "id": "branco-education-4",
-              "text": "Supprimer Parcoursup et les MIG (ex-SNU)",
+              "text": "Supprimer Parcoursup, avec une proposition d'admission à chaque candidat avant l'été, et supprimer les MIG (ex-SNU)",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Éducation",
-                "url": "https://votons-2027.fr/candidats/branco/programme/education",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-education-5",
@@ -9048,14 +10323,14 @@
             },
             {
               "id": "branco-education-15",
-              "text": "Créer des lycées d'État, des internats publics départementaux et des internats non mixtes destinés aux meilleurs élèves",
+              "text": "Créer des lycées d'État, des internats publics départementaux, et des classes de lycée et internats réservés aux filles",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Éducation",
-                "url": "https://votons-2027.fr/candidats/branco/programme/education",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-education-16",
@@ -9213,14 +10488,14 @@
             },
             {
               "id": "branco-education-30",
-              "text": "Interdire la publication scientifique dans des revues étrangères lucratives et en langue étrangère sauf autorisation",
+              "text": "Interdire la publication scientifique dans des revues étrangères lucratives et en langue étrangère sauf autorisation, et créer des revues publiques gratuites",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Éducation",
-                "url": "https://votons-2027.fr/candidats/branco/programme/education",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-education-31",
@@ -9265,26 +10540,103 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-education-35",
+              "text": "Rendre le brevet obligatoire pour entrer au lycée",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-education-36",
+              "text": "Supprimer la distinction entre Capes et agrégation",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-education-37",
+              "text": "Intégrer les grandes écoles aux universités",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-education-38",
+              "text": "Réunir les IEP sous une même direction et supprimer les écoles de journalisme",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "logement": {
           "status": "measures",
           "measures": [
             {
               "id": "branco-logement-1",
-              "text": "Geler les aides à l'isolation (dont MaPrimeRénov') et les recentrer sur l'électrification du chauffage et les rénovations globales",
+              "text": "Geler MaPrimeRénov' et les aides à l'isolation, supprimer les certificats d'économies d'énergie et recentrer les aides sur l'électrification du chauffage et les rénovations globales",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie",
-                "url": "https://votons-2027.fr/candidats/branco/programme/climat",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-logement-2",
+              "text": "Supprimer les APL, ALF, ALS et Action logement, remplacés par une garantie universelle des loyers et un plan de lutte contre la spéculation immobilière",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-logement-3",
+              "text": "Étatiser la gestion des logements sociaux, réserver leur attribution aux plus modestes et limiter le bail à 5 ans renouvelable une fois",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-logement-4",
+              "text": "Obliger à déclarer les logements vides depuis plus d'un an, sous peine d'amende",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "securite-justice": {
           "status": "measures",
@@ -9478,14 +10830,14 @@
             },
             {
               "id": "branco-securite-justice-18",
-              "text": "Créer une peine d'indignité nationale de dix ans",
+              "text": "Créer une peine d'indignité nationale de dix ans, affichée sur les profils publics",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Sécurité",
-                "url": "https://votons-2027.fr/candidats/branco/programme/securite",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-securite-justice-19",
@@ -9651,9 +11003,108 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-securite-justice-34",
+              "text": "Soumettre à référendum le choix entre un monopole d'État sur les drogues (modèle portugais) et une justice d'exception de 5 ans avec rétention administrative de 24 mois",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-securite-justice-35",
+              "text": "Soumettre la prostitution à référendum : légalisation avec maisons closes, répression de toute la chaîne ou statu quo",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-securite-justice-36",
+              "text": "Créer un « Tribunal populaire » de dix ans, à droit rétroactif, pour les atteintes passées à la probité, la violence politique et la forfaiture",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-securite-justice-37",
+              "text": "Créer des comités de poursuites sur la gestion du Covid-19 et le maintien de l'ordre, et amnistier les gilets jaunes et les soignants sanctionnés",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-securite-justice-38",
+              "text": "Limiter à un an par instance la durée des procédures civiles, sous responsabilité des magistrats, et juger la diffamation en trois mois",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-securite-justice-39",
+              "text": "Rendre gratuites les procédures civiles courantes, sans avocat obligatoire",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-securite-justice-40",
+              "text": "Rétablir les jurés aux assises et les introduire en correctionnelle",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-securite-justice-41",
+              "text": "Tirer au sort les juges prud'homaux",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-securite-justice-42",
+              "text": "Rappeler les sanctions pénales en cas de destruction de fichiers et regrouper les fichiers de renseignement liés à un usage politique",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "immigration": {
           "status": "measures",
@@ -9747,7 +11198,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -9982,23 +11433,56 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-ecologie-energie-22",
+              "text": "Réserver les subventions au solaire aux sites déjà aménagés",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-ecologie-energie-23",
+              "text": "Créer un service public des ordures",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-ecologie-energie-24",
+              "text": "Interdire le chalutage en eaux profondes et lancer un plan mer",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "agriculture": {
           "status": "measures",
           "measures": [
             {
               "id": "branco-agriculture-1",
-              "text": "Restaurer des prix planchers garantis et un prix d'entrée minimal",
+              "text": "Restaurer des prix planchers garantis et un prix d'entrée minimal, et réprimer les ventes à perte imposées par les coopératives et la grande distribution",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie",
-                "url": "https://votons-2027.fr/candidats/branco/programme/climat",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-agriculture-2",
@@ -10109,9 +11593,97 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-agriculture-12",
+              "text": "Simplifier les aides agricoles sur le modèle suisse, liées au nombre de travailleurs, plafonnées à 70 000 € par actif et dégressives, la biodiversité comme premier critère",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-agriculture-13",
+              "text": "Plafonner les aides au GNR et aux serres chauffées au gaz",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-agriculture-14",
+              "text": "Créer une assurance publique contre les aléas climatiques remplaçant les subventions aux assureurs privés",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-agriculture-15",
+              "text": "Supprimer les SAFER, le label HVE et les normes de calibrage des fruits et légumes",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-agriculture-16",
+              "text": "Soumettre au contrôle de l'État toutes les transactions de terres agricoles, avec davantage de réquisitions et de préemptions",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-agriculture-17",
+              "text": "Mener une réforme agraire contre les inégalités foncières, en citant la Martinique",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-agriculture-18",
+              "text": "Sortir la PAC du cadre européen et supprimer la gestion régionale du second pilier",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-agriculture-19",
+              "text": "Accorder aux agriculteurs les mêmes droits d'assurance que les salariés du régime général",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "institutions": {
           "status": "measures",
@@ -10195,14 +11767,14 @@
             },
             {
               "id": "branco-institutions-8",
-              "text": "Créer un défenseur des peuples élu au suffrage universel pour neuf ans",
+              "text": "Créer un défenseur des peuples élu pour neuf ans, avec un collège de 36 membres, absorbant le CSM et la HATVP",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Institutions & société",
-                "url": "https://votons-2027.fr/candidats/branco/programme/institutions",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-institutions-9",
@@ -10261,14 +11833,14 @@
             },
             {
               "id": "branco-institutions-14",
-              "text": "Rendre le vote obligatoire, l'inscription automatique et prendre en compte les votes blancs et nuls",
+              "text": "Rendre le vote obligatoire et l'inscription automatique, compter le vote blanc et rendre le mandat caduc si le vote blanc est majoritaire",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Institutions & société",
-                "url": "https://votons-2027.fr/candidats/branco/programme/institutions",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-institutions-15",
@@ -10412,9 +11984,152 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-institutions-28",
+              "text": "Faire adopter les « mesures de rupture » par référendum dans les six mois suivant l'élection",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-29",
+              "text": "Convoquer une Assemblée constituante de 12 mois, élue aux deux tiers à la proportionnelle et tirée au sort pour un tiers",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-30",
+              "text": "Soumettre à référendum le choix entre la loi de 1905 et un régime concordataire",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-31",
+              "text": "Regrouper les ministères en six ministères d'État et transformer Matignon en ministère de la présidence",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-32",
+              "text": "Installer la présidence au palais du Luxembourg et transformer l'Élysée en « Maison des peuples » et institut de recherche",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-33",
+              "text": "Placer Paris sous tutelle de l'État trois ans, avec scrutin proportionnel intégral et reprise de la dette de la ville",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-34",
+              "text": "Remplacer les directeurs des services de renseignement, de police, du Trésor et des Douanes, et révoquer les préfets et directeurs nommés depuis juillet 2024",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-35",
+              "text": "Ouvrir les grands corps à tous les fonctionnaires par concours et fusionner ENM, INET, INSP et EFB dans une école d'État",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-36",
+              "text": "Obliger les hauts fonctionnaires à démissionner pour briguer un mandat national",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-37",
+              "text": "Ouvrir 4 000 maisons de services publics dans les communes de plus de 3 000 habitants, absorber France Services et offrir partout un accueil numérique et physique",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-38",
+              "text": "Aligner le temps de travail de la fonction publique territoriale sur le privé et mettre fin aux régimes dérogatoires",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-39",
+              "text": "Interdire l'appartenance à une association non déclarée et obliger les fonctionnaires à déclarer leurs appartenances extérieures",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-institutions-40",
+              "text": "Ajouter l'abeille à l'emblème national et revoir le système des décorations",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "europe-defense": {
           "status": "measures",
@@ -10509,14 +12224,14 @@
             },
             {
               "id": "branco-europe-defense-9",
-              "text": "Viser 300 chars, 300 avions de combat et 20 ravitailleurs",
+              "text": "Viser 300 chars, 300 avions de combat, 100 hélicoptères de combat et 20 ravitailleurs",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Europe",
-                "url": "https://votons-2027.fr/candidats/branco/programme/europe",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-europe-defense-10",
@@ -10542,14 +12257,14 @@
             },
             {
               "id": "branco-europe-defense-12",
-              "text": "Mettre fin au redéploiement militaire en Afrique et ré-étatiser l'aide au développement (absorption de l'AFD)",
+              "text": "Mettre fin au redéploiement militaire en Afrique, rendre l'aide au développement bilatérale, conditionnée à des accords migratoires, commerciaux et antidrogue, et absorber l'AFD",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Europe",
-                "url": "https://votons-2027.fr/candidats/branco/programme/europe",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-europe-defense-13",
@@ -10586,14 +12301,14 @@
             },
             {
               "id": "branco-europe-defense-16",
-              "text": "Créer des manufactures d'armes nationales et un plan d'urgence munitions",
+              "text": "Créer des manufactures d'armes nationales, un plan d'urgence munitions et un nouveau fusil remplaçant le HK416F",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Europe",
-                "url": "https://votons-2027.fr/candidats/branco/programme/europe",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
             },
             {
               "id": "branco-europe-defense-17",
@@ -10638,26 +12353,312 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "branco-europe-defense-21",
+              "text": "Mettre en place des politiques de transition en cas de sortie de l'UE et défendre uniquement les intérêts français dans les institutions européennes pendant la transition",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-europe-defense-22",
+              "text": "Renforcer l'influence française sur la CEDH et la CJUE (nominations, renseignement) en anticipant un contentieux",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-europe-defense-23",
+              "text": "Mettre fin aux régimes particuliers du Luxembourg, de Monaco et d'Andorre",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-europe-defense-24",
+              "text": "Expulser les services de renseignement étrangers « hostiles » et renforcer le contre-espionnage de la DGSI",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-europe-defense-25",
+              "text": "Rattacher la DGSE au ministère des Affaires étrangères",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "numerique-societe": {
           "status": "measures",
           "measures": [
             {
               "id": "branco-numerique-societe-1",
-              "text": "Exproprier les propriétaires de médias « oligarchiques » et transformer les médias en SCOP",
+              "text": "Exproprier les propriétaires de médias « oligarchiques » et transformer les grands médias en SCOP par référendum",
               "source": {
-                "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Institutions & société",
-                "url": "https://votons-2027.fr/candidats/branco/programme/institutions",
-                "date": "2026-12-03"
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-2",
+              "text": "Exproprier les opérateurs de téléphonie et d'internet et créer un opérateur unique des réseaux et des télécoms",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-3",
+              "text": "Instaurer un « habeas corpus numérique », rendre transparents les algorithmes des réseaux sociaux et conditionner la vente des données à un partage avec les utilisateurs",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-4",
+              "text": "Engager une action juridique pour obtenir 30 Md€ de dédommagement pour l'usage de données françaises par les modèles d'IA",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-5",
+              "text": "Imposer les logiciels libres dans l'administration et créer un corps d'État du logiciel",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-6",
+              "text": "Lancer un plan d'indépendance numérique sur 20 ans, avec relocalisation de la production de matériel",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-7",
+              "text": "Co-nationaliser STMicroelectronics, créer des fonderies nationales en RISC-V et inciter TSMC à produire en France par des droits de douane",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-8",
+              "text": "Créer des alternatives nationales aux GAFAM et imposer l'interopérabilité aux grandes plateformes sous trois ans",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-9",
+              "text": "Interdire Airbnb, Uber et similaires sur les marchés « à vocation monopolistique » et créer des alternatives nationales open source",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-10",
+              "text": "Réprimer la location de comptes et la fraude fiscale sur les plateformes",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-11",
+              "text": "Renforcer Eutelsat et Arianespace pour concurrencer Starlink",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-12",
+              "text": "Créer une « Silicon Valley française » à Toulouse et en Lorraine, lancée par la commande publique",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-13",
+              "text": "Supprimer toutes les aides à la presse et créer un délit d'atteinte à l'indépendance des rédactions",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-14",
+              "text": "Étendre les pouvoirs de sanction de l'Arcom à la presse écrite et modifier sa composition",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-15",
+              "text": "Réduire le budget de l'audiovisuel public, internaliser sa production et supprimer la publicité sur les radios publiques",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-16",
+              "text": "Instaurer la licence globale et créer une médiathèque nationale",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-17",
+              "text": "Supprimer le Pass culture et mener une politique culturelle centrée sur les œuvres classiques",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-18",
+              "text": "Retirer les compétences culturelles aux régions et départements",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-19",
+              "text": "Imposer davantage de création française aux plateformes étrangères et modifier la chronologie des médias",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-20",
+              "text": "Intégrer le régime de l'intermittence du spectacle dans une réforme de l'intérim",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-21",
+              "text": "Intégrer l'Académie française, l'Institut de France et le Collège de France au système universitaire",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-numerique-societe-22",
+              "text": "Créer une chaîne de télévision méditerranéenne",
+              "source": {
+                "label": "« La Voie » (Les Ruches, ruches.org/le-projet), relevé swipeyourpresident.com",
+                "url": "https://swipeyourpresident.com/programmes/juan-branco",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         }
       }
     },
@@ -19481,9 +21482,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "glucksmann-numerique-societe-31",
+              "text": "Ouvrir la couverture des déplacements du chef de l'État à tous les médias et rétablir des conférences de presse régulières à l'Élysée",
+              "source": {
+                "label": "Public Sénat, « Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer » (APP, LCP/Public Sénat)",
+                "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         }
       }
     },
@@ -21227,7 +23239,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-08",
           "measures": [
             {
               "id": "le-pen-securite-justice-1",
@@ -21272,6 +23284,17 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "le-pen-securite-justice-5",
+              "text": "Étendre aux journalistes le secret de l'enquête et de l'instruction, sur le modèle britannique, avec sanctions pénales en cas de publication fondée sur sa violation",
+              "source": {
+                "label": "Public Sénat, « Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer » (APP, LCP/Public Sénat)",
+                "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ]
         },
@@ -21703,7 +23726,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-08",
           "measures": [
             {
               "id": "le-pen-numerique-societe-1",
@@ -21770,6 +23793,28 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "le-pen-numerique-societe-7",
+              "text": "Tenir deux conférences de presse par an à l'Élysée et accréditer les médias qui en font la demande",
+              "source": {
+                "label": "Politique Matin, « Au grand oral de LCP et Public Sénat, Marine Le Pen prévoit deux conférences de presse par an »",
+                "url": "https://www.politiquematin.fr/marine-le-pen-conferences-presse-secret-instruction-2026",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "le-pen-numerique-societe-8",
+              "text": "Permettre à des groupes de médias français d'atteindre une taille suffisante face à la concurrence étrangère",
+              "source": {
+                "label": "Politique Matin, « Au grand oral de LCP et Public Sénat, Marine Le Pen prévoit deux conférences de presse par an »",
+                "url": "https://www.politiquematin.fr/marine-le-pen-conferences-presse-secret-instruction-2026",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ]
         }
@@ -22039,9 +24084,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-pouvoir-achat-24",
+              "text": "Porter la part de l'industrie à 15-16 % du PIB en cinq à dix ans",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions… » (rencontre du 02/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "lisnard-pouvoir-achat-25",
+              "text": "Viser 100 Md€ de recettes touristiques en trois ans, rattacher le tourisme au ministère de l'Économie et lancer une stratégie nationale des données touristiques",
+              "source": {
+                "label": "Nouvelle Énergie, « Grand Oral du tourisme : David Lisnard veut libérer les entreprises… » (Grand Oral du 01/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "finances-publiques": {
           "status": "measures",
@@ -22430,9 +24497,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-finances-publiques-36",
+              "text": "Supprimer l'ADEME",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions… » (rencontre du 02/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "sante": {
           "status": "measures",
@@ -24039,9 +26117,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-ecologie-energie-18",
+              "text": "Soustraire la tarification de l'électricité nucléaire aux règles européennes et proposer aux industriels des contrats d'énergie de 3 à 5 ans",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions… » (rencontre du 02/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "agriculture": {
           "status": "measures",
@@ -24684,9 +26773,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-europe-defense-13",
+              "text": "Créer un équivalent européen du Buy American Act et multiplier les accords commerciaux sectoriels",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions… » (rencontre du 02/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "lisnard-europe-defense-14",
+              "text": "Construire un véritable marché européen des capitaux",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions… » (rencontre du 02/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-08"
         },
         "numerique-societe": {
           "status": "measures",
@@ -31905,9 +34016,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-numerique-societe-65",
+              "text": "Faire une place aux nouveaux médias, y compris dans les conférences de presse de l'Élysée",
+              "source": {
+                "label": "Public Sénat, « Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer » (APP, LCP/Public Sénat)",
+                "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-08"
         }
       }
     },
@@ -33495,7 +35617,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-08",
           "measures": [
             {
               "id": "philippe-numerique-societe-1",
@@ -33540,6 +35662,17 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-numerique-societe-5",
+              "text": "Tenir des conférences de presse régulières à l'Élysée et nommer un porte-parole pour l'international et un au gouvernement, sans porte-parole à l'Élysée",
+              "source": {
+                "label": "Public Sénat, « Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer » (APP, LCP/Public Sénat)",
+                "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ]
         }
@@ -45925,7 +48058,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-08",
           "measures": [
             {
               "id": "zemmour-numerique-societe-1",
@@ -46003,6 +48136,28 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "zemmour-numerique-societe-8",
+              "text": "Supprimer les règles de répartition des temps de parole dans les médias audiovisuels",
+              "source": {
+                "label": "Public Sénat, « Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer » (APP, LCP/Public Sénat)",
+                "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "zemmour-numerique-societe-9",
+              "text": "Accorder aux influenceurs les mêmes droits d'accès que les journalistes",
+              "source": {
+                "label": "Public Sénat, « Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer » (APP, LCP/Public Sénat)",
+                "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-08",
+              "updatedAt": "2026-12-08"
             }
           ]
         }
