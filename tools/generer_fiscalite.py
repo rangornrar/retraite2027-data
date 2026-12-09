@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-08"
+MAJ = "2026-12-09"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -171,14 +171,14 @@ cand("cazeneuve", nc={"PATRIMOINE": "Contribution des très grandes fortunes non
     m("SOCIETES", "Cibler les incitations fiscales sur la recherche et l'investissement productif", False, S_CAZ)])
 S_DUB = src("« Ce qui change pour vous », dubuisson2027.fr (non daté, consulté le 03/12/2026)", "https://www.dubuisson2027.fr/ce-qui-change-pour-vous", "2026-12-03")
 cand("dubuisson", mesures=[
-    m("PATRIMOINE", "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€ : rendement possible estimé à 20 Md€, pertes d'environ 15,6 Md€ et jusqu'à 46 400 emplois exposés selon le candidat", False,
-      src("Dossier 9 « Fiscalité et budget », dubuisson2027.fr", "https://www.dubuisson2027.fr/dossiers/9-fiscalite-budget", "2026-10-19")),
-    m("REVENU", "Réaffecter 70 % des cotisations sociales au salaire versé (cas de 2 500 € brut : +1 052,70 € par mois, coût employeur −13,13 %) ; mécanisme non décrit", False, S_DUB),
+    m("PATRIMOINE", "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€ (20 Md€ de rendement, 15,6 Md€ de pertes et 46 400 emplois exposés selon lui) ; souhaite une contribution des grandes fortunes, sans mécanisme", False, src("Dossier 9 « Fiscalité et budget », dubuisson2027.fr", "https://www.dubuisson2027.fr/dossiers/9-fiscalite-budget", "2026-10-19")),
+    m("REVENU", "Verser au salarié 70 % des cotisations salariales et patronales réaffectables, les 30 % restants baissant le coût employeur (cas de 2 500 € brut : +1 052,70 €/mois, coût employeur −13,13 %)", False, src("Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)", "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson", "2026-09-11")),
     m("REVENU", "Impôt de 15 % sur le salaire reçu après la capitalisation retraite de 10 % (cas de référence) ; remplacement ou non de l'impôt sur le revenu non précisé", False, S_DUB),
     m("CONSOMMATION", "Supprimer la TVA supportée par les communes sur leurs achats éligibles", False, S_DUB),
     m("CONSOMMATION", "Baisser la fiscalité des carburants, du fioul et de l'électricité (simulation : gazole de 2,26 à 1,68 €/L) ; taxes visées non précisées", False, S_DUB),
     m("PRODUCTION", "Alléger les charges fiscales et sociales des entreprises en contrepartie de la suppression des aides publiques, sans taux publié", False,
-      src("« Qui suis-je ? », dubuisson2027.fr (consulté le 03/12/2026)", "https://www.dubuisson2027.fr/qui-suis-je", "2026-12-03"))])
+      src("« Qui suis-je ? », dubuisson2027.fr (consulté le 03/12/2026)", "https://www.dubuisson2027.fr/qui-suis-je", "2026-12-03")),
+    m("REVENU", "Simplifier, stabiliser et alléger la fiscalité, en s'appuyant sur la hausse des revenus du travail et une participation élargie ; sans taux publié", False, src("Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)", "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson", "2026-09-11"))])
 S_NDA_L = pt("Programme, page logement", "2026-09-30")
 S_NDA_E = pt("Projet économie et travail", "2026-10-10")
 ifi_nda = dict(IFI); ifi_nda["residenceAllowance"] = 1.0
@@ -226,14 +226,21 @@ cand("dupont-aignan", {
     m("SOCIETES", "Exonérer de cotisations patronales un premier CDI de moins de 26 ans (3 mois) et l'embauche de chômeurs de longue durée (2 ans)", False, src("Debout la France, projet « Économie et finances »", "https://www.debout-la-france.fr/projet/economie-travail/", "2026-11-18")),
     m("SOCIETES", "Exonérer de cotisations patronales pendant deux ans l'embauche d'une personne avec un taux d'incapacité supérieur à 50 %", False, src("Debout la France, projet « Handicap »", "https://www.debout-la-france.fr/projet/handicap/", "2026-10-08")),
     m("SOCIETES", "Supprimer les cotisations sociales agricoles, compensées par une taxe sur la grande distribution", False, src("Debout la France, projet « Agriculture »", "https://www.debout-la-france.fr/projet/agriculture/", "2026-11-26")),
-    m("SOCIETES", "Augmenter la TASCOM sur les grandes surfaces au profit des départements et du commerce rural", False, src("Debout la France, projet « Équilibre du territoire »", "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/", "2026-02-16")),
+    m("SOCIETES", "Augmenter la TASCOM et affecter son produit à un fonds d'aide aux commerces de proximité en zone rurale", False, src("Debout la France, projet « Équilibre du territoire »", "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/", "2026-12-04")),
     m("SOCIETES", "Imposer la domiciliation fiscale et la facturation en France aux géants du numérique", False, src("Debout la France, projet « Intelligence artificielle »", "https://www.debout-la-france.fr/projet/intelligence-artificielle/", "2026-11-25")),
     m("SOCIETES", "Supprimer la taxe sur les véhicules de société produits en France", False, src("Debout la France, projet « Automobilistes et Motards »", "https://www.debout-la-france.fr/projet/transport-automobilistes/", "2026-10-15")),
     m("SOCIETES", "Réduire les cotisations patronales des entreprises labellisées « F-H » respectant l'égalité salariale", False, src("Debout la France, projet « Combat pour les femmes »", "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/", "2026-02-16")),
     m("SOCIETES", "Supprimer les cotisations patronales sur les emplois à domicile", False, src("Debout la France, projet « Sport et Associations »", "https://www.debout-la-france.fr/projet/sport-associations/", "2024-02-05")),
     m("SOCIETES", "Porter la réduction d'impôt pour mécénat en faveur de l'AEFE à 80 % du don, plafonnée à 1 % du chiffre d'affaires", False, src("Debout la France, projet « Français de l'étranger »", "https://www.debout-la-france.fr/projet/francais-de-l-etranger/", "2026-11-26")),
     m("SOCIETES", "Réduire les cotisations Urssaf des médecins s'installant dans les déserts médicaux", False, src("Debout la France, projet « Santé »", "https://www.debout-la-france.fr/projet/sante/", "2024-02-05")),
-    m("PRODUCTION", "Baisser les impôts de production (3,2 % du PIB), pour environ 5 Md€ par an", False, src("Debout la France, « Programme et plan de financement économique » (PDF, mis en ligne en novembre 2026, date exacte non indiquée)", "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf", "2026-12-03"))])
+    m("PRODUCTION", "Baisser les impôts de production (3,2 % du PIB), pour environ 5 Md€ par an", False, src("Debout la France, « Programme et plan de financement économique » (PDF, mis en ligne en novembre 2026, date exacte non indiquée)", "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf", "2026-12-03")),
+    m("CONSOMMATION", "Arrêter la hausse de la CSPE et réaffecter 4 Md€ : 3 Md€ à l'isolation des logements, 1 Md€ au nucléaire et aux déchets", False, src("Debout la France, projet « Environnement et Énergie »", "https://www.debout-la-france.fr/projet/environnement-energie/", "2025-10-29")),
+    m("CONSOMMATION", "Financer les associations de protection animale par une taxe sur les importations d'animaux", False, src("Debout la France, projet « Environnement et Énergie »", "https://www.debout-la-france.fr/projet/environnement-energie/", "2025-10-29")),
+    m("SOCIETES", "Créer un bonus fiscal pour l'écoconception", False, src("Debout la France, projet « Environnement et Énergie »", "https://www.debout-la-france.fr/projet/environnement-energie/", "2025-10-29")),
+    m("PATRIMOINE", "Créer un bonus fiscal pour construire sur des sols déjà artificialisés ou réhabiliter l'existant", False, src("Debout la France, projet « Environnement et Énergie »", "https://www.debout-la-france.fr/projet/environnement-energie/", "2025-10-29")),
+    m("SOCIETES", "Alléger les charges des entreprises qui proposent des horaires compatibles avec la vie familiale", False, src("Debout la France, projet « Famille »", "https://www.debout-la-france.fr/projet/famille/", "2026-12-04")),
+    m("PATRIMOINE", "Accorder un avantage fiscal aux bailleurs louant à des familles avec enfants des logements vacants transformés en logements familiaux", False, src("Debout la France, projet « Famille »", "https://www.debout-la-france.fr/projet/famille/", "2026-12-04")),
+    m("SOCIETES", "Recentrer la défiscalisation outre-mer sur le logement, le numérique, le tourisme, les énergies renouvelables, la pêche et la R&D marine", False, src("Debout la France, projet « Outre-mer »", "https://www.debout-la-france.fr/projet/outre-mer/", "2026-11-02"))])
 TOUT = {k: "Suppression de la fiscalité annoncée sans détail" for k in ["SALAIRE", "IMPOT_REVENU", "PATRIMOINE", "SUCCESSION", "IMPOT_SOCIETES", "PRODUCTION"]}
 cand("durif", nc=TOUT, mesures=[m("REVENU", "« Fiscalité supprimée », sans impôts précisés ni remplacement", False, pt("Programme « Zéro Défaut »", "2026-09-15"))])
 cand("egger")

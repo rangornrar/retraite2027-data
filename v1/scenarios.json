@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-08",
+  "publishedAt": "2026-12-09",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -2482,7 +2482,7 @@
       "label": "Nicolas Dupont-Aignan",
       "sortName": "Dupont-Aignan",
       "party": "Debout la France",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-09",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2579,9 +2579,9 @@
           "text": "Faciliter la validation de trimestres pour les conjointes d'artisans, commerçants et agriculteurs ayant travaillé dans l'entreprise familiale",
           "modelled": false,
           "source": {
-            "label": "Debout la France, projet « Retraites »",
-            "url": "https://www.debout-la-france.fr/projet/retraites/",
-            "date": "2024-02-05"
+            "label": "Debout la France, projet « Agriculture »",
+            "url": "https://www.debout-la-france.fr/projet/agriculture/",
+            "date": "2026-12-04"
           }
         },
         {
@@ -3428,7 +3428,7 @@
       "label": "Clara Egger",
       "sortName": "Egger",
       "party": "Solution démocratique",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-09",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3486,6 +3486,15 @@
           "source": {
             "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
             "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-05"
+          }
+        },
+        {
+          "text": "Réformer le système de retraite pour le rendre durable, avec l'adhésion des citoyens",
+          "modelled": false,
+          "source": {
+            "label": "Solution démocratique, « Présidentielle 2027 : Solution Démocratique dévoile son programme »",
+            "url": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
             "date": "2026-11-05"
           }
         }

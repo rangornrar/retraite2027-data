@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-08",
+  "publishedAt": "2026-12-09",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -12763,7 +12763,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "finances-publiques": {
           "status": "measures",
@@ -12792,14 +12792,14 @@
             },
             {
               "id": "cazeneuve-finances-publiques-3",
-              "text": "Créer une loi annuelle d'approbation des comptes sociaux distincte du budget de l'État, avec avis du Haut Conseil des finances publiques",
+              "text": "Créer une loi annuelle d'approbation des comptes sociaux distincte du budget de l'État, avec avis du HCFP et rapport du Gouvernement au Parlement dès que les comptes se dégradent",
               "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
+                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 27",
                 "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
                 "date": "2026-07-15"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "cazeneuve-finances-publiques-4",
@@ -12857,7 +12857,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "sante": {
           "status": "measures",
@@ -12907,7 +12907,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "education": {
           "status": "measures",
@@ -12936,14 +12936,14 @@
             },
             {
               "id": "cazeneuve-education-3",
-              "text": "Créer un cadre national unifié pour la petite enfance : compétences vérifiées, inspections selon critères publics, signalement avec délai de réponse fixe",
+              "text": "Créer un cadre national unifié pour la petite enfance : personnels formés en nombre suffisant et mieux rémunérés, compétences vérifiées, inspections publiques, signalement à délai fixe",
               "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
+                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 16",
                 "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
                 "date": "2026-07-15"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "cazeneuve-education-4",
@@ -13023,7 +13023,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "logement": {
           "status": "measures",
@@ -13062,7 +13062,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "securite-justice": {
           "status": "measures",
@@ -13176,9 +13176,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "cazeneuve-securite-justice-11",
+              "text": "Clarifier les missions de la justice : au pénal, protéger l'ordre collectif ; au civil, servir les droits de chacun",
+              "source": {
+                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 31",
+                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
+                "date": "2026-07-15"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "immigration": {
           "status": "measures",
@@ -13217,7 +13228,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -13290,17 +13301,17 @@
             },
             {
               "id": "cazeneuve-ecologie-energie-7",
-              "text": "Lancer un plan de réindustrialisation sur 10 ans : filières stratégiques sécurisées par l'État, zones d'activité décarbonées, écoles de métiers",
+              "text": "Lancer un plan de réindustrialisation sur 10 ans : filières stratégiques sécurisées, zones décarbonées, écoles de métiers, centres de recherche appliquée, cofinancement des collectivités",
               "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
+                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 41",
                 "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
                 "date": "2026-07-15"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "agriculture": {
           "status": "measures",
@@ -13339,7 +13350,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "institutions": {
           "status": "measures",
@@ -13411,7 +13422,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "europe-defense": {
           "status": "measures",
@@ -13494,21 +13505,21 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "numerique-societe": {
           "status": "measures",
           "measures": [
             {
               "id": "cazeneuve-numerique-societe-1",
-              "text": "Instaurer un droit de recours humain : aucun refus d'aide, de place ou de titre sans examen par un agent, dans un délai opposable",
+              "text": "Instaurer un droit de recours humain : aucun refus d'aide, de place ou de titre sans examen et explication par un agent, dans un délai opposable",
               "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
+                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 59",
                 "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
                 "date": "2026-07-15"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "cazeneuve-numerique-societe-2",
@@ -13555,7 +13566,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         }
       }
     },
@@ -13614,9 +13625,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dubuisson-pouvoir-achat-5",
+              "text": "Encadrer par des règles durables le transfert de cotisations vers le salaire et le partage de la valeur",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "finances-publiques": {
           "status": "measures",
@@ -13686,9 +13708,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dubuisson-finances-publiques-7",
+              "text": "Inscrire dans la Constitution une règle d'équilibre budgétaire, avec des exceptions pour la souveraineté, le développement et les urgences exceptionnelles",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "sante": {
           "status": "measures",
@@ -13725,9 +13758,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dubuisson-sante-4",
+              "text": "Organiser les soins à l'échelle territoriale avec des cabinets et structures de proximité et des équipes mobiles",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "education": {
           "status": "measures",
@@ -13742,13 +13786,24 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dubuisson-education-2",
+              "text": "Améliorer les conditions de travail des enseignants et reconstruire leurs parcours de formation",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "securite-justice": {
           "status": "measures",
@@ -13766,14 +13821,14 @@
             },
             {
               "id": "dubuisson-securite-justice-2",
-              "text": "Instaurer un dossier judiciaire unique du dépôt à l'exécution, avec un calendrier commun et des garanties de défense",
+              "text": "Instaurer un dossier judiciaire unique du dépôt à l'exécution, avec un calendrier commun, un juge chargé du suivi, des greffes modernisés, l'aide juridictionnelle et des garanties de défense",
               "source": {
-                "label": "Ce qui change pour vous – dubuisson2027.fr",
-                "url": "https://www.dubuisson2027.fr/ce-qui-change-pour-vous",
-                "date": "2026-12-03"
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dubuisson-securite-justice-3",
@@ -13829,13 +13884,59 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dubuisson-securite-justice-8",
+              "text": "Instaurer un service militaire ou civique obligatoire",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dubuisson-securite-justice-9",
+              "text": "Adapter la réponse de sécurité à chaque territoire et rétablir une présence visible de l'État là où elle a disparu",
+              "source": {
+                "label": "Dossier 5 « Une sécurité qui tient », dubuisson2027.fr (page non datée, consultée le 09/12/2026)",
+                "url": "https://www.dubuisson2027.fr/dossiers/5-securite",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dubuisson-securite-justice-10",
+              "text": "Publier les étapes des procédures visant des responsables publics, avec traçabilité et contrôle des conflits d'intérêts",
+              "source": {
+                "label": "Dossier 6 « Justice et probité publique », dubuisson2027.fr (page non datée, consultée le 09/12/2026)",
+                "url": "https://www.dubuisson2027.fr/dossiers/6-justice-probite-publique",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "immigration": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "status": "measures",
+          "checkedAt": "2026-12-09",
+          "measures": [
+            {
+              "id": "dubuisson-immigration-1",
+              "text": "Ouvrir des filières d'immigration choisie",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            }
+          ]
         },
         "ecologie-energie": {
           "status": "measures",
@@ -13850,9 +13951,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dubuisson-ecologie-energie-2",
+              "text": "Concentrer l'action écologique sur l'eau, l'ombre et les sols vivants, avec des travaux adaptés au climat de chaque territoire et un entretien planifié",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dubuisson-ecologie-energie-3",
+              "text": "Mieux conserver et utiliser l'eau, en réduire le gaspillage et en adapter la gestion à chaque territoire",
+              "source": {
+                "label": "Dossier 10 « Agriculture, alimentation et eau », dubuisson2027.fr (page non datée, consultée le 09/12/2026)",
+                "url": "https://www.dubuisson2027.fr/dossiers/10-agriculture-alimentation-eau",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "agriculture": {
           "status": "measures",
@@ -13867,9 +13990,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dubuisson-agriculture-2",
+              "text": "Adapter les règles agricoles aux territoires : métropole, outre-mer, montagne, zones exposées à la sécheresse ou aux cyclones",
+              "source": {
+                "label": "Dossier 10 « Agriculture, alimentation et eau », dubuisson2027.fr (page non datée, consultée le 09/12/2026)",
+                "url": "https://www.dubuisson2027.fr/dossiers/10-agriculture-alimentation-eau",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dubuisson-agriculture-3",
+              "text": "Rapprocher l'école, les villes et les familles de la production agricole française",
+              "source": {
+                "label": "Dossier 10 « Agriculture, alimentation et eau », dubuisson2027.fr (page non datée, consultée le 09/12/2026)",
+                "url": "https://www.dubuisson2027.fr/dossiers/10-agriculture-alimentation-eau",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "institutions": {
           "status": "measures",
@@ -14007,7 +14152,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "europe-defense": {
           "status": "measures",
@@ -14033,13 +14178,37 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dubuisson-europe-defense-3",
+              "text": "Défendre au niveau européen des règles adaptées aux réalités des outre-mer",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "numerique-societe": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "status": "measures",
+          "checkedAt": "2026-12-09",
+          "measures": [
+            {
+              "id": "dubuisson-numerique-societe-1",
+              "text": "Inscrire dans la Constitution l'égalité salariale entre femmes et hommes, avec comparaison des rémunérations et correction des écarts",
+              "source": {
+                "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+                "date": "2026-09-11"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            }
+          ]
         }
       }
     },
@@ -14049,7 +14218,7 @@
         "status": "published",
         "label": "Debout la France, « Notre projet » (32 chapitres thématiques) et « Programme et plan de financement économique » (PDF)",
         "url": "https://www.debout-la-france.fr/notre-projet/",
-        "date": "2026-09-08"
+        "date": "2026-12-04"
       },
       "themes": {
         "pouvoir-achat": {
@@ -14296,9 +14465,152 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-23",
+              "text": "Rétablir les primes d'aménagement du territoire pour l'implantation d'entreprises dans les zones économiques fragiles",
+              "source": {
+                "label": "Debout la France, projet « Logement »",
+                "url": "https://www.debout-la-france.fr/projet/logement/",
+                "date": "2026-12-03"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-24",
+              "text": "Ouvrir les conseils d'administration aux salariés avec voix délibérative, selon une proportion à déterminer",
+              "source": {
+                "label": "Debout la France, projet « Économie et finances »",
+                "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+                "date": "2026-11-18"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-25",
+              "text": "Lancer de nouvelles filières industrielles pilotées par l'État : Canadair, trains à hydrogène, intelligence artificielle",
+              "source": {
+                "label": "Debout la France, projet « Économie et finances »",
+                "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+                "date": "2026-11-18"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-26",
+              "text": "Relocaliser les semi-conducteurs, supercalculateurs et puces quantiques via le fonds « Produire en France » et soutenir la croissance des start-up d'IA",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-27",
+              "text": "Assouplir l'AEEH en ne conditionnant plus son versement à l'arrêt ou à la réduction d'activité d'un parent",
+              "source": {
+                "label": "Debout la France, projet « Handicap »",
+                "url": "https://www.debout-la-france.fr/projet/handicap/",
+                "date": "2026-10-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-28",
+              "text": "Ne plus exiger de certaines personnes handicapées le remboursement du fonds de solidarité après le décès de leurs parents",
+              "source": {
+                "label": "Debout la France, projet « Handicap »",
+                "url": "https://www.debout-la-france.fr/projet/handicap/",
+                "date": "2026-10-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-29",
+              "text": "Associer les ESAT à la production nationale et créer un accompagnement personnalisé des personnes handicapées à France Travail",
+              "source": {
+                "label": "Debout la France, projet « Handicap »",
+                "url": "https://www.debout-la-france.fr/projet/handicap/",
+                "date": "2026-10-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-30",
+              "text": "Mettre en place une politique de soutien aux aidants dans les entreprises",
+              "source": {
+                "label": "Debout la France, projet « Handicap »",
+                "url": "https://www.debout-la-france.fr/projet/handicap/",
+                "date": "2026-10-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-31",
+              "text": "Remplacer l'index de l'égalité professionnelle par un score d'égalité salariale à poste égal",
+              "source": {
+                "label": "Debout la France, projet « Combat pour les femmes »",
+                "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-32",
+              "text": "Instaurer un droit à la formation après un congé maternité ou parental",
+              "source": {
+                "label": "Debout la France, projet « Combat pour les femmes »",
+                "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-33",
+              "text": "Employer des jeunes non qualifiés et des chômeurs de longue durée sur les chantiers de restauration du patrimoine via un « contrat de travail universel »",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-34",
+              "text": "Rendre gratuites les autoroutes autour de l'Île-de-France",
+              "source": {
+                "label": "Debout la France, projet « Automobilistes et Motards »",
+                "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+                "date": "2026-10-15"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-pouvoir-achat-35",
+              "text": "Favoriser la concurrence dans la distribution outre-mer pour faire baisser les prix",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "finances-publiques": {
           "status": "measures",
@@ -14401,9 +14713,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-finances-publiques-10",
+              "text": "Revoir la fiscalité locale par une loi d'orientation concertée avec les associations d'élus pour rétablir l'autonomie financière des collectivités",
+              "source": {
+                "label": "Debout la France, projet « Équilibre du territoire »",
+                "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-finances-publiques-11",
+              "text": "Lancer un grand emprunt national assorti d'un avantage fiscal",
+              "source": {
+                "label": "Debout la France, projet « Économie et finances »",
+                "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+                "date": "2026-11-18"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "sante": {
           "status": "measures",
@@ -14792,9 +15126,163 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-sante-36",
+              "text": "Viser zéro poste hospitalier vacant en fin de quinquennat et créer des primes de pénibilité pour le personnel hospitalier",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-37",
+              "text": "Rétablir une gouvernance paritaire entre directions et équipes soignantes et renforcer la sécurité dans les hôpitaux et maisons de santé",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-38",
+              "text": "Instaurer des agréments stricts et renforcer les contrôles d'équivalence pour les médecins étrangers",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-39",
+              "text": "Intégrer les cliniques dans les parcours de soins et garantir le libre choix du praticien face aux structures excluant les libéraux (SSIAD, HAD)",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-40",
+              "text": "Simplifier les tâches administratives des médecins, favoriser les maisons de santé et couvrir les accidents du travail et congés maternité des libérales",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-41",
+              "text": "Créer des cours de santé au collège et des campagnes de prévention : obésité, pharmacovigilance, produits toxiques, tabac, alcool, drogue",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-42",
+              "text": "Développer une médecine préventive et prédictive fondée sur les objets connectés",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-43",
+              "text": "Relancer la recherche médicale publique sur les maladies peu rentables, dont les biothérapies, et soutenir la recherche sur les cancers de l'enfant",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-44",
+              "text": "Préparer des plans pandémiques permettant de fermer les frontières en 12 heures et réformer la réserve sanitaire sur le modèle militaire, avec réquisition",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-45",
+              "text": "Produire en France au moins 50 % des principes actifs stratégiques, avec un soutien de l'État et de la pharmacie centrale des Armées",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-46",
+              "text": "Publier les critères de prix des médicaments, appliquer le prix européen aux innovants et aligner les nouveaux sans progrès sur le moins cher existant",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-47",
+              "text": "Autoriser les actions de groupe sans association agréée et lutter contre les conflits d'intérêts entre médecins et laboratoires",
+              "source": {
+                "label": "Debout la France, projet « Santé »",
+                "url": "https://www.debout-la-france.fr/projet/sante/",
+                "date": "2024-02-05"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-48",
+              "text": "Garantir une place en centre spécialisé peu après la notification de la MDA et réduire les accueils en Belgique financés par l'État",
+              "source": {
+                "label": "Debout la France, projet « Handicap »",
+                "url": "https://www.debout-la-france.fr/projet/handicap/",
+                "date": "2026-10-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-sante-49",
+              "text": "Développer l'information sur la contraception, y compris au lycée, et renforcer la santé des femmes : gynécologie, maternité, accès à l'IVG, dépistages",
+              "source": {
+                "label": "Debout la France, projet « Combat pour les femmes »",
+                "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "education": {
           "status": "measures",
@@ -15161,9 +15649,218 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-education-34",
+              "text": "Sanctionner les enseignants manquant à leur devoir de réserve et créer un corps d'inspection dédié à la délinquance scolaire",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-35",
+              "text": "Repérer tôt les élèves en difficulté et recruter davantage de professeurs des écoles issus de filières scientifiques",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-36",
+              "text": "Rétablir l'enseignement du latin et du grec et fixer des programmes nationaux précis",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-37",
+              "text": "Enseigner les mathématiques et le français dans toutes les filières du lycée et accroître les moyens des lycées professionnels",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-38",
+              "text": "Créer des internats spécialisés pour les élèves méritants",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-39",
+              "text": "Relever les exigences disciplinaires du CAPES, former à la gestion de classe et conditionner l'accès aux masters d'enseignement à la réussite au concours",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-40",
+              "text": "Privilégier l'enseignement explicite, la mémorisation et l'écriture régulière",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-41",
+              "text": "Rétablir les appréciations globales et la souveraineté des conseils de classe, et mieux rémunérer les correcteurs du baccalauréat",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-42",
+              "text": "Financer par le CPF une formation de seconde chance pour les adultes et former des professeurs au tutorat des adultes en réorientation",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-43",
+              "text": "Affecter des enseignants expérimentés, avec prime, dans les établissements difficiles",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-44",
+              "text": "Réviser le nombre de classes ULIS et financer par l'État des établissements spécialisés",
+              "source": {
+                "label": "Debout la France, projet « Éducation »",
+                "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+                "date": "2026-10-12"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-45",
+              "text": "Garantir la prise en charge des enfants handicapés par l'Éducation nationale dès 3 ans et intégrer le handicap à la formation initiale des enseignants",
+              "source": {
+                "label": "Debout la France, projet « Handicap »",
+                "url": "https://www.debout-la-france.fr/projet/handicap/",
+                "date": "2026-10-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-46",
+              "text": "Permettre aux AESH de travailler à temps plein grâce à des missions complémentaires de soutien scolaire",
+              "source": {
+                "label": "Debout la France, projet « Handicap »",
+                "url": "https://www.debout-la-france.fr/projet/handicap/",
+                "date": "2026-10-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-47",
+              "text": "Rendre obligatoire la formation des enseignants à l'IA, créer un cursus IA dès le collège et un pôle universitaire de référence en IA",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-48",
+              "text": "Imposer une part prépondérante du français dans les formations du supérieur et ne plus subventionner les colloques excluant le français",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-49",
+              "text": "Enseigner l'histoire de l'art au collège et au lycée avec un CAPES dédié et développer l'éveil artistique dès le primaire",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-50",
+              "text": "Renforcer la transmission des valeurs familiales et civiques à l'école",
+              "source": {
+                "label": "Debout la France, projet « Famille »",
+                "url": "https://www.debout-la-france.fr/projet/famille/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-51",
+              "text": "Renforcer l'histoire et la géographie des Outre-mer dans les programmes scolaires et la lutte contre l'illettrisme outre-mer",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-education-52",
+              "text": "Augmenter le nombre de places du service militaire adapté outre-mer et créer un programme d'échanges de type Erasmus avec Madagascar, les Comores et les Seychelles",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "logement": {
           "status": "measures",
@@ -15258,14 +15955,14 @@
             },
             {
               "id": "dupont-aignan-logement-9",
-              "text": "Créer un fonds « maison à 1 euro » pour réhabiliter environ un million de logements ruraux vacants",
+              "text": "Créer un fonds « maison à 1 euro » pour réhabiliter le million de logements ruraux vacants, attribués à des non-propriétaires s'engageant à rénover sous 10 ans et à y habiter",
               "source": {
                 "label": "Debout la France, projet « Logement »",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-03"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-logement-10",
@@ -15291,14 +15988,14 @@
             },
             {
               "id": "dupont-aignan-logement-12",
-              "text": "Expulser systématiquement les locataires HLM condamnés pour trafic de drogue",
+              "text": "Permettre de résilier systématiquement le bail des locataires de logements sociaux condamnés pour trafic de stupéfiants ou autre délinquance",
               "source": {
                 "label": "Debout la France, projet « Logement »",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-03"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-logement-13",
@@ -15387,9 +16084,53 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-logement-21",
+              "text": "Donner aux communes plus de liberté pour définir les zones constructibles de leur PLU ou PLUi",
+              "source": {
+                "label": "Debout la France, projet « Équilibre du territoire »",
+                "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-logement-22",
+              "text": "Encourager la construction d'immeubles intergénérationnels",
+              "source": {
+                "label": "Debout la France, projet « Logement »",
+                "url": "https://www.debout-la-france.fr/projet/logement/",
+                "date": "2026-12-03"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-logement-23",
+              "text": "Permettre aux locataires HLM de changer de logement social en conservant le même prix au m²",
+              "source": {
+                "label": "Debout la France, projet « Logement »",
+                "url": "https://www.debout-la-france.fr/projet/logement/",
+                "date": "2026-12-03"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-logement-24",
+              "text": "Autoriser les communes à construire directement du logement social sur leurs terrains",
+              "source": {
+                "label": "Debout la France, projet « Logement »",
+                "url": "https://www.debout-la-france.fr/projet/logement/",
+                "date": "2026-12-03"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "securite-justice": {
           "status": "measures",
@@ -15506,14 +16247,14 @@
             },
             {
               "id": "dupont-aignan-securite-justice-11",
-              "text": "Créer un droit de timbre de 150 € à 500 € par condamnation",
+              "text": "Instaurer un droit de timbre automatique allant de 150 € pour un rappel à la loi à 500 € pour une peine de prison avec sursis",
               "source": {
                 "label": "Debout la France, projet « Sécurité »",
                 "url": "https://www.debout-la-france.fr/projet/securite/",
-                "date": "2026-11-25"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-12",
@@ -15539,14 +16280,14 @@
             },
             {
               "id": "dupont-aignan-securite-justice-14",
-              "text": "Supprimer les aménagements de peine pour les récidivistes",
+              "text": "Supprimer les aménagements de peine pour les multirécidivistes et maintenir les remises de peine pour bonne conduite au-delà des trois quarts de la peine",
               "source": {
                 "label": "Debout la France, projet « Sécurité »",
                 "url": "https://www.debout-la-france.fr/projet/securite/",
-                "date": "2026-11-25"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-15",
@@ -15583,14 +16324,14 @@
             },
             {
               "id": "dupont-aignan-securite-justice-18",
-              "text": "Appliquer le principe « une infraction, une condamnation, une peine exécutée » et abroger la loi du 23 mars 2019",
+              "text": "Appliquer le principe « un délit, une condamnation, une peine exécutée », abroger la loi du 23 mars 2019 et prononcer en principe le mandat de dépôt pour toute peine ferme",
               "source": {
                 "label": "Debout la France, projet « Justice »",
                 "url": "https://www.debout-la-france.fr/projet/justice/",
-                "date": "2026-12-02"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-19",
@@ -15627,25 +16368,25 @@
             },
             {
               "id": "dupont-aignan-securite-justice-22",
-              "text": "Rétablir et étendre les peines planchers pour les agressions contre policiers, pompiers, enseignants et soignants",
+              "text": "Rétablir et étendre les peines planchers pour les agressions contre policiers, gendarmes, pompiers, enseignants et soignants ; punir les outrages d'incarcération et d'amende",
               "source": {
                 "label": "Debout la France, projet « Justice »",
                 "url": "https://www.debout-la-france.fr/projet/justice/",
-                "date": "2026-12-02"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-23",
-              "text": "Abroger l'ordonnance de 1945, abaisser la majorité pénale à 16 ans et suspendre les prestations des familles de mineurs délinquants",
+              "text": "Abroger l'ordonnance de 1945, abaisser la majorité pénale à 16 ans, supprimer la césure pour les mineurs et suspendre les aides des familles de mineurs délinquants",
               "source": {
                 "label": "Debout la France, projet « Justice »",
                 "url": "https://www.debout-la-france.fr/projet/justice/",
-                "date": "2026-12-02"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-24",
@@ -15671,14 +16412,14 @@
             },
             {
               "id": "dupont-aignan-securite-justice-26",
-              "text": "Limiter le sursis à deux condamnations, la troisième entraînant sa révocation automatique",
+              "text": "Révoquer automatiquement les sursis et contrôles judiciaires non respectés, étendre la récidive à toutes les infractions et limiter le sursis à deux condamnations",
               "source": {
                 "label": "Debout la France, projet « Justice »",
                 "url": "https://www.debout-la-france.fr/projet/justice/",
-                "date": "2026-12-02"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-27",
@@ -15693,47 +16434,47 @@
             },
             {
               "id": "dupont-aignan-securite-justice-28",
-              "text": "Remplacer les syndicats de magistrats par des associations professionnelles",
+              "text": "Remplacer les syndicats de magistrats par des associations professionnelles et sanctionner les manquements au recueil des obligations déontologiques",
               "source": {
                 "label": "Debout la France, projet « Justice »",
                 "url": "https://www.debout-la-france.fr/projet/justice/",
-                "date": "2026-12-02"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-29",
-              "text": "Faire payer les frais d'avocat des victimes par les condamnés",
+              "text": "Faire payer les frais d'avocat des victimes par les condamnés et informer systématiquement les victimes des aménagements de peine et sorties anticipées",
               "source": {
                 "label": "Debout la France, projet « Justice »",
                 "url": "https://www.debout-la-france.fr/projet/justice/",
-                "date": "2026-12-02"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-30",
-              "text": "Créer des tribunaux dédiés aux violences conjugales (examen en 72 heures, jugement sous 15 jours)",
+              "text": "Créer des tribunaux dédiés aux violences conjugales (instruction en 72 heures, procès sous 15 jours), l'État pouvant porter plainte à la place de la victime",
               "source": {
                 "label": "Debout la France, projet « Combat pour les femmes »",
                 "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
-                "date": "2026-02-16"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-31",
-              "text": "Instaurer des peines planchers pour les violences faites aux femmes et créer un hébergement d'urgence par intercommunalité",
+              "text": "Instaurer des peines planchers pour les violences faites aux femmes, dont mariage forcé, polygamie, excision et viol, et créer un hébergement d'urgence par intercommunalité",
               "source": {
                 "label": "Debout la France, projet « Combat pour les femmes »",
                 "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
-                "date": "2026-02-16"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-securite-justice-32",
@@ -15745,9 +16486,185 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-33",
+              "text": "Placer les personnes en ivresse publique en cellule de dégrisement sans conduite systématique aux urgences, avec consultation médicale à leurs frais",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-34",
+              "text": "Supprimer le passage médical systématique en garde à vue et permettre son début sans avocat présent",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-35",
+              "text": "Lancer un plan de reconquête des territoires perdus combinant actions de terrain, judiciaires, financières et administratives",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-36",
+              "text": "Renforcer la police administrative : amendes, expulsions locatives, retrait de titres, responsabilité parentale et couvre-feu pour mineurs",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-37",
+              "text": "Renforcer les BAC, les unités départementales (CDI, BAC-D) et les effectifs de CRS dans les zones sensibles",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-38",
+              "text": "Aligner par le haut les pouvoirs de saisie, palpation, fouille et perquisition des policiers nationaux",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-39",
+              "text": "Fermer par décision préfectorale les commerces impliqués dans le blanchiment ou les trafics",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-40",
+              "text": "Supprimer le système de cantine en prison pour les détenus qui ne travaillent pas",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-41",
+              "text": "Appliquer aux mineurs délinquants violents des mesures coercitives limitées dans le temps : isolement de courte durée, uniforme, suivi psychologique",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-42",
+              "text": "Développer le travail, l'enseignement et les programmes de déradicalisation en détention",
+              "source": {
+                "label": "Debout la France, projet « Sécurité »",
+                "url": "https://www.debout-la-france.fr/projet/securite/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-43",
+              "text": "Diversifier le recrutement des magistrats et greffiers, avec des stages obligatoires de l'ENM dans les quartiers difficiles et auprès d'associations d'aide aux victimes",
+              "source": {
+                "label": "Debout la France, projet « Justice »",
+                "url": "https://www.debout-la-france.fr/projet/justice/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-44",
+              "text": "Contrôler la performance des tribunaux par des indicateurs (délais de traitement, stocks de dossiers, taux d'exécution des peines) et revoir le rôle des juges d'application des peines",
+              "source": {
+                "label": "Debout la France, projet « Justice »",
+                "url": "https://www.debout-la-france.fr/projet/justice/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-45",
+              "text": "Mettre en place une réponse pénale immédiate aux violences faites aux femmes, sur le modèle espagnol",
+              "source": {
+                "label": "Debout la France, projet « Combat pour les femmes »",
+                "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-46",
+              "text": "Rendre obligatoire la formation des magistrats, médecins et forces de l'ordre à la prise en charge des victimes de violences",
+              "source": {
+                "label": "Debout la France, projet « Combat pour les femmes »",
+                "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-47",
+              "text": "Aider les femmes victimes de réseaux de prostitution à en sortir, avec les associations et par la lutte contre les trafics",
+              "source": {
+                "label": "Debout la France, projet « Combat pour les femmes »",
+                "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-securite-justice-48",
+              "text": "Renforcer les sanctions contre les propos et images misogynes et créer une amende spécifique pour le harcèlement de rue",
+              "source": {
+                "label": "Debout la France, projet « Combat pour les femmes »",
+                "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "immigration": {
           "status": "measures",
@@ -15798,25 +16715,25 @@
             },
             {
               "id": "dupont-aignan-immigration-5",
-              "text": "Supprimer les régularisations de clandestins",
+              "text": "Supprimer les régularisations, y compris au titre de la vie privée et familiale, et ne régulariser aucun débouté du droit d'asile",
               "source": {
                 "label": "Debout la France, projet « Immigration et assimilation »",
                 "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-                "date": "2026-03-03"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-immigration-6",
-              "text": "Limiter l'asile aux demandes déposées à la frontière et assigner à résidence les demandeurs",
+              "text": "Limiter l'asile aux demandes déposées à la frontière, assigner les demandeurs à résidence, restreindre la protection aux menaces individuelles et renvoyer les réfugiés de guerre après la paix",
               "source": {
                 "label": "Debout la France, projet « Immigration et assimilation »",
                 "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-                "date": "2026-03-03"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-immigration-7",
@@ -15886,14 +16803,14 @@
             },
             {
               "id": "dupont-aignan-immigration-13",
-              "text": "Lier l'immigration économique au taux de chômage et fixer des quotas d'étudiants étrangers",
+              "text": "Lier l'immigration économique au taux de chômage et fixer des quotas d'étudiants étrangers par filière et par pays, avec retour obligatoire à la fin des études",
               "source": {
                 "label": "Debout la France, projet « Immigration et assimilation »",
                 "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-                "date": "2026-03-03"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-immigration-14",
@@ -16004,9 +16921,53 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-immigration-24",
+              "text": "Conditionner le rapprochement familial à des critères de revenus, de logement, d'adhésion aux valeurs républicaines et de maîtrise du français",
+              "source": {
+                "label": "Debout la France, projet « Immigration et assimilation »",
+                "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-immigration-25",
+              "text": "Remplacer les courtes peines de prison des étrangers condamnés par une expulsion avec interdiction de retour",
+              "source": {
+                "label": "Debout la France, projet « Immigration et assimilation »",
+                "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-immigration-26",
+              "text": "Suspendre les aides sociales des récidivistes enfreignant les principes de laïcité",
+              "source": {
+                "label": "Debout la France, projet « Immigration et assimilation »",
+                "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-immigration-27",
+              "text": "Exiger un niveau de français attesté par un test officiel pour toute immigration légale",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -16134,25 +17095,25 @@
             },
             {
               "id": "dupont-aignan-ecologie-energie-12",
-              "text": "Conditionner les aides automobiles aux véhicules produits en France et créer un bonus pour les véhicules de moins de 3 l/100 km",
+              "text": "Conditionner les aides automobiles aux véhicules produits en France et créer un bonus de 1 Md€ par an pour les véhicules de moins de 3 l/100 km (10 millions remplacés en 10 ans)",
               "source": {
                 "label": "Debout la France, projet « Environnement et Énergie »",
                 "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
                 "date": "2025-10-29"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-ecologie-energie-13",
-              "text": "Sanctionner l'obsolescence programmée jusqu'à l'interdiction du produit en France",
+              "text": "Sanctionner l'obsolescence programmée jusqu'à l'interdiction du produit et imposer des pièces détachées pour les produits de moins de 10 ans",
               "source": {
                 "label": "Debout la France, projet « Environnement et Énergie »",
                 "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
                 "date": "2025-10-29"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-ecologie-energie-14",
@@ -16263,9 +17224,152 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-24",
+              "text": "Maintenir l'actionnariat public d'EDF, confier au CEA la maîtrise de la recherche nucléaire et soutenir le projet ITER",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-25",
+              "text": "Remplacer la loi de transition énergétique par un plan pluriannuel de l'énergie fondé sur trois critères",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-26",
+              "text": "Développer le bois-énergie, le biogaz, le solaire thermique et la géothermie pour remplacer le pétrole et le gaz dans le bâtiment",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-27",
+              "text": "Favoriser les produits circulaires et recyclés en France dans la commande publique",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-28",
+              "text": "Investir dans le traitement et la valorisation énergétique des déchets (réseaux de chaufferies, incinérateurs)",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-29",
+              "text": "Lancer un plan contre la pollution marine : stations d'épuration autour de la Méditerranée, zone SECA, aides de l'AFD conditionnées",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-30",
+              "text": "Renforcer les sanctions contre l'abandon d'animaux, avec interdiction à vie d'en détenir, et lutter contre le trafic d'animaux",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-31",
+              "text": "Créer une délégation interministérielle à la dignité animale et soutenir les refuges",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-32",
+              "text": "Négocier un abattage avec étourdissement compatible avec les traditions religieuses",
+              "source": {
+                "label": "Debout la France, projet « Environnement et Énergie »",
+                "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+                "date": "2025-10-29"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-33",
+              "text": "Utiliser la chaleur des centres de données pour le chauffage urbain",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-34",
+              "text": "Autoriser sous cadre réglementaire l'extraction de terres rares et de matières premières sur le territoire et dans les fonds marins",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-35",
+              "text": "Alléger l'obligation de contrôle technique et réaliser les travaux d'entretien des routes",
+              "source": {
+                "label": "Debout la France, projet « Automobilistes et Motards »",
+                "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+                "date": "2026-10-15"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-ecologie-energie-36",
+              "text": "Installer des panneaux photovoltaïques sur les bâtiments publics d'outre-mer et lancer un programme public de R&D sur la biodiversité marine",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "agriculture": {
           "status": "measures",
@@ -16283,14 +17387,14 @@
             },
             {
               "id": "dupont-aignan-agriculture-2",
-              "text": "Rétablir des prix garantis pour le lait, la viande et les céréales avec quotas de production et « primes tricolores »",
+              "text": "Rétablir des prix garantis pour le lait, la viande et les céréales avec quotas et « primes tricolores », ajustés chaque année en conférence entre ministère et syndicats",
               "source": {
                 "label": "Debout la France, projet « Agriculture »",
                 "url": "https://www.debout-la-france.fr/projet/agriculture/",
-                "date": "2026-11-26"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-agriculture-3",
@@ -16305,14 +17409,14 @@
             },
             {
               "id": "dupont-aignan-agriculture-4",
-              "text": "Bloquer les importations non conformes aux normes sanitaires françaises et imposer des droits compensatoires",
+              "text": "Obtenir une exception agricole à l'OMC ; d'ici là, bloquer les importations non conformes aux normes sanitaires françaises et imposer des droits compensatoires en cas de dumping",
               "source": {
                 "label": "Debout la France, projet « Agriculture »",
                 "url": "https://www.debout-la-france.fr/projet/agriculture/",
-                "date": "2026-11-26"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-agriculture-5",
@@ -16371,25 +17475,25 @@
             },
             {
               "id": "dupont-aignan-agriculture-10",
-              "text": "Rémunérer les services environnementaux des agriculteurs en zones à handicap naturel",
+              "text": "Rémunérer les services environnementaux des agriculteurs en zones à handicap naturel et encourager l'agriculture de conservation contre l'érosion des sols",
               "source": {
                 "label": "Debout la France, projet « Agriculture »",
                 "url": "https://www.debout-la-france.fr/projet/agriculture/",
-                "date": "2026-11-26"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-agriculture-11",
-              "text": "Autoriser la vente libre de céréales entre producteurs et éleveurs",
+              "text": "Encourager les circuits courts et autoriser la vente libre de céréales entre producteurs et éleveurs",
               "source": {
                 "label": "Debout la France, projet « Agriculture »",
                 "url": "https://www.debout-la-france.fr/projet/agriculture/",
-                "date": "2026-11-26"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-agriculture-12",
@@ -16514,14 +17618,14 @@
             },
             {
               "id": "dupont-aignan-agriculture-23",
-              "text": "Maintenir le réseau ferroviaire classique et arrêter l'ouverture à la concurrence du rail",
+              "text": "Maintenir et rénover le réseau ferroviaire classique, refuser l'ouverture à la concurrence des lignes peu rentables et financer leur desserte par les lignes Paris-Lyon et Paris-Lille",
               "source": {
                 "label": "Debout la France, projet « Équilibre du territoire »",
                 "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
-                "date": "2026-02-16"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-agriculture-24",
@@ -16588,9 +17692,53 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-agriculture-30",
+              "text": "Mettre fin à l'application du Pacte vert européen et aux quotas de jachère",
+              "source": {
+                "label": "Debout la France, projet « Agriculture »",
+                "url": "https://www.debout-la-france.fr/projet/agriculture/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-agriculture-31",
+              "text": "Investir dans la formation agricole et renforcer les liens entre écoles et exploitations",
+              "source": {
+                "label": "Debout la France, projet « Agriculture »",
+                "url": "https://www.debout-la-france.fr/projet/agriculture/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-agriculture-32",
+              "text": "Adopter une stratégie nationale de promotion des atouts ultramarins : économie de la mer, tourisme, agriculture, continuité territoriale",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-agriculture-33",
+              "text": "Créer un fonds pour les équipements touristiques des communes d'outre-mer",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "institutions": {
           "status": "measures",
@@ -16718,17 +17866,50 @@
             },
             {
               "id": "dupont-aignan-institutions-12",
-              "text": "Renforcer le statut et la protection juridique des maires",
+              "text": "Renforcer le statut des maires et élus municipaux : indemnités, pouvoirs de police, protection en cas de menaces ou d'agressions",
               "source": {
                 "label": "Debout la France, projet « Équilibre du territoire »",
                 "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
-                "date": "2026-02-16"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-institutions-13",
+              "text": "Mettre fin à la création de collectivités territoriales à statut particulier",
+              "source": {
+                "label": "Debout la France, projet « Équilibre du territoire »",
+                "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-institutions-14",
+              "text": "Garantir aux petites communes un seuil minimal de représentation dans les conseils communautaires",
+              "source": {
+                "label": "Debout la France, projet « Équilibre du territoire »",
+                "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-institutions-15",
+              "text": "Permettre la fusion volontaire de communes et de départements, assortie d'une hausse des dotations de l'État",
+              "source": {
+                "label": "Debout la France, projet « Équilibre du territoire »",
+                "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "europe-defense": {
           "status": "measures",
@@ -16790,14 +17971,14 @@
             },
             {
               "id": "dupont-aignan-europe-defense-6",
-              "text": "Abandonner le portefeuille numérique, l'euro numérique, et abroger le Digital Services Act",
+              "text": "Abandonner le portefeuille numérique, le carnet de santé et le permis numériques et l'euro numérique ; abroger le Digital Services Act ; rétablir l'anonymat en ligne",
               "source": {
                 "label": "Debout la France, projet « Affaires européennes »",
                 "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
                 "date": "2026-11-25"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-europe-defense-7",
@@ -17040,9 +18221,207 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-29",
+              "text": "Doter la France de missiles hypersoniques et poursuivre la simulation des essais nucléaires et la veille technologique liée à la dissuasion",
+              "source": {
+                "label": "Debout la France, projet « Défense nationale »",
+                "url": "https://www.debout-la-france.fr/projet/defense/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-30",
+              "text": "Renouveler les patrouilleurs en cinq ans, remonter la capacité amphibie et renforcer la patrouille maritime",
+              "source": {
+                "label": "Debout la France, projet « Défense nationale »",
+                "url": "https://www.debout-la-france.fr/projet/defense/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-31",
+              "text": "Augmenter le nombre de lanceurs et de satellites de renseignement et développer des moyens de défense des satellites",
+              "source": {
+                "label": "Debout la France, projet « Défense nationale »",
+                "url": "https://www.debout-la-france.fr/projet/defense/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-32",
+              "text": "Développer des capacités cyber offensives et renforcer le recrutement des effectifs cyber",
+              "source": {
+                "label": "Debout la France, projet « Défense nationale »",
+                "url": "https://www.debout-la-france.fr/projet/defense/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-33",
+              "text": "Améliorer la préparation opérationnelle, notamment de l'armée de Terre, par l'entretien des matériels et davantage d'entraînements",
+              "source": {
+                "label": "Debout la France, projet « Défense nationale »",
+                "url": "https://www.debout-la-france.fr/projet/defense/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-34",
+              "text": "Renforcer la prime de lien au service et le logement des militaires ; revaloriser les pensions des anciens combattants et indexer les pensions d'invalidité",
+              "source": {
+                "label": "Debout la France, projet « Défense nationale »",
+                "url": "https://www.debout-la-france.fr/projet/defense/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-35",
+              "text": "Renforcer la place de l'État dans les grands groupes de défense, protéger leurs brevets et conditionner la préférence européenne dans les appels d'offres militaires",
+              "source": {
+                "label": "Debout la France, projet « Défense nationale »",
+                "url": "https://www.debout-la-france.fr/projet/defense/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-36",
+              "text": "Reconstruire un corps diplomatique professionnel et renforcer les moyens du ministère des Affaires étrangères",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-37",
+              "text": "Défendre la souveraineté de la Grèce et de Chypre en Méditerranée orientale",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-38",
+              "text": "Combattre le terrorisme islamiste et le narcotrafic, notamment en ciblant leurs flux financiers",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-39",
+              "text": "Œuvrer à une paix durable entre Israéliens et Palestiniens et protéger les chrétiens d'Orient",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-40",
+              "text": "Relancer l'Union méditerranéenne autour de six sujets : navigation, migrations, trafics, énergie, pêche et pollution",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-41",
+              "text": "Renforcer la présence française en Asie-Pacifique face à la Chine et coopérer avec l'Inde, l'Indonésie, le Vietnam, le Cambodge et le Laos",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-42",
+              "text": "Consolider les partenariats avec le Québec, les États-Unis et l'Amérique latine, dont le Brésil et le Mexique",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-43",
+              "text": "Renforcer la coopération entre pays francophones (enseignement supérieur, numérique, énergie) et maintenir les crédits consacrés à la langue française",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-44",
+              "text": "Faire respecter le statut du français dans les institutions internationales et européennes et défendre l'exception culturelle à l'ONU, à l'OMC et à l'UNESCO",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-45",
+              "text": "Doter la Marine nationale de moyens de surveillance des zones économiques exclusives ultramarines et d'interception des pirates",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-europe-defense-46",
+              "text": "Obtenir des Comores la reconnaissance de la souveraineté française sur Mayotte et la participation de Mayotte à la Commission de l'océan Indien",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "numerique-societe": {
           "status": "measures",
@@ -17148,14 +18527,14 @@
             },
             {
               "id": "dupont-aignan-numerique-societe-10",
-              "text": "Créer un congé parental de trois ans rémunéré à 75 % du Smic, avec au moins 9 mois pour chaque parent",
+              "text": "Créer un congé parental de trois ans rémunéré à 75 % du Smic, au moins 9 mois par parent, utilisable une fois par couple pour le 2e ou le 3e enfant",
               "source": {
                 "label": "Debout la France, projet « Combat pour les femmes »",
                 "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
-                "date": "2026-02-16"
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "dupont-aignan-numerique-societe-11",
@@ -17409,9 +18788,174 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-34",
+              "text": "Reconstruire un écosystème logiciel sous licences libres et maîtrise d'œuvre étatique, d'abord pour les administrations, et revoir la politique d'open data",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-35",
+              "text": "Encadrer les transferts de données hors de France par un chiffrement aux standards nationaux et imposer des clauses de réversibilité des données",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-36",
+              "text": "Imposer des critères de souveraineté technologique dans les appels d'offres et contrôler que France 2030 et la French Tech ne financent pas de services étrangers",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-37",
+              "text": "Protéger le CEA, l'INRIA et le CNRS contre le vol de savoir et garantir la traçabilité des données d'entraînement des IA",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-38",
+              "text": "Soutenir des modèles d'IA en langue française en coopération avec les pays francophones, notamment africains",
+              "source": {
+                "label": "Debout la France, projet « Intelligence artificielle »",
+                "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-39",
+              "text": "Créer un fonds de sauvegarde du patrimoine rural pour les églises et chapelles menacées et renforcer la formation aux métiers du patrimoine",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-40",
+              "text": "Inventorier le patrimoine non classé, l'intégrer aux plans d'urbanisme, puis numériser le patrimoine sur un portail unique",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-41",
+              "text": "Augmenter la part de fictions françaises à la télévision et lancer un programme de fictions consacrées à l'histoire",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-42",
+              "text": "Réduire les écarts territoriaux d'accès à la culture par des structures multisites, l'itinérance et la captation vidéo des spectacles",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-43",
+              "text": "Maintenir et clarifier le régime des intermittents, soutenir les résidences d'artistes et reconnaître la création numérique et le jeu vidéo comme arts",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-44",
+              "text": "Rendre la culture accessible aux personnes handicapées : livres audio et braille, audioguides, sous-titrage systématique des spectacles et du cinéma",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-45",
+              "text": "Créer une plateforme publique de diffusion des contenus culturels et un moteur de recherche public des collections",
+              "source": {
+                "label": "Debout la France, projet « Culture et patrimoine »",
+                "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-46",
+              "text": "Équiper les ERP et magasins d'ouvertures de portes électroniques et de dispositifs audio, et rendre le numérique public accessible aux personnes handicapées",
+              "source": {
+                "label": "Debout la France, projet « Handicap »",
+                "url": "https://www.debout-la-france.fr/projet/handicap/",
+                "date": "2026-10-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-47",
+              "text": "Exiger des administrations qu'elles traitent les documents et répondent en français",
+              "source": {
+                "label": "Debout la France, projet « Affaires étrangères »",
+                "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "dupont-aignan-numerique-societe-48",
+              "text": "Imposer aux chaînes publiques des émissions sur l'outre-mer aux heures de grande écoute et intégrer la météo ultramarine aux bulletins nationaux",
+              "source": {
+                "label": "Debout la France, projet « Outre-mer »",
+                "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         }
       }
     },
@@ -17450,7 +18994,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "finances-publiques": {
           "status": "measures",
@@ -17500,7 +19044,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "sante": {
           "status": "measures",
@@ -17583,7 +19127,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "education": {
           "status": "measures",
@@ -17611,12 +19155,24 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "logement": {
-          "status": "nothingPublished",
-          "measures": [],
-          "checkedAt": "2026-12-03"
+          "status": "measures",
+          "measures": [
+            {
+              "id": "durif-logement-1",
+              "text": "Mettre fin au sans-abrisme (objectif « zéro SDF » du programme « Zéro Défaut »), sans modalités précisées",
+              "source": {
+                "label": "Entretien LEGEND de Sylvain Durif avec Guillaume Pley, 6 décembre 2026 (transcription Happy Scribe)",
+                "url": "https://podcasts.happyscribe.com/fr/legend/sylvain-durif-il-se-presente-comme-le-christ-cosmique-et-veut-devenir-president-de-la-republique",
+                "date": "2026-12-06"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            }
+          ],
+          "checkedAt": "2026-12-09"
         },
         "securite-justice": {
           "status": "measures",
@@ -17666,7 +19222,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "immigration": {
           "status": "measures",
@@ -17683,7 +19239,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -17799,7 +19355,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "agriculture": {
           "status": "measures",
@@ -17816,21 +19372,21 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "institutions": {
           "status": "measures",
           "measures": [
             {
               "id": "durif-institutions-1",
-              "text": "Organiser une transition de la République vers la monarchie, un « Royaume de France »",
+              "text": "Organiser par un Conseil national de transition le passage de la Ve République à une « monarchie absolue de droit divin »",
               "source": {
-                "label": "Site de campagne elvita2027.com, programme « Zéro Défaut », axe « Souveraineté », recensé par PresiTracker2027",
-                "url": "https://presitracker2027.fr/candidats/durif/themes/inst",
-                "date": "2026-09-15"
+                "label": "Entretien LEGEND de Sylvain Durif avec Guillaume Pley, 6 décembre 2026 (transcription Happy Scribe)",
+                "url": "https://podcasts.happyscribe.com/fr/legend/sylvain-durif-il-se-presente-comme-le-christ-cosmique-et-veut-devenir-president-de-la-republique",
+                "date": "2026-12-06"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "durif-institutions-2",
@@ -17842,9 +19398,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-institutions-3",
+              "text": "Confier « tout pouvoir et tout moyen » à une équipe dite d'« incorruptibles », sans préciser sa composition ni son mode de désignation",
+              "source": {
+                "label": "Entretien LEGEND de Sylvain Durif avec Guillaume Pley, 6 décembre 2026 (transcription Happy Scribe)",
+                "url": "https://podcasts.happyscribe.com/fr/legend/sylvain-durif-il-se-presente-comme-le-christ-cosmique-et-veut-devenir-president-de-la-republique",
+                "date": "2026-12-06"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "europe-defense": {
           "status": "measures",
@@ -17903,9 +19470,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-europe-defense-6",
+              "text": "Créer une armée de « force pacifique », confiée à une personne qu'il nomme « reine Capucine », sans effectifs ni missions précisés",
+              "source": {
+                "label": "Entretien LEGEND de Sylvain Durif avec Guillaume Pley, 6 décembre 2026 (transcription Happy Scribe)",
+                "url": "https://podcasts.happyscribe.com/fr/legend/sylvain-durif-il-se-presente-comme-le-christ-cosmique-et-veut-devenir-president-de-la-republique",
+                "date": "2026-12-06"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "numerique-societe": {
           "status": "measures",
@@ -17923,14 +19501,14 @@
             },
             {
               "id": "durif-numerique-societe-2",
-              "text": "Interdire l'homosexualité (« Homosexualité prohibée »), sans dispositions ni sanctions précisées",
+              "text": "Remplacer dans le nouveau programme « homosexualité prohibée » par la « canaliser », avec l'hétérosexualité comme modèle visé ; aucune interdiction légale annoncée",
               "source": {
-                "label": "Programme « Zéro Défaut » (PDF publié sur 2027presidentielle.fr, p. 10), recensé par Polradar",
-                "url": "https://polradar.fr/mesures/durif-interdire-homosexualite/",
-                "date": "2026-09-15"
+                "label": "Entretien LEGEND de Sylvain Durif avec Guillaume Pley, 6 décembre 2026 (transcription Happy Scribe)",
+                "url": "https://podcasts.happyscribe.com/fr/legend/sylvain-durif-il-se-presente-comme-le-christ-cosmique-et-veut-devenir-president-de-la-republique",
+                "date": "2026-12-06"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "durif-numerique-societe-3",
@@ -17955,7 +19533,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         }
       }
     },
@@ -17971,7 +19549,7 @@
         "pouvoir-achat": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "finances-publiques": {
           "status": "measures",
@@ -18054,7 +19632,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "sante": {
           "status": "measures",
@@ -18104,7 +19682,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "education": {
           "status": "measures",
@@ -18154,12 +19732,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "logement": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "securite-justice": {
           "status": "measures",
@@ -18220,7 +19798,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "immigration": {
           "status": "measures",
@@ -18281,7 +19859,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -18364,7 +19942,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "agriculture": {
           "status": "measures",
@@ -18381,7 +19959,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "institutions": {
           "status": "measures",
@@ -18574,7 +20152,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "europe-defense": {
           "status": "measures",
@@ -18668,12 +20246,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         },
         "numerique-societe": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-09"
         }
       }
     },
@@ -32056,9 +33634,75 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-ecologie-energie-57",
+              "text": "Consacrer un peu plus de 10 Md€ par an à un plan de restauration de la nature (7,3 Md€ supplémentaires par an) et créer 47 000 emplois dans le génie écologique d'ici 2030",
+              "source": {
+                "label": "Vert, « La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d'euros », 8 décembre 2026",
+                "url": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "melenchon-ecologie-energie-58",
+              "text": "Restaurer 100 000 hectares de zones humides d'ici 2032",
+              "source": {
+                "label": "Vert, « La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d'euros », 8 décembre 2026",
+                "url": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "melenchon-ecologie-energie-59",
+              "text": "Renouveler 750 000 hectares de forêts vulnérables ou en dépérissement d'ici 2032",
+              "source": {
+                "label": "Vert, « La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d'euros », 8 décembre 2026",
+                "url": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "melenchon-ecologie-energie-60",
+              "text": "Multiplier par cinq les aides à la renaturation en ville",
+              "source": {
+                "label": "Vert, « La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d'euros », 8 décembre 2026",
+                "url": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "melenchon-ecologie-energie-61",
+              "text": "Ramener tous les cours d'eau et nappes phréatiques au bon état écologique et chimique",
+              "source": {
+                "label": "Vert, « La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d'euros », 8 décembre 2026",
+                "url": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "melenchon-ecologie-energie-62",
+              "text": "Réorienter les subventions défavorables à la biodiversité (11 Md€ en 2025 selon LFI) et créer un fonds national de dépollution pour financer la restauration de la nature",
+              "source": {
+                "label": "Vert, « La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d'euros », 8 décembre 2026",
+                "url": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-09"
         },
         "agriculture": {
           "status": "measures",
@@ -32219,14 +33863,14 @@
             },
             {
               "id": "melenchon-agriculture-15",
-              "text": "Lutter contre le cadmium dans les engrais et l'alimentation, avec un suivi médical des personnes exposées",
+              "text": "Interdire le cadmium dans les engrais phosphatés d'ici 2032, lutter contre sa présence dans l'alimentation et assurer un suivi médical des personnes exposées",
               "source": {
-                "label": "L'Avenir en commun 2027, partie 4, chap. 1 « Les nouveaux droits de l'espèce : protéger les biens communs »",
-                "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
-                "date": "2026-11-07"
+                "label": "Vert, « La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d'euros », 8 décembre 2026",
+                "url": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
+                "date": "2026-12-08"
               },
               "addedAt": "2026-12-07",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-09"
             },
             {
               "id": "melenchon-agriculture-16",
@@ -41442,7 +43086,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-09",
           "measures": [
             {
               "id": "roussel-logement-1",
@@ -41608,6 +43252,39 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "roussel-logement-16",
+              "text": "Renforcer le prêt à taux zéro pour l'accession à la propriété, sans montant ni plafond précisés",
+              "source": {
+                "label": "Politique Matin, Fabien Roussel sur BFM Business (congrès de la FNAIM), 8 décembre 2026",
+                "url": "https://www.politiquematin.fr/fabien-roussel-bfm-business-congres-fnaim-pret-taux-zero-logement-8-decembre-2026",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "roussel-logement-17",
+              "text": "Faire prendre en charge par un pôle bancaire public une partie des intérêts d'emprunt des accédants à la propriété",
+              "source": {
+                "label": "Politique Matin, Fabien Roussel sur BFM Business (congrès de la FNAIM), 8 décembre 2026",
+                "url": "https://www.politiquematin.fr/fabien-roussel-bfm-business-congres-fnaim-pret-taux-zero-logement-8-decembre-2026",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "roussel-logement-18",
+              "text": "Redonner des capacités d'investissement aux bailleurs sociaux en revenant sur les effets de la réduction de loyer de solidarité (RLS), sans montant précisé",
+              "source": {
+                "label": "Politique Matin, Fabien Roussel sur BFM Business (congrès de la FNAIM), 8 décembre 2026",
+                "url": "https://www.politiquematin.fr/fabien-roussel-bfm-business-congres-fnaim-pret-taux-zero-logement-8-decembre-2026",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ]
         },
@@ -47969,7 +49646,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-09",
           "measures": [
             {
               "id": "zemmour-institutions-1",
@@ -48003,6 +49680,28 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "zemmour-institutions-4",
+              "text": "Tenir deux conférences de presse présidentielles par an et rétablir l'entretien télévisé du 14 juillet",
+              "source": {
+                "label": "Politique Matin, Éric Zemmour au grand oral de l'Association de la presse présidentielle (LCP, Public Sénat), 7 décembre 2026",
+                "url": "https://www.politiquematin.fr/eric-zemmour-lcp-public-senat-acces-elysee-influenceurs-7-decembre-2026",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "zemmour-institutions-5",
+              "text": "Faire rendre compte chaque trimestre devant la presse les membres du gouvernement des objectifs qui leur sont assignés",
+              "source": {
+                "label": "Politique Matin, Éric Zemmour au grand oral de l'Association de la presse présidentielle (LCP, Public Sénat), 7 décembre 2026",
+                "url": "https://www.politiquematin.fr/eric-zemmour-lcp-public-senat-acces-elysee-influenceurs-7-decembre-2026",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-09",
+              "updatedAt": "2026-12-09"
             }
           ]
         },

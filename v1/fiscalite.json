@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-08",
+  "publishedAt": "2026-12-09",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -3256,12 +3256,12 @@
         },
         {
           "theme": "SOCIETES",
-          "text": "Augmenter la TASCOM sur les grandes surfaces au profit des départements et du commerce rural",
+          "text": "Augmenter la TASCOM et affecter son produit à un fonds d'aide aux commerces de proximité en zone rurale",
           "modelled": false,
           "source": {
             "label": "Debout la France, projet « Équilibre du territoire »",
             "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
-            "date": "2026-02-16"
+            "date": "2026-12-04"
           }
         },
         {
@@ -3332,6 +3332,76 @@
             "label": "Debout la France, « Programme et plan de financement économique » (PDF, mis en ligne en novembre 2026, date exacte non indiquée)",
             "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
             "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Arrêter la hausse de la CSPE et réaffecter 4 Md€ : 3 Md€ à l'isolation des logements, 1 Md€ au nucléaire et aux déchets",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Environnement et Énergie »",
+            "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+            "date": "2025-10-29"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Financer les associations de protection animale par une taxe sur les importations d'animaux",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Environnement et Énergie »",
+            "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+            "date": "2025-10-29"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer un bonus fiscal pour l'écoconception",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Environnement et Énergie »",
+            "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+            "date": "2025-10-29"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Créer un bonus fiscal pour construire sur des sols déjà artificialisés ou réhabiliter l'existant",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Environnement et Énergie »",
+            "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+            "date": "2025-10-29"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Alléger les charges des entreprises qui proposent des horaires compatibles avec la vie familiale",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Famille »",
+            "url": "https://www.debout-la-france.fr/projet/famille/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Accorder un avantage fiscal aux bailleurs louant à des familles avec enfants des logements vacants transformés en logements familiaux",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Famille »",
+            "url": "https://www.debout-la-france.fr/projet/famille/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Recentrer la défiscalisation outre-mer sur le logement, le numérique, le tourisme, les énergies renouvelables, la pêche et la R&D marine",
+          "modelled": false,
+          "source": {
+            "label": "Debout la France, projet « Outre-mer »",
+            "url": "https://www.debout-la-france.fr/projet/outre-mer/",
+            "date": "2026-11-02"
           }
         }
       ]
@@ -4028,7 +4098,7 @@
       "measures": [
         {
           "theme": "PATRIMOINE",
-          "text": "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€ : rendement possible estimé à 20 Md€, pertes d'environ 15,6 Md€ et jusqu'à 46 400 emplois exposés selon le candidat",
+          "text": "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€ (20 Md€ de rendement, 15,6 Md€ de pertes et 46 400 emplois exposés selon lui) ; souhaite une contribution des grandes fortunes, sans mécanisme",
           "modelled": false,
           "source": {
             "label": "Dossier 9 « Fiscalité et budget », dubuisson2027.fr",
@@ -4038,12 +4108,12 @@
         },
         {
           "theme": "REVENU",
-          "text": "Réaffecter 70 % des cotisations sociales au salaire versé (cas de 2 500 € brut : +1 052,70 € par mois, coût employeur −13,13 %) ; mécanisme non décrit",
+          "text": "Verser au salarié 70 % des cotisations salariales et patronales réaffectables, les 30 % restants baissant le coût employeur (cas de 2 500 € brut : +1 052,70 €/mois, coût employeur −13,13 %)",
           "modelled": false,
           "source": {
-            "label": "« Ce qui change pour vous », dubuisson2027.fr (non daté, consulté le 03/12/2026)",
-            "url": "https://www.dubuisson2027.fr/ce-qui-change-pour-vous",
-            "date": "2026-12-03"
+            "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+            "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+            "date": "2026-09-11"
           }
         },
         {
@@ -4084,6 +4154,16 @@
             "label": "« Qui suis-je ? », dubuisson2027.fr (consulté le 03/12/2026)",
             "url": "https://www.dubuisson2027.fr/qui-suis-je",
             "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Simplifier, stabiliser et alléger la fiscalité, en s'appuyant sur la hausse des revenus du travail et une participation élargie ; sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "Plaquette de campagne Dubuisson 2027 du 11/09/2026, recensée par Poligraph (consulté le 09/12/2026)",
+            "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/emmanuel-dubuisson",
+            "date": "2026-09-11"
           }
         }
       ]
