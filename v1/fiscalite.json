@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-09",
+  "publishedAt": "2026-12-10",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -997,6 +997,36 @@
         },
         {
           "theme": "REVENU",
+          "text": "Rétablir entièrement l'abattement de 10 % sur les pensions de retraite (plafond actuel 4 439 €), par un amendement au projet de loi de finances 2027",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Budget 2027 : après le recours au 49.3, Marine Le Pen met la pression… »",
+            "url": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Ramener de 30 à 15 ans le délai d'exonération totale des plus-values immobilières",
+          "modelled": false,
+          "source": {
+            "label": "Journal de l'Agence, « Congrès de la FNAIM : les candidats à la présidentielle dévoilent leurs propositions logement » ; position du RN présentée par J.-P. Tanguy",
+            "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Relever de 100 000 € à 150 000 € l'abattement sur les donations",
+          "modelled": false,
+          "source": {
+            "label": "Journal de l'Agence, « Congrès de la FNAIM : les candidats à la présidentielle dévoilent leurs propositions logement » ; position du RN présentée par J.-P. Tanguy",
+            "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "theme": "REVENU",
           "text": "Exonérer pendant cinq ans des cotisations afférentes les hausses de salaire de 10 % décidées par l'employeur, jusqu'à 3 Smic",
           "modelled": false,
           "source": {
@@ -1500,6 +1530,26 @@
             "label": "Programme Nouvelle Énergie, axe « Réussir une nouvelle ambition française » (non daté)",
             "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
             "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Réformer la fiscalité locale pour donner aux collectivités un intérêt financier à accueillir des usines",
+          "modelled": false,
+          "source": {
+            "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle »",
+            "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Reprendre la piste d'une contribution territoriale universelle (AMF) rapprochant les contributions des habitants des dépenses communales, à prélèvement global constant ; assiette et taux non définis",
+          "modelled": false,
+          "source": {
+            "label": "Économie Matin, « Fiscalité locale : David Lisnard veut rapprocher les habitants des dépenses des communes »",
+            "url": "https://www.economiematin.fr/?p=244114",
+            "date": "2026-11-23"
           }
         },
         {
@@ -2447,6 +2497,16 @@
             "label": "L'Info Durable, conférence de presse des Écologistes, 27/08/2026",
             "url": "https://www.linfodurable.fr/politique/les-ecologistes-veulent-taxer-davantage-les-heritages-des-plus-fortunes-58714",
             "date": "2026-08-27"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Alourdir la taxation des résidences secondaires (taux non précisé)",
+          "modelled": false,
+          "source": {
+            "label": "Journal de l'Agence, « Congrès de la FNAIM : les candidats à la présidentielle dévoilent leurs propositions logement »",
+            "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+            "date": "2026-12-08"
           }
         },
         {

@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-09",
+  "publishedAt": "2026-12-10",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -20609,7 +20609,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "finances-publiques": {
           "status": "measures",
@@ -20734,9 +20734,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "glucksmann-finances-publiques-12",
+              "text": "Ne pas accroître la dette : financer chaque mesure dans le cadre d'une trajectoire budgétaire, sans recours à l'emprunt",
+              "source": {
+                "label": "Présidentielle 2027 : Glucksmann promet de baisser la CSG sur les salaires – Echos Plus",
+                "url": "https://echosplus.com/2026/12/07/presidentielle-2027-raphael-glucksmann-promet-de-baisser-la-csg-sur-les-salaires/",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "sante": {
           "status": "measures",
@@ -20960,9 +20971,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "glucksmann-sante-21",
+              "text": "Adopter une loi d'égalité d'accès aux soins",
+              "source": {
+                "label": "Glucksmann promet un chemin pour éviter un second tour « suicidaire » entre RN et LFI (AFP) – The Times of Israel",
+                "url": "https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "education": {
           "status": "measures",
@@ -21232,7 +21254,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "logement": {
           "status": "measures",
@@ -21357,9 +21379,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "glucksmann-logement-12",
+              "text": "Lancer un plan européen d'investissement dans le logement social et la rénovation énergétique, avec 5 % du parc social renouvelé chaque année dans chaque État",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "securite-justice": {
           "status": "measures",
@@ -21574,7 +21607,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "immigration": {
           "status": "measures",
@@ -21677,9 +21710,42 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "glucksmann-immigration-10",
+              "text": "Mettre fin à l'externalisation de l'asile hors de l'Union européenne",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-immigration-11",
+              "text": "Faire appliquer les obligations de quitter le territoire français (OQTF) et contrôler l'immigration irrégulière",
+              "source": {
+                "label": "Immigration : Glucksmann prône le contrôle mais réfute toute « submersion » (AFP) – La Gazette France",
+                "url": "https://www.lagazettefrance.fr/article/immigration-glucksmann-prone-le-controle-mais-refute-toute-submersion",
+                "date": "2026-01-29"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-immigration-12",
+              "text": "Attirer davantage d'étudiants étrangers en France",
+              "source": {
+                "label": "Immigration : Glucksmann prône le contrôle mais réfute toute « submersion » (AFP) – La Gazette France",
+                "url": "https://www.lagazettefrance.fr/article/immigration-glucksmann-prone-le-controle-mais-refute-toute-submersion",
+                "date": "2026-01-29"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -22147,7 +22213,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "agriculture": {
           "status": "measures",
@@ -22285,7 +22351,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "institutions": {
           "status": "measures",
@@ -22434,7 +22500,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "europe-defense": {
           "status": "measures",
@@ -22724,9 +22790,64 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "glucksmann-europe-defense-27",
+              "text": "Créer un mécanisme européen de réaction rapide face aux importations massives, pour imposer plus vite quotas et droits de douane",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-europe-defense-28",
+              "text": "Proposer aux États membres un pacte de souveraineté pour réduire les dépendances de l'Europe",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-europe-defense-29",
+              "text": "Instaurer un bouclier antiaérien pour l'Ukraine",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-europe-defense-30",
+              "text": "Reconduire le Fonds pour une transition juste dans le budget européen 2028-2034",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-europe-defense-31",
+              "text": "Soutenir le projet d'euro numérique",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "numerique-societe": {
           "status": "measures",
@@ -23071,9 +23192,64 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "glucksmann-numerique-societe-32",
+              "text": "Interdire la marchandisation des données personnelles et la publicité fondée sur le profilage",
+              "source": {
+                "label": "« Vivre libre dans un pays libre » – Linkiesta",
+                "url": "https://www.linkiesta.it/2026/12/glucksmann-presidenziali-francia-2027-le-pen-melenchon/",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-numerique-societe-33",
+              "text": "Élaborer un plan européen pour l'IA couvrant les puces, le cloud et les compétences",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-numerique-societe-34",
+              "text": "Faire porter par la France une déclaration des droits humains numériques",
+              "source": {
+                "label": "« Vivre libre dans un pays libre » – Linkiesta",
+                "url": "https://www.linkiesta.it/2026/12/glucksmann-presidenziali-francia-2027-le-pen-melenchon/",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-numerique-societe-35",
+              "text": "Inscrire les crimes de haine parmi les infractions européennes ; reconnaître filiations et unions dans toute l'UE ; harmoniser des règles de PMA",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-numerique-societe-36",
+              "text": "Appliquer dans l'UE la « clause de l'Européenne la plus favorisée » pour les droits des femmes",
+              "source": {
+                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-08"
+          "checkedAt": "2026-12-10"
         }
       }
     },
@@ -23189,7 +23365,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "finances-publiques": {
           "status": "measures",
@@ -23270,9 +23446,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-finances-publiques-8",
+              "text": "Exproprier TotalEnergies et la placer sous le contrôle des travailleurs",
+              "source": {
+                "label": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP — Révolution Permanente",
+                "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "kazib-finances-publiques-9",
+              "text": "Mettre fin aux coupes budgétaires",
+              "source": {
+                "label": "Anasse Kazib à Toulouse ce vendredi : une candidature pour la jeunesse révolutionnaire ! — Révolution Permanente",
+                "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-a-Toulouse-ce-vendredi-une-candidature-pour-la-jeunesse-revolutionnaire",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "sante": {
           "status": "measures",
@@ -23289,7 +23487,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "education": {
           "status": "measures",
@@ -23317,7 +23515,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "logement": {
           "status": "measures",
@@ -23345,7 +23543,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "securite-justice": {
           "status": "measures",
@@ -23384,7 +23582,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "immigration": {
           "status": "measures",
@@ -23399,9 +23597,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-immigration-2",
+              "text": "Supprimer la politique « Bienvenue en France » appliquée aux étudiants étrangers",
+              "source": {
+                "label": "28h, expropriation des secteurs stratégiques... : RP présente les premières mesures de sa candidature — Révolution Permanente",
+                "url": "https://www.revolutionpermanente.fr/28h-expropriation-des-secteurs-strategiques-RP-presente-les-premieres-mesures-de-sa-candidature",
+                "date": "2026-09-16"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -23429,12 +23638,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "agriculture": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "institutions": {
           "status": "measures",
@@ -23473,7 +23682,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "europe-defense": {
           "status": "measures",
@@ -23554,9 +23763,42 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-europe-defense-8",
+              "text": "Construire des « États-Unis socialistes d'Europe » en rupture avec l'Union européenne actuelle",
+              "source": {
+                "label": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP — Révolution Permanente",
+                "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "kazib-europe-defense-9",
+              "text": "Arrêter les livraisons d'armes à Israël",
+              "source": {
+                "label": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP — Révolution Permanente",
+                "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "kazib-europe-defense-10",
+              "text": "S'opposer au rétablissement du service militaire",
+              "source": {
+                "label": "Anasse Kazib à Toulouse ce vendredi : une candidature pour la jeunesse révolutionnaire ! — Révolution Permanente",
+                "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-a-Toulouse-ce-vendredi-une-candidature-pour-la-jeunesse-revolutionnaire",
+                "date": "2026-11-25"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "numerique-societe": {
           "status": "measures",
@@ -23584,7 +23826,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         }
       }
     },
@@ -23678,15 +23920,15 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "education": {
           "status": "measures",
@@ -23736,7 +23978,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "logement": {
           "status": "measures",
@@ -23775,7 +24017,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "securite-justice": {
           "status": "measures",
@@ -23792,7 +24034,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "immigration": {
           "status": "measures",
@@ -23853,7 +24095,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -23881,11 +24123,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "institutions": {
           "status": "measures",
@@ -23902,7 +24144,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "europe-defense": {
           "status": "measures",
@@ -23963,7 +24205,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "numerique-societe": {
           "status": "measures",
@@ -23980,7 +24222,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         }
       }
     },
@@ -23995,7 +24237,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "finances-publiques": {
           "status": "measures",
@@ -24045,7 +24287,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "sante": {
           "status": "measures",
@@ -24073,7 +24315,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "education": {
           "status": "measures",
@@ -24090,11 +24332,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "securite-justice": {
           "status": "measures",
@@ -24133,11 +24375,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -24154,7 +24396,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "agriculture": {
           "status": "measures",
@@ -24193,7 +24435,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "institutions": {
           "status": "measures",
@@ -24243,7 +24485,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "europe-defense": {
           "status": "measures",
@@ -24326,7 +24568,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "numerique-societe": {
           "status": "measures",
@@ -24354,7 +24596,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         }
       }
     },
@@ -24369,7 +24611,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-10",
           "measures": [
             {
               "id": "le-pen-pouvoir-achat-1",
@@ -24425,6 +24667,50 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "le-pen-pouvoir-achat-6",
+              "text": "Garantir un compte bancaire gratuit (carte à autorisation systématique, retraits, virements, prélèvements) et obliger les banques à rémunérer les comptes courants",
+              "source": {
+                "label": "L'Express via Orange Actu, propositions bancaires de Marine Le Pen",
+                "url": "https://actu.orange.fr/france/frais-bancaires-decouverts-comptes-courants-ce-que-marine-le-pen-veut-changer-dans-les-banques-l-express-via-6medias-CNT000002ufyZl.html",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "le-pen-pouvoir-achat-7",
+              "text": "Limiter les frais d'incidents bancaires aux cas de coût réel pour la banque, avec des amendes de 100 à 200 % des frais indûment facturés",
+              "source": {
+                "label": "L'Express via Orange Actu, propositions bancaires de Marine Le Pen",
+                "url": "https://actu.orange.fr/france/frais-bancaires-decouverts-comptes-courants-ce-que-marine-le-pen-veut-changer-dans-les-banques-l-express-via-6medias-CNT000002ufyZl.html",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "le-pen-pouvoir-achat-8",
+              "text": "Rétablir les petits découverts jusqu'à 200 euros et proposer automatiquement le livret d'épargne populaire aux clients éligibles",
+              "source": {
+                "label": "L'Express via Orange Actu, propositions bancaires de Marine Le Pen",
+                "url": "https://actu.orange.fr/france/frais-bancaires-decouverts-comptes-courants-ce-que-marine-le-pen-veut-changer-dans-les-banques-l-express-via-6medias-CNT000002ufyZl.html",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "le-pen-pouvoir-achat-9",
+              "text": "Verser les prestations sociales, retraites et allocations familiales le 1er de chaque mois",
+              "source": {
+                "label": "L'Express via Orange Actu, propositions bancaires de Marine Le Pen",
+                "url": "https://actu.orange.fr/france/frais-bancaires-decouverts-comptes-courants-ce-que-marine-le-pen-veut-changer-dans-les-banques-l-express-via-6medias-CNT000002ufyZl.html",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ]
         },
@@ -24646,7 +24932,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-10",
           "measures": [
             {
               "id": "le-pen-logement-1",
@@ -24812,6 +25098,17 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "le-pen-logement-16",
+              "text": "Créer un prêt à taux zéro pour les familles, dans le neuf et l'ancien, sans zonage",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM ; position du RN présentée par J.-P. Tanguy",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ]
         },
@@ -25522,14 +25819,14 @@
             },
             {
               "id": "lisnard-pouvoir-achat-11",
-              "text": "Rétablir la liberté d'implantation industrielle, avec contrôle a posteriori plutôt qu'autorisation préalable",
+              "text": "Rétablir la liberté d'implantation industrielle, avec contrôle a posteriori plutôt qu'autorisation préalable, et ramener les délais d'autorisation à moins d'un an",
               "source": {
-                "label": "Nouvelle Énergie, FAQ « Quel candidat défend les entreprises et les indépendants ? »",
-                "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-entreprises-et-les-independants/",
-                "date": "2026-10-16"
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle »",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-10"
             },
             {
               "id": "lisnard-pouvoir-achat-12",
@@ -25684,9 +25981,31 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "lisnard-pouvoir-achat-26",
+              "text": "Viser un parc de 50 millions de robots en France à l'horizon 2050, pour un marché estimé à 250 Md€ par le candidat",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle »",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-pouvoir-achat-27",
+              "text": "Organiser chaque année un rendez-vous de la profession touristique sous l'autorité du Premier ministre pour évaluer l'année écoulée et fixer les objectifs",
+              "source": {
+                "label": "Nouvelle Énergie, « Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l'attractivité de la France »",
+                "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-08"
+          "checkedAt": "2026-12-10"
         },
         "finances-publiques": {
           "status": "measures",
@@ -26086,9 +26405,20 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "lisnard-finances-publiques-37",
+              "text": "Généraliser le rescrit administratif et instaurer un rescrit préfectoral",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle »",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-08"
+          "checkedAt": "2026-12-10"
         },
         "sante": {
           "status": "measures",
@@ -26490,7 +26820,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "education": {
           "status": "measures",
@@ -26725,9 +27055,42 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-education-22",
+              "text": "Rétablir l'autorité du professeur et le primat du cours sur l'animation",
+              "source": {
+                "label": "Nouvelle Énergie, programme, page « Éducation » (non datée)",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-education-23",
+              "text": "Permettre aux enseignants de choisir et de changer d'établissement",
+              "source": {
+                "label": "Nouvelle Énergie, programme, « Générer un renouveau civique » (non daté)",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-education-24",
+              "text": "Augmenter le nombre d'ingénieurs formés en France",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle »",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "logement": {
           "status": "measures",
@@ -26887,7 +27250,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "securite-justice": {
           "status": "measures",
@@ -27243,9 +27606,42 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-securite-justice-33",
+              "text": "Recourir davantage aux peines alternatives, en parallèle de l'augmentation des places de prison",
+              "source": {
+                "label": "Nouvelle Énergie, programme, « Réussir une nouvelle ambition française » (non daté)",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-securite-justice-34",
+              "text": "Lancer une campagne républicaine de contre-discours face à l'islamisme",
+              "source": {
+                "label": "Nouvelle Énergie, programme, page « Sécurité » (non datée)",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-securite-justice-35",
+              "text": "Renforcer la coopération internationale contre le narcotrafic",
+              "source": {
+                "label": "Nouvelle Énergie, programme, page « Sécurité » (non datée)",
+                "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "immigration": {
           "status": "measures",
@@ -27504,7 +27900,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -27566,14 +27962,14 @@
             },
             {
               "id": "lisnard-ecologie-energie-6",
-              "text": "Développer l'éolien et le solaire localement, en autoconsommation",
+              "text": "Fonder la stratégie énergétique sur le nucléaire et l'hydroélectricité, et développer éolien et solaire localement en autoconsommation individuelle ou collective",
               "source": {
-                "label": "Nouvelle Énergie, FAQ « Quel candidat défend une écologie pragmatique et non punitive ? »",
-                "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/",
-                "date": "2026-11-27"
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle »",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-10"
             },
             {
               "id": "lisnard-ecologie-energie-7",
@@ -27708,7 +28104,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-08"
+          "checkedAt": "2026-12-10"
         },
         "agriculture": {
           "status": "measures",
@@ -27956,7 +28352,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "institutions": {
           "status": "measures",
@@ -28128,14 +28524,14 @@
             },
             {
               "id": "lisnard-institutions-16",
-              "text": "Garantir l'accès de chaque zone rurale à une ville moyenne en moins de 20 minutes",
+              "text": "Garantir l'accès de chaque zone rurale à une ville moyenne en moins de 20 minutes et de chaque ville moyenne à une métropole régionale en moins de 1 h 30",
               "source": {
-                "label": "Programme Nouvelle Énergie, axe « Générer un renouveau civique » (non daté)",
+                "label": "Nouvelle Énergie, programme, « Générer un renouveau civique » (non daté)",
                 "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
-                "date": "2026-12-03"
+                "date": "2026-12-10"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-10"
             },
             {
               "id": "lisnard-institutions-17",
@@ -28213,9 +28609,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-institutions-24",
+              "text": "Donner aux provinces des compétences exclusives, sans compétences partagées avec d'autres échelons",
+              "source": {
+                "label": "Nouvelle Énergie, FAQ « Quel candidat à la présidentielle 2027 veut donner plus de pouvoir aux maires et aux régions ? » (mise à jour)",
+                "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-donner-plus-de-pouvoir-aux-maires/",
+                "date": "2026-11-27"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         },
         "europe-defense": {
           "status": "measures",
@@ -28373,9 +28780,20 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "lisnard-europe-defense-15",
+              "text": "Appliquer aux produits importés les mêmes restrictions de production que celles imposées aux producteurs français",
+              "source": {
+                "label": "Nouvelle Énergie, « Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle »",
+                "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-08"
+          "checkedAt": "2026-12-10"
         },
         "numerique-societe": {
           "status": "measures",
@@ -28434,9 +28852,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-numerique-societe-6",
+              "text": "Élaborer une stratégie nationale sur l'intelligence artificielle, la robotique et les technologies quantiques",
+              "source": {
+                "label": "Nouvelle Énergie, « Je ne cherche pas à faire carrière. Je cherche à faire le ménage au sommet de l'État » (entretien CNews du 2 décembre)",
+                "url": "https://www.unenouvelleenergie.fr/je-ne-cherche-pas-a-faire-carriere-je-cherche-a-faire-le-menage-au-sommet-de-letat/",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-10"
         }
       }
     },
@@ -32329,9 +32758,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-logement-30",
+              "text": "Élargir le prêt à taux zéro au neuf et à l'ancien sous conditions de ressources, adossé à un pôle bancaire public",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM ; position de LFI présentée par A. Trouvé",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-10"
         },
         "securite-justice": {
           "status": "measures",
@@ -36273,7 +36713,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-10",
           "measures": [
             {
               "id": "philippe-logement-1",
@@ -36340,6 +36780,50 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-logement-7",
+              "text": "Créer une vingtaine de zones d'accélération du logement",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "philippe-logement-8",
+              "text": "Transformer des bureaux en logements",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "philippe-logement-9",
+              "text": "Reverser aux communes une partie de la TVA perçue sur la première vente de logements neufs",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "philippe-logement-10",
+              "text": "Ne pas instaurer d'encadrement des loyers",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ]
         },
@@ -43086,7 +43570,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-10",
           "measures": [
             {
               "id": "roussel-logement-1",
@@ -43285,6 +43769,17 @@
               },
               "addedAt": "2026-12-09",
               "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "roussel-logement-19",
+              "text": "Ajouter 5 Md€ par an pour la rénovation énergétique et subventionner l'installation de pompes à chaleur",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ]
         },
@@ -44731,7 +45226,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-10",
           "measures": [
             {
               "id": "tondelier-logement-1",
@@ -44853,6 +45348,28 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "tondelier-logement-12",
+              "text": "Privilégier le logement social aux dispositifs de défiscalisation de type Pinel et recourir au bail réel solidaire pour l'accession",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "tondelier-logement-13",
+              "text": "Consigner auprès d'un tiers public les loyers des bailleurs qui peuvent rénover leur logement et ne le font pas",
+              "source": {
+                "label": "Journal de l'Agence, congrès de la FNAIM",
+                "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-10",
+              "updatedAt": "2026-12-10"
             }
           ]
         },
