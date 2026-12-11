@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-10"
+MAJ = "2026-12-11"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -401,6 +401,7 @@ cand("melenchon", nc={
     m("CONSOMMATION", "Supprimer les niches fiscales sur le kérosène", False, src("L'Avenir en commun 2027, partie 1, chap. 2 « Produire nous-mêmes pour répondre aux besoins »", "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2", "2026-11-07")),
     m("CONSOMMATION", "Financer l'audiovisuel public par une contribution dédiée, universelle et progressive", False, src("L'Avenir en commun 2027, partie 5, chap. 1 « Le pouvoir au peuple »", "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1", "2026-11-07")),
     m("PRODUCTION", "Financer les droits sociaux des artistes-auteurs par une hausse de cotisation des diffuseurs", False, src("L'Avenir en commun 2027, partie 4, chap. 3 « Humaniser par la culture et le sport »", "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3", "2026-11-07"))])
+def S_PHI_SW(page): return src(f"Programme d'Édouard Philippe, page « {page} » (version du 30/11/2026, edouardphilippe.fr/programme), relevé par Swipe Your President (consulté le 11/12/2026)", "https://swipeyourpresident.com/programmes/edouard-philippe", "2026-11-30")
 S_PHI_ECO = src("Programme d'Édouard Philippe, thème Économie, relevé par votons-2027.fr (non daté, consulté le 04/12/2026)", "https://votons-2027.fr/candidats/philippe/programme/economie", "2026-12-04")
 S_PHI_LOG = src("La Gazette France, « Édouard Philippe veut mettre en pause l'interdiction de location des passoires thermiques », 19/11/2026", "https://www.lagazettefrance.fr/article/edouard-philippe-veut-mettre-en-pause-l-interdiction-de-location-des-passoires-thermiques", "2026-11-19")
 cand("philippe", {"youngChildReduction": v(3000, src("Programme « Pour une France plus attentive à ses enfants » ; Public Sénat, 18/11/2026, recensé par PresiTracker2027", PT, "2026-11-18"))},
@@ -409,7 +410,7 @@ cand("philippe", {"youngChildReduction": v(3000, src("Programme « Pour une Fran
       pt("Public Sénat", "2026-11-18")),
     m("REVENU", "Aucun nouvel impôt ni nouvelle norme pendant le quinquennat", False, pt("« Pour une France plus prospère »")),
     m("PRODUCTION", "Impôts de production baissés de 50 Md€ par an, compensés par 50 Md€ d'aides en moins", False, pt("Public Sénat", "2026-11-18")),
-    m("PATRIMOINE", "Pacte Dutreil maintenu ; plafonds de donation relevés les trois premières années", False, pt("Programme Horizons")),
+    m("PATRIMOINE", "Pacte Dutreil maintenu ; plafonds de donation aux enfants et petits-enfants doublés pendant les trois premières années du quinquennat", False, S_PHI_SW("Famille et natalité")),
     m("PATRIMOINE", "Suppression des droits de mutation (« frais de notaire ») pour le premier achat de résidence principale des moins de 35 ans, sans plafond publié", False,
       src("Programme d'Édouard Philippe, page logement (mise à jour du 20/11/2026)", "https://www.edouardphilippe.fr/programme", "2026-11-20")),
     m("REVENU", "Exonérer de cotisations sociales et d'impôt sur le revenu les heures supplémentaires décidées par l'entreprise (gain d'environ 1 000 € par an au Smic pour 2 h par semaine selon le candidat)", False, S_PHI_ECO),
@@ -429,7 +430,7 @@ cand("philippot", nc={"SUCCESSION": "Baisse des droits sur les petits héritages
     m("CONSOMMATION", "Revoir la fiscalité propre à l'outre-mer pour alléger les charges des ménages et des entreprises locales", False, S_FP)])
 cand("platret")
 cand("polony", mesures=[m("SOCIETES", "Taxe sur les superprofits des groupes pétroliers, sans mécanisme détaillé", False, pt("Sud Radio", "2026-09-15")),
-    m("REVENU", "Baisser les cotisations salariales et patronales en basculant une partie de leur financement vers la CSG", False, src("RMC – entretien (vidéo)", "https://www.youtube.com/watch?v=bCJ6pPsDXMI&t=894s", "2026-10-22")),
+    m("REVENU", "Basculer une partie des cotisations salariales et patronales vers une CSG élargie pour augmenter les salaires nets de 250 € par mois jusqu'à 4 500 € brut ; taux non publiés", False, src("npolony.fr, « 15 mesures » (décembre 2026), reprises par Le JDD le 10/12/2026", "https://www.npolony.fr/projet/mesures", "2026-12-10")),
     m("CONSOMMATION", "Instaurer une « taxe flottante » sur les carburants, dont le niveau baisse quand les prix montent", False, src("Chaîne de Natacha Polony – Taxe flottante sur les carburants (vidéo)", "https://www.npolony.fr/videos?v=wmRDCxnwNQs", "2026-09-17")),
     m("REVENU", "Porter le crédit d'impôt pour services à la personne à 70 % pour les services essentiels et 30 % pour les services d'agrément", False, src("RMC/BFM – émission sur les services à la personne (vidéo)", "https://www.youtube.com/watch?v=TbV4YmuRMjY&t=730s", "2026-11-04"))])
 S_RET = pt("Projet industrie et entreprises (LR)", "2026-10-19")
@@ -600,6 +601,31 @@ C['lisnard']["measures"] += [
     m("CONSOMMATION", "Préserver la taxe de séjour comme taxe affectée au tourisme", False, src("Nouvelle Énergie, « Grand Oral du tourisme : David Lisnard veut libérer les entreprises… » (Grand Oral du 01/12/2026)", "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/", "2026-12-04")),
     m("SOCIETES", "Garantir la stabilité fiscale pendant cinq ans, sauf circonstances exceptionnelles", False, src("Nouvelle Énergie, « Grand Oral du tourisme : David Lisnard veut libérer les entreprises… » (Grand Oral du 01/12/2026)", "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/", "2026-12-04")),
 ]
+
+# Revue et veille du 11/12/2026 (revue de Markovic, Mathieu, Philippe, Philippot, Platret ; veille)
+S_PHI_PS = src("Public Sénat, premier meeting d'Édouard Philippe (Adidas Arena), 05/07/2026", "https://www.publicsenat.fr/actualites/politique/presidentielle-pour-son-premier-meeting-edouard-philippe-joue-la-carte-du-bon-pere-de-famille-qui-veut-preparer-lavenir-de-nos-enfants", "2026-07-05")
+C['philippe']["measures"] += [
+    m("CONSOMMATION", "Moderniser l'octroi de mer dans les outre-mer, sans le supprimer (modalités non précisées)", False, S_PHI_SW("Outre-mer et Mayotte")),
+    m("PATRIMOINE", "Créer un « super Dutreil agricole » allégeant la fiscalité des transmissions d'exploitations agricoles", False, S_PHI_SW("Entreprises, industrie et agriculture")),
+    m("PATRIMOINE", "Pérenniser l'exonération des donations aux enfants et petits-enfants destinées à l'achat d'un premier logement", False, S_PHI_SW("Logement")),
+    m("REVENU", "Supprimer des niches fiscales, sans liste publiée", False, S_PHI_PS),
+    m("REVENU", "Faire contribuer davantage les ménages les plus aisés, sans modalité publiée", False, S_PHI_PS),
+]
+S_FP_PR = src("Polradar, page candidat Florian Philippot (plan d'urgence énergétique des Patriotes du 20/03/2026, entretien Télématin du 09/05/2026)", "https://polradar.fr/en/candidates/philippot/", "2026-12-10")
+C['philippot']["measures"] += [
+    m("CONSOMMATION", "Baisser de 20 centimes par litre l'accise sur les carburants", False, S_FP_PR),
+    m("CONSOMMATION", "Ramener la TVA sur les carburants de 20 % à 5,5 % après la sortie de l'Union européenne", False, S_FP_PR),
+    m("PATRIMOINE", "Simplifier le mécénat en faveur du patrimoine", False, src("Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, v2)", "https://polradar.fr/candidats/philippot/", "2026-12-10")),
+]
+C['polony']["measures"] += [
+    m("SOCIETES", "Taxer les gains de l'intelligence artificielle et de la robotisation reversés en dividendes, le produit finançant notamment les retraites ; taux non publié", False, src("npolony.fr, « 15 mesures » (décembre 2026)", "https://www.npolony.fr/projet/mesures", "2026-12-10")),
+    m("PATRIMOINE", "Taxer davantage les héritages au-delà d'un million d'euros ; barème non publié", False, src("Le JDD, « Présidentielle : le programme de Natacha Polony, entre gaullisme et social-démocratie danoise », 10/12/2026", "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043", "2026-12-10")),
+]
+C['attal']["measures"] += [
+    m("REVENU", "Précision du 10/12/2026 : CSG supprimée sur les salaires inférieurs à 3 000 € brut par mois à partir de l'été 2027, gain net allant jusqu'à 270 € par mois", False, src("attalpresident.fr, intelligence artificielle et salaires", "https://attalpresident.fr/actualites/intelligence-artificielle-gabriel-attal-salaires", "2026-12-10")),
+    m("REVENU", "« Droit au brut » chiffré à environ 40 Md€, financés par un gel des dépenses de l'État, la fin des doublons administratifs, la réforme du chômage et un gel d'un an des prestations", False, src("attalpresident.fr, déplacement dans la Manche", "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut", "2026-12-10")),
+]
+C['lisnard']["measures"].append(m("REVENU", "Maintenir l'abattement fiscal de 10 % des retraités et s'opposer à l'abaissement de son plafond à 1 000 € prévu par le gouvernement", False, src("La DH (AFP), « Présidentielle : Lisnard se pose en meilleur antidote contre les extrêmes », 10/12/2026", "https://www.dhnet.be/dernieres-depeches/2026/12/10/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-CWOOO44Z6VC3PLZAMNIKGGB6RY/", "2026-12-10")))
 
 ids_retraite = [s["id"] for s in json.load(open(sys.argv[2], encoding="utf-8"))["scenarios"] if s["type"] == "candidate"]
 manquants = set(ids_retraite) - set(C); en_trop = set(C) - set(ids_retraite)

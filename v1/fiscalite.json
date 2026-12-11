@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-10",
+  "publishedAt": "2026-12-11",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -578,6 +578,26 @@
             "label": "attalpresident.fr – Mon programme (173 mesures, mis à jour le 27/11/2026)",
             "url": "https://attalpresident.fr/programme",
             "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Précision du 10/12/2026 : CSG supprimée sur les salaires inférieurs à 3 000 € brut par mois à partir de l'été 2027, gain net allant jusqu'à 270 € par mois",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, intelligence artificielle et salaires",
+            "url": "https://attalpresident.fr/actualites/intelligence-artificielle-gabriel-attal-salaires",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "« Droit au brut » chiffré à environ 40 Md€, financés par un gel des dépenses de l'État, la fin des doublons administratifs, la réforme du chômage et un gel d'un an des prestations",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, déplacement dans la Manche",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut",
+            "date": "2026-12-10"
           }
         }
       ]
@@ -1581,6 +1601,16 @@
             "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
             "date": "2026-12-04"
           }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Maintenir l'abattement fiscal de 10 % des retraités et s'opposer à l'abaissement de son plafond à 1 000 € prévu par le gouvernement",
+          "modelled": false,
+          "source": {
+            "label": "La DH (AFP), « Présidentielle : Lisnard se pose en meilleur antidote contre les extrêmes », 10/12/2026",
+            "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-CWOOO44Z6VC3PLZAMNIKGGB6RY/",
+            "date": "2026-12-10"
+          }
         }
       ]
     },
@@ -1944,11 +1974,12 @@
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Pacte Dutreil maintenu ; plafonds de donation relevés les trois premières années",
+          "text": "Pacte Dutreil maintenu ; plafonds de donation aux enfants et petits-enfants doublés pendant les trois premières années du quinquennat",
           "modelled": false,
           "source": {
-            "label": "Programme Horizons, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis"
+            "label": "Programme d'Édouard Philippe, page « Famille et natalité » (version du 30/11/2026, edouardphilippe.fr/programme), relevé par Swipe Your President (consulté le 11/12/2026)",
+            "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+            "date": "2026-11-30"
           }
         },
         {
@@ -2019,6 +2050,56 @@
             "label": "La Gazette France, « Édouard Philippe veut mettre en pause l'interdiction de location des passoires thermiques », 19/11/2026",
             "url": "https://www.lagazettefrance.fr/article/edouard-philippe-veut-mettre-en-pause-l-interdiction-de-location-des-passoires-thermiques",
             "date": "2026-11-19"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Moderniser l'octroi de mer dans les outre-mer, sans le supprimer (modalités non précisées)",
+          "modelled": false,
+          "source": {
+            "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme), relevé par Swipe Your President (consulté le 11/12/2026)",
+            "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Créer un « super Dutreil agricole » allégeant la fiscalité des transmissions d'exploitations agricoles",
+          "modelled": false,
+          "source": {
+            "label": "Programme d'Édouard Philippe, page « Entreprises, industrie et agriculture » (version du 30/11/2026, edouardphilippe.fr/programme), relevé par Swipe Your President (consulté le 11/12/2026)",
+            "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Pérenniser l'exonération des donations aux enfants et petits-enfants destinées à l'achat d'un premier logement",
+          "modelled": false,
+          "source": {
+            "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme), relevé par Swipe Your President (consulté le 11/12/2026)",
+            "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Supprimer des niches fiscales, sans liste publiée",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, premier meeting d'Édouard Philippe (Adidas Arena), 05/07/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pour-son-premier-meeting-edouard-philippe-joue-la-carte-du-bon-pere-de-famille-qui-veut-preparer-lavenir-de-nos-enfants",
+            "date": "2026-07-05"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Faire contribuer davantage les ménages les plus aisés, sans modalité publiée",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, premier meeting d'Édouard Philippe (Adidas Arena), 05/07/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pour-son-premier-meeting-edouard-philippe-joue-la-carte-du-bon-pere-de-famille-qui-veut-preparer-lavenir-de-nos-enfants",
+            "date": "2026-07-05"
           }
         }
       ]
@@ -3609,6 +3690,36 @@
             "url": "https://votons-2027.fr/candidats/philippot/programme/economie",
             "date": "2026-12-04"
           }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser de 20 centimes par litre l'accise sur les carburants",
+          "modelled": false,
+          "source": {
+            "label": "Polradar, page candidat Florian Philippot (plan d'urgence énergétique des Patriotes du 20/03/2026, entretien Télématin du 09/05/2026)",
+            "url": "https://polradar.fr/en/candidates/philippot/",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Ramener la TVA sur les carburants de 20 % à 5,5 % après la sortie de l'Union européenne",
+          "modelled": false,
+          "source": {
+            "label": "Polradar, page candidat Florian Philippot (plan d'urgence énergétique des Patriotes du 20/03/2026, entretien Télématin du 09/05/2026)",
+            "url": "https://polradar.fr/en/candidates/philippot/",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Simplifier le mécénat en faveur du patrimoine",
+          "modelled": false,
+          "source": {
+            "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, v2)",
+            "url": "https://polradar.fr/candidats/philippot/",
+            "date": "2026-12-10"
+          }
         }
       ]
     },
@@ -4421,12 +4532,12 @@
         },
         {
           "theme": "REVENU",
-          "text": "Baisser les cotisations salariales et patronales en basculant une partie de leur financement vers la CSG",
+          "text": "Basculer une partie des cotisations salariales et patronales vers une CSG élargie pour augmenter les salaires nets de 250 € par mois jusqu'à 4 500 € brut ; taux non publiés",
           "modelled": false,
           "source": {
-            "label": "RMC – entretien (vidéo)",
-            "url": "https://www.youtube.com/watch?v=bCJ6pPsDXMI&t=894s",
-            "date": "2026-10-22"
+            "label": "npolony.fr, « 15 mesures » (décembre 2026), reprises par Le JDD le 10/12/2026",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-10"
           }
         },
         {
@@ -4447,6 +4558,26 @@
             "label": "RMC/BFM – émission sur les services à la personne (vidéo)",
             "url": "https://www.youtube.com/watch?v=TbV4YmuRMjY&t=730s",
             "date": "2026-11-04"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Taxer les gains de l'intelligence artificielle et de la robotisation reversés en dividendes, le produit finançant notamment les retraites ; taux non publié",
+          "modelled": false,
+          "source": {
+            "label": "npolony.fr, « 15 mesures » (décembre 2026)",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Taxer davantage les héritages au-delà d'un million d'euros ; barème non publié",
+          "modelled": false,
+          "source": {
+            "label": "Le JDD, « Présidentielle : le programme de Natacha Polony, entre gaullisme et social-démocratie danoise », 10/12/2026",
+            "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+            "date": "2026-12-10"
           }
         }
       ]

@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-10",
+  "publishedAt": "2026-12-11",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -25179,14 +25179,14 @@
           "measures": [
             {
               "id": "le-pen-immigration-1",
-              "text": "Organiser dès l'élection un référendum de révision constitutionnelle pour appliquer le programme sur l'immigration",
+              "text": "Inscrire dans la Constitution, par référendum de l'article 11, la priorité nationale, la fin du droit du sol, le droit des étrangers et l'interdiction du communautarisme",
               "source": {
-                "label": "La Gazette France (AFP), 16/09/2026",
-                "url": "https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive",
-                "date": "2026-09-16"
+                "label": "Boursorama (AFP), « Référendum d'initiative populaire : Marine Le Pen y est toujours favorable, mais avec un seuil relevé à 2 millions de signatures »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/referendum-d-initiative-populaire-marine-le-pen-y-est-toujours-favorable-mais-avec-un-seuil-releve-a-2-millions-de-signatures-c12a356de038f301699397b1c58f0740",
+                "date": "2026-12-09"
               },
               "addedAt": "2026-12-05",
-              "updatedAt": "2026-12-05"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "le-pen-immigration-2",
@@ -25402,7 +25402,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "le-pen-institutions-1",
@@ -25469,12 +25469,89 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "le-pen-institutions-7",
+              "text": "Instaurer un référendum d'initiative populaire sur les propositions de loi, avec un seuil de 2 millions de signatures (environ 5 % du corps électoral), hors révision constitutionnelle",
+              "source": {
+                "label": "Boursorama (AFP), « Référendum d'initiative populaire : Marine Le Pen y est toujours favorable, mais avec un seuil relevé à 2 millions de signatures »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/referendum-d-initiative-populaire-marine-le-pen-y-est-toujours-favorable-mais-avec-un-seuil-releve-a-2-millions-de-signatures-c12a356de038f301699397b1c58f0740",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "le-pen-institutions-8",
+              "text": "Réviser la Constitution par la seule voie du référendum de l'article 11 et supprimer la voie du Congrès",
+              "source": {
+                "label": "Le Grand Continent, « Comment Marine Le Pen veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "le-pen-institutions-9",
+              "text": "Passer à un scrutin proportionnel avec prime à la liste arrivée en tête et seuil de 5 %, non appliqué aux législatives suivant la présidentielle",
+              "source": {
+                "label": "Le Grand Continent, « Comment Marine Le Pen veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "le-pen-institutions-10",
+              "text": "Rétablir le septennat présidentiel, son caractère unique ou renouvelable restant à trancher",
+              "source": {
+                "label": "Boursorama (AFP), « Référendum d'initiative populaire : Marine Le Pen y est toujours favorable, mais avec un seuil relevé à 2 millions de signatures »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/referendum-d-initiative-populaire-marine-le-pen-y-est-toujours-favorable-mais-avec-un-seuil-releve-a-2-millions-de-signatures-c12a356de038f301699397b1c58f0740",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "le-pen-institutions-11",
+              "text": "Inscrire dans la Constitution le président comme garant de l'identité et du patrimoine de la France (langue, îles Éparses, zone économique exclusive)",
+              "source": {
+                "label": "Le Grand Continent, « Comment Marine Le Pen veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "le-pen-institutions-12",
+              "text": "Supprimer la motion de rejet lors des niches parlementaires et donner à chaque groupe un droit de tirage annuel auprès de la Cour des comptes pour chiffrer une réforme",
+              "source": {
+                "label": "Le Grand Continent, « Comment Marine Le Pen veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "le-pen-institutions-13",
+              "text": "Soumettre à référendum les lois de société, dont la fin de vie",
+              "source": {
+                "label": "Le Grand Continent, « Comment Marine Le Pen veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "le-pen-europe-defense-1",
@@ -25596,6 +25673,28 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "le-pen-europe-defense-12",
+              "text": "Interdire dans la Constitution le transfert de la dissuasion nucléaire et la création d'une armée européenne",
+              "source": {
+                "label": "Le Grand Continent, « Comment Marine Le Pen veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "le-pen-europe-defense-13",
+              "text": "Affirmer la supériorité de la Constitution sur les traités et la jurisprudence européenne, avec des dérogations ciblées (opt-out) si l'intérêt national l'exige",
+              "source": {
+                "label": "Le Grand Continent, « Comment Marine Le Pen veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
@@ -26838,14 +26937,14 @@
             },
             {
               "id": "lisnard-education-2",
-              "text": "Mettre en place progressivement un chèque-éducation, financement public utilisable dans le public ou le privé",
+              "text": "Mettre en place progressivement un chèque-éducation utilisable dans le public ou le privé, plus élevé pour les enfants de milieux pauvres, et supprimer la carte scolaire en ville",
               "source": {
-                "label": "Programme Nouvelle Énergie, page Éducation (non daté)",
-                "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
-                "date": "2026-12-03"
+                "label": "AFP via La DH, « Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme » (L'heure de vérité, France 2, 10/12/2026)",
+                "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme-YP3MRBZ5BVGABGMYTWDHKQBPHM/",
+                "date": "2026-12-10"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "lisnard-education-3",
@@ -27639,9 +27738,31 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-securite-justice-36",
+              "text": "Louer à titre provisoire des places de prison dans un pays étranger disposant de places libres",
+              "source": {
+                "label": "AFP via La DH, « Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme » (L'heure de vérité, France 2, 10/12/2026)",
+                "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme-YP3MRBZ5BVGABGMYTWDHKQBPHM/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "lisnard-securite-justice-37",
+              "text": "Créer des établissements pénitentiaires pour primo-délinquants et accorder des contreparties fiscales aux maires qui accueillent une prison",
+              "source": {
+                "label": "AFP via La DH, « Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme » (L'heure de vérité, France 2, 10/12/2026)",
+                "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme-YP3MRBZ5BVGABGMYTWDHKQBPHM/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-11"
         },
         "immigration": {
           "status": "measures",
@@ -27758,14 +27879,14 @@
             },
             {
               "id": "lisnard-immigration-11",
-              "text": "Déchoir de la nationalité les délinquants binationaux",
+              "text": "Déchoir de la nationalité les binationaux récemment naturalisés auteurs de délits graves et répétés, sans se limiter aux crimes",
               "source": {
-                "label": "Entretien au Figaro Magazine repris par Nouvelle Énergie, « Sécurité, immigration : David Lisnard révèle son programme »",
-                "url": "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/",
-                "date": "2026-11-27"
+                "label": "AFP via La DH, « Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme » (L'heure de vérité, France 2, 10/12/2026)",
+                "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme-YP3MRBZ5BVGABGMYTWDHKQBPHM/",
+                "date": "2026-12-10"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "lisnard-immigration-12",
@@ -27898,9 +28019,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "lisnard-immigration-24",
+              "text": "Réduire le nombre de visas étudiants",
+              "source": {
+                "label": "La DH, « Déchéance de nationalité pour les délinquants récemment naturalisés… : le candidat David Lisnard évoque plusieurs sujets sensibles »",
+                "url": "https://www.dhnet.be/actu/monde/2026/12/10/decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-marine-le-pen-le-candidat-david-lisnard-se-livre-avant-les-elections-L5MOAXUAVNBW3OYMXEMOMT3YEE/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-11"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -28880,11 +29012,11 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "sante": {
           "status": "measures",
@@ -28934,7 +29066,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "education": {
           "status": "measures",
@@ -28984,11 +29116,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "securite-justice": {
           "status": "measures",
@@ -29060,11 +29192,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -29158,7 +29290,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "agriculture": {
           "status": "measures",
@@ -29373,7 +29505,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "institutions": {
           "status": "measures",
@@ -29456,7 +29588,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "europe-defense": {
           "status": "measures",
@@ -29517,7 +29649,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "numerique-societe": {
           "status": "measures",
@@ -29699,7 +29831,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         }
       }
     },
@@ -29714,39 +29846,39 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "education": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "securite-justice": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "ecologie-energie": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "institutions": {
           "status": "measures",
@@ -29851,15 +29983,15 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "europe-defense": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         },
         "numerique-societe": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-03"
+          "checkedAt": "2026-12-11"
         }
       }
     },
@@ -36121,14 +36253,14 @@
       "id": "philippe",
       "programme": {
         "status": "published",
-        "label": "Projet d'Édouard Philippe, tome 1 (142 mesures) présenté le 18/11/2026, edouardphilippe.fr (relevé via la presse et votons-2027.fr) ; tome 2 annoncé début 2027",
+        "label": "Projet d'Édouard Philippe, tome 1 « Croire en nous » (142 mesures) présenté le 18/11/2026 ; pages thématiques d'edouardphilippe.fr/programme mises à jour le 30/11/2026 (18 thèmes, dont handicap, outre-mer, IA) ; second volet (culture, sport, santé, institutions) annoncé pour janvier 2027",
         "url": "https://www.edouardphilippe.fr/programme",
-        "date": "2026-11-18"
+        "date": "2026-11-30"
       },
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-pouvoir-achat-1",
@@ -36228,12 +36360,100 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-pouvoir-achat-10",
+              "text": "Permettre le cumul intégral de l'AAH et des revenus du travail pendant un an après une reprise d'emploi, contre 6 mois",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Handicap » (version du 30/11/2026, edouardphilippe.fr/programme/handicap), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-pouvoir-achat-11",
+              "text": "Faire converger de façon financée le Smic de Mayotte (87,5 % du Smic national) vers le niveau national",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-pouvoir-achat-12",
+              "text": "Renforcer la concurrence dans les transports vers et dans les outre-mer",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-pouvoir-achat-13",
+              "text": "Adopter une loi de programmation économique pour les outre-mer (apprentissage, emploi, attractivité, adaptation agricole)",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-pouvoir-achat-14",
+              "text": "Augmenter le salaire net en y consacrant une partie des économies réalisées sur les retraites, le chômage et les arrêts maladie",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Travail, salaires et chômage » (version du 30/11/2026, edouardphilippe.fr/programme/travail), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-pouvoir-achat-15",
+              "text": "Mieux indemniser les arrêts maladie longs et sanctionner davantage les arrêts courts, sur le modèle espagnol",
+              "source": {
+                "label": "Le Tribunal du Net, réforme du chômage et des arrêts de travail d'Édouard Philippe, 27/08/2026",
+                "url": "https://www.letribunaldunet.fr/politique/edouard-philippe-reforme-chomage-arrets-travail-2027.html",
+                "date": "2026-08-27"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-pouvoir-achat-16",
+              "text": "Lancer un « plan Marshall » pour la garde d'enfants",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Famille et natalité » (version du 30/11/2026, edouardphilippe.fr/programme/famille), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-pouvoir-achat-17",
+              "text": "Développer l'apprentissage",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Travail, salaires et chômage » (version du 30/11/2026, edouardphilippe.fr/programme/travail), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-finances-publiques-1",
@@ -36248,14 +36468,14 @@
             },
             {
               "id": "philippe-finances-publiques-2",
-              "text": "Ramener le déficit public de plus de 5 % à 2 % du PIB d'ici la fin du quinquennat",
+              "text": "Ramener le déficit public de plus de 5 % à moins de 2,5 % du PIB en fin de quinquennat, soit près de 150 Md€ d'économies",
               "source": {
-                "label": "Programme d'Édouard Philippe, thème Économie — votons-2027.fr, reprise de edouardphilippe.fr (non daté, consulté le 04/12/2026)",
-                "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
-                "date": "2026-12-04"
+                "label": "Programme d'Édouard Philippe, page « Impôts, déficit et dépenses publiques » (version du 30/11/2026, edouardphilippe.fr/programme/comptes-publics), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-finances-publiques-3",
@@ -36333,12 +36553,34 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-finances-publiques-10",
+              "text": "Maintenir la surrémunération des fonctionnaires d'outre-mer pendant le quinquennat",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-finances-publiques-11",
+              "text": "Faire voter dans les 180 premiers jours un budget rectificatif, une loi de programmation pluriannuelle des finances publiques et les budgets 2028",
+              "source": {
+                "label": "Sud Radio, « Édouard Philippe détaille son plan pour les 180 jours » (livre « Le Pari de la vérité »), 09/12/2026",
+                "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-sante-1",
@@ -36353,14 +36595,47 @@
             },
             {
               "id": "philippe-sante-2",
-              "text": "Former 14 000 médecins par an pendant le quinquennat, avec davantage de généralistes",
+              "text": "Former 14 000 médecins par an pendant le quinquennat, recruter 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée",
               "source": {
-                "label": "« Présidentielle : pour la santé, les ordonnances d'Édouard Philippe » — La Gazette France (AFP)",
-                "url": "https://www.lagazettefrance.fr/article/presidentielle-pour-la-sante-les-ordonnances-d-edouard-philippe",
-                "date": "2026-11-26"
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-28",
+              "text": "Proposer une solution d'accompagnement à chaque enfant et adulte handicapé, y compris pendant l'attente d'une place en IME",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Handicap » (version du 30/11/2026, edouardphilippe.fr/programme/handicap), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-15",
+              "text": "Garantir à chaque Français une équipe de soins de premier recours pluriprofessionnelle",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-14",
+              "text": "Ramener l'Assurance maladie à l'équilibre (déficit de 16 Md€ en 2025) sans nouvel impôt, en lui réaffectant une partie des recettes d'autres branches",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-sante-3",
@@ -36441,25 +36716,25 @@
             },
             {
               "id": "philippe-sante-10",
-              "text": "Rétablir une médecine scolaire",
+              "text": "Rattacher la médecine scolaire au ministère de la Santé, recruter plus d'infirmiers scolaires et créer un service sanitaire des étudiants en médecine",
               "source": {
-                "label": "« Présidentielle : pour la santé, les ordonnances d'Édouard Philippe » — La Gazette France (AFP)",
-                "url": "https://www.lagazettefrance.fr/article/presidentielle-pour-la-sante-les-ordonnances-d-edouard-philippe",
-                "date": "2026-11-26"
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-sante-11",
-              "text": "Élargir les missions des pharmaciens et lancer un plan de dépistage de l'hypertension artérielle en pharmacie",
+              "text": "Confier aux pharmaciens et infirmiers une partie du suivi des maladies chroniques et dépister l'hypertension en pharmacie dès le début du quinquennat",
               "source": {
-                "label": "« Dépistage de l'HTA, vaccination obligatoire : le programme santé d'Édouard Philippe » — Le Quotidien du pharmacien",
-                "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/depistage-de-lhta-vaccination-obligatoire-le-programme-sante-dedouard-philippe",
-                "date": "2026-11-27"
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-sante-12",
@@ -36482,12 +36757,166 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-sante-16",
+              "text": "Assurer à chaque personne âgée ou handicapée une équipe de soins coordonnée par son médecin traitant",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-17",
+              "text": "Faire de la santé des femmes une priorité nationale : bilans personnalisés, endométriose, périnatalité",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-18",
+              "text": "Instaurer un bilan de santé mentale à l'école à 6 et 12 ans et créer dans chaque région des centres d'intervention précoce pour adolescents",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-19",
+              "text": "Viser une génération sans tabac en 2032, avec moins d'un fumeur sur vingt à 17 ans",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-20",
+              "text": "Refuser la dépénalisation et la légalisation du cannabis et instaurer une amende proportionnelle aux revenus des consommateurs",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-21",
+              "text": "Rendre le Nutri-Score obligatoire et développer la pratique sportive dès l'école",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-22",
+              "text": "Exclure tout déremboursement général et toute hausse du reste à charge des patients",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-23",
+              "text": "Contrôler systématiquement tout arrêt de travail signalé par l'employeur (arrêts estimés à 17 Md€ par an)",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-24",
+              "text": "Publier en ligne les résultats de chaque hôpital et clinique et lier un tiers de leur rémunération à des indicateurs de qualité",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-25",
+              "text": "Accorder une prime aux médicaments dont les principes actifs sont fabriqués dans l'Union européenne",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-26",
+              "text": "Diviser par deux le nombre des 19 agences et opérateurs sanitaires",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé, médecins et hôpital » (version du 30/11/2026, edouardphilippe.fr/programme/sante), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-27",
+              "text": "Construire un deuxième hôpital de plein exercice à Mayotte, à Combani",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-29",
+              "text": "Accorder 15 jours de répit par an aux proches aidants les plus mobilisés",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Handicap » (version du 30/11/2026, edouardphilippe.fr/programme/handicap), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-30",
+              "text": "Imposer aux MDPH une première réponse sous deux mois et une décision sous trois mois (4,7 à 4,9 mois en moyenne en 2024)",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Handicap » (version du 30/11/2026, edouardphilippe.fr/programme/handicap), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-education-1",
@@ -36708,12 +37137,23 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "philippe-education-21",
+              "text": "Voter une loi sur l'école inclusive assurant la continuité entre l'école et les services médico-sociaux",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Handicap » (version du 30/11/2026, edouardphilippe.fr/programme/handicap), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-10",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-logement-1",
@@ -36772,14 +37212,14 @@
             },
             {
               "id": "philippe-logement-6",
-              "text": "Créer un prêt à taux zéro « famille » à chaque naissance pour accéder à un logement plus grand",
+              "text": "Pérenniser le prêt à taux zéro et créer un PTZ « famille » à chaque naissance pour accéder à un logement plus grand",
               "source": {
-                "label": "« Édouard Philippe : construction de 4 millions de logements » — Batiweb",
-                "url": "https://www.batiweb.com/actualites/construction/edouard-philippe-construction-4-millions-logements-49623",
-                "date": "2026-11-16"
+                "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme/logement), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-logement-7",
@@ -36824,12 +37264,100 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "philippe-logement-11",
+              "text": "Créer 100 000 logements adaptés, inclusifs, partagés ou intergénérationnels d'ici 2035",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Handicap » (version du 30/11/2026, edouardphilippe.fr/programme/handicap), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-logement-12",
+              "text": "Inciter les seniors à vendre la nue-propriété de leur logement",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme/logement), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-logement-13",
+              "text": "Raccourcir la durée des procédures en cas d'impayés de loyer et sanctionner plus durement les mauvais payeurs",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme/logement), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-logement-14",
+              "text": "Regrouper les bailleurs sociaux en foncières d'intérêt général de 100 000 logements",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme/logement), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-logement-15",
+              "text": "Réexaminer chaque année la situation des locataires HLM et appliquer des surloyers systématiques au-delà des plafonds de revenus",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme/logement), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-logement-16",
+              "text": "Permettre au préfet d'expulser du logement social un occupant condamné pour troubles graves à l'ordre public",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme/logement), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-logement-17",
+              "text": "Simplifier la vente des logements sociaux à leurs occupants, avec des incitations fiscales dans les communes à plus de 40 % de logements sociaux",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme/logement), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-logement-18",
+              "text": "Confier aux maires l'attribution des logements sociaux et la distribution des aides au logement",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Logement » (version du 30/11/2026, edouardphilippe.fr/programme/logement), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-securite-justice-1",
@@ -36998,14 +37526,14 @@
             },
             {
               "id": "philippe-securite-justice-16",
-              "text": "Maintenir le lien hiérarchique entre le parquet et le garde des Sceaux et raccourcir les délais de jugement en première instance",
+              "text": "Rétablir les instructions individuelles écrites du garde des Sceaux aux procureurs (abrogation de la loi de 2013) et raccourcir les délais de jugement",
               "source": {
-                "label": "« Justice : peines planchers, suppression du juge d'application des peines… Édouard Philippe formule des propositions en meeting à Marseille » — Europe 1 (non daté, consulté le 04/12/2026)",
-                "url": "https://www.europe1.fr/politique/justice-peines-planchers-suppression-du-juge-dapplication-des-peines-edouard-philippe-formule-des-propositions-en-meeting-a-marseille-752761",
-                "date": "2026-12-04"
+                "label": "Programme d'Édouard Philippe, page « Justice et prisons » (version du 30/11/2026, edouardphilippe.fr/programme/justice), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-securite-justice-17",
@@ -37171,12 +37699,67 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-securite-justice-32",
+              "text": "Rétablir des juges de paix pour la justice civile du quotidien",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Justice et prisons » (version du 30/11/2026, edouardphilippe.fr/programme/justice), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-securite-justice-33",
+              "text": "Permettre aux justiciables de saisir directement le CSM, revoir sa composition et créer un devoir de redevabilité des juges envers les victimes",
+              "source": {
+                "label": "Programme d'Édouard Philippe, thème Institutions & société — votons-2027.fr, reprise de edouardphilippe.fr (non daté, consulté le 11/12/2026)",
+                "url": "https://votons-2027.fr/candidats/philippe/programme/institutions",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-securite-justice-34",
+              "text": "Donner aux chefs de juridiction un pouvoir disciplinaire de premier niveau sur les magistrats",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Justice et prisons » (version du 30/11/2026, edouardphilippe.fr/programme/justice), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-securite-justice-35",
+              "text": "Confier à un comité la refonte du code de procédure pénale en 100 jours, avec l'aide de l'IA",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Justice et prisons » (version du 30/11/2026, edouardphilippe.fr/programme/justice), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-securite-justice-36",
+              "text": "Renforcer la responsabilité pénale des plateformes pour les contenus pédopornographiques et relever les amendes",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Protection de l'enfance et écrans » (version du 30/11/2026, edouardphilippe.fr/programme/protection-de-l-enfance), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-immigration-1",
@@ -37199,6 +37782,17 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-immigration-20",
+              "text": "Mettre fin à l'acquisition automatique de la nationalité française, le droit du sol étant maintenu hors Mayotte",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Immigration et asile » (version du 30/11/2026, edouardphilippe.fr/programme/immigration), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-immigration-3",
@@ -37353,12 +37947,45 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-immigration-17",
+              "text": "Instaurer à Mayotte un moratoire total sur l'immigration, y compris familiale, pendant le quinquennat",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-immigration-18",
+              "text": "Créer un centre de retour français en Afrique de l'Est pour les étrangers en situation irrégulière à Mayotte, avec l'appui de Frontex",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-immigration-19",
+              "text": "Riposter à un État faisant pression migratoire via Mayotte par l'aide au développement, les visas, les accords et les transferts de fonds",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-ecologie-energie-1",
@@ -37381,6 +38008,17 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-ecologie-energie-17",
+              "text": "Porter la part du fret ferroviaire à 20 % en fin de quinquennat, contre moins de 10 % aujourd'hui",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Énergie, nucléaire et écologie » (version du 30/11/2026, edouardphilippe.fr/programme/energie), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-ecologie-energie-3",
@@ -37524,12 +38162,100 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-ecologie-energie-16",
+              "text": "Lancer un plan « Messmer » de la géothermie et du biométhane avec les collectivités et les agriculteurs",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Énergie, nucléaire et écologie » (version du 30/11/2026, edouardphilippe.fr/programme/energie), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-ecologie-energie-18",
+              "text": "Financer le nucléaire et les interconnexions électriques européennes par la Banque européenne d'investissement",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Énergie, nucléaire et écologie » (version du 30/11/2026, edouardphilippe.fr/programme/energie), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-ecologie-energie-19",
+              "text": "Baisser le prix de l'électricité pour les industriels (modalités non précisées)",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « page d'accueil du programme » (version du 30/11/2026, edouardphilippe.fr/programme/), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-ecologie-energie-20",
+              "text": "Réutiliser 10 % des eaux usées traitées pour les usages non potables, contre moins de 1 % aujourd'hui",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Climat, eau et adaptation » (version du 30/11/2026, edouardphilippe.fr/programme/adaptation-climatique), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-ecologie-energie-21",
+              "text": "Garantir le financement de l'eau à Mayotte jusqu'en 2032 et accélérer les retenues collinaires à La Réunion",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-ecologie-energie-22",
+              "text": "Construire une nouvelle piste d'aéroport à Grande-Terre (Mayotte) plutôt qu'allonger celle de Petite-Terre",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-ecologie-energie-23",
+              "text": "Développer le train à La Réunion et en Guyane",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-ecologie-energie-24",
+              "text": "Protéger mangroves et coraux et relancer la conférence régionale sur les sargasses aux Antilles",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Outre-mer et Mayotte » (version du 30/11/2026, edouardphilippe.fr/programme/outre-mer), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-agriculture-1",
@@ -37585,12 +38311,23 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-agriculture-6",
+              "text": "Remplacer les négociations commerciales annuelles par des accords-cadres pluriannuels",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Entreprises, industrie et agriculture » (version du 30/11/2026, edouardphilippe.fr/programme/entreprises), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-institutions-1",
@@ -37613,23 +38350,56 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-institutions-3",
+              "text": "Voter chaque année une loi de suppression de normes, passer de l'autorisation à la déclaration et diviser par deux les délais des projets",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Entreprises, industrie et agriculture » (version du 30/11/2026, edouardphilippe.fr/programme/entreprises), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-institutions-4",
+              "text": "Supprimer le Conseil économique, social et environnemental (CESE) et la Commission nationale du débat public (CNDP)",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Impôts, déficit et dépenses publiques » (version du 30/11/2026, edouardphilippe.fr/programme/comptes-publics), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-institutions-5",
+              "text": "Réintroduire le référendum et organiser des votations annuelles sur les grandes orientations",
+              "source": {
+                "label": "Sud Radio, « Édouard Philippe détaille son plan pour les 180 jours » (livre « Le Pari de la vérité »), 09/12/2026",
+                "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-europe-defense-1",
-              "text": "Soutenir l'Ukraine et renforcer les capacités de défense européennes",
+              "text": "Soutenir l'Ukraine, qui a vocation à entrer dans l'OTAN, et renforcer les capacités de défense européennes",
               "source": {
-                "label": "Immigration, retraites, Ukraine : Édouard Philippe dévoile les grandes lignes de son programme – Euronews",
-                "url": "https://fr.euronews.com/2026/11/18/immigration-retraites-ukraine-edouard-philippe-devoile-les-grandes-lignes-de-son-programme",
-                "date": "2026-11-18"
+                "label": "Programme d'Édouard Philippe, page « Défense, armée et Ukraine » (version du 30/11/2026, edouardphilippe.fr/programme/defense), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-europe-defense-2",
@@ -37641,6 +38411,17 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-europe-defense-12",
+              "text": "Instaurer un service national obligatoire et universel, militaire ou civil, pour une classe d'âge de 600 000 jeunes par an",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Défense, armée et Ukraine » (version du 30/11/2026, edouardphilippe.fr/programme/defense), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-europe-defense-3",
@@ -37740,12 +38521,34 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-europe-defense-13",
+              "text": "Consacrer dans chaque pays de l'UE 1 % de la richesse nationale à des équipements de défense fabriqués en Europe",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Défense, armée et Ukraine » (version du 30/11/2026, edouardphilippe.fr/programme/defense), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-europe-defense-14",
+              "text": "Moderniser la dissuasion nucléaire",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Défense, armée et Ukraine » (version du 30/11/2026, edouardphilippe.fr/programme/defense), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-08",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippe-numerique-societe-1",
@@ -37768,6 +38571,17 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippe-numerique-societe-8",
+              "text": "Remplacer France 2030 par un plan d'investissement « Horizon 2050 » financé à parts égales par l'argent public et privé",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Intelligence artificielle et numérique » (version du 30/11/2026, edouardphilippe.fr/programme/intelligence-artificielle), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippe-numerique-societe-3",
@@ -37801,6 +38615,72 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "philippe-numerique-societe-6",
+              "text": "Rendre accessibles aux personnes handicapées les centres-villes et centres-bourgs par un plan d'action dans chaque bassin de vie",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Handicap » (version du 30/11/2026, edouardphilippe.fr/programme/handicap), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-numerique-societe-7",
+              "text": "Créer des « zones d'accélération de l'IA » pour les centres de données : raccordements facilités, permis accélérés, normes allégées",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Intelligence artificielle et numérique » (version du 30/11/2026, edouardphilippe.fr/programme/intelligence-artificielle), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-numerique-societe-9",
+              "text": "Créer un « livret capital France » orientant l'épargne des ménages vers les entreprises technologiques",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Entreprises, industrie et agriculture » (version du 30/11/2026, edouardphilippe.fr/programme/entreprises), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-numerique-societe-10",
+              "text": "Déployer un « Bouclier Cyber » : centres de protection des administrations, lutte contre la désinformation et les ingérences",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Intelligence artificielle et numérique » (version du 30/11/2026, edouardphilippe.fr/programme/intelligence-artificielle), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-numerique-societe-11",
+              "text": "Faire réécrire par un groupe transpartisan la loi interdisant les réseaux sociaux aux moins de 15 ans",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Protection de l'enfance et écrans » (version du 30/11/2026, edouardphilippe.fr/programme/protection-de-l-enfance), relevé par Swipe Your President (consulté le 11/12/2026)",
+                "url": "https://swipeyourpresident.com/programmes/edouard-philippe",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-numerique-societe-12",
+              "text": "S'opposer à la privatisation de l'audiovisuel public",
+              "source": {
+                "label": "LCP, « Presse présidentielle : ce qu'il faut retenir du grand oral des candidats à l'Élysée », 07/12/2026",
+                "url": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee",
+                "date": "2026-12-07"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         }
@@ -37817,7 +38697,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-pouvoir-achat-1",
@@ -37843,14 +38723,14 @@
             },
             {
               "id": "philippot-pouvoir-achat-3",
-              "text": "Supprimer les réformes récentes de l'assurance chômage, présentées comme exigées par la Commission européenne",
+              "text": "Supprimer les réformes récentes présentées comme exigées par la Commission européenne : baisse des indemnités chômage, fermetures de lits d'hôpital, déremboursement de médicaments",
               "source": {
-                "label": "Projet pour la France (Les Patriotes), mesures relayées par votons-2027.fr – Santé & social, non daté, consulté le 04/12/2026",
+                "label": "Projet pour la France (Les Patriotes), mesures relayées par votons-2027.fr – Santé & social, non daté, consulté le 11/12/2026",
                 "url": "https://votons-2027.fr/candidats/philippot/programme/sante",
-                "date": "2026-12-04"
+                "date": "2026-12-11"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippot-pouvoir-achat-4",
@@ -37878,7 +38758,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-finances-publiques-1",
@@ -37945,12 +38825,23 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-finances-publiques-7",
+              "text": "Réduire les dépenses de soutien aux énergies alternatives et au bouclier tarifaire",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2), édition du 10/12/2026",
+                "url": "https://polradar.fr/en/candidates/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-sante-1",
@@ -38154,7 +39045,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-education-1",
@@ -38254,16 +39145,38 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-education-10",
+              "text": "Former aux métiers du numérique dès le lycée",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot, édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-education-11",
+              "text": "Adapter la formation aux emplois et aux industries des territoires d'outre-mer",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-04"
+          "checkedAt": "2026-12-11"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-securite-justice-1",
@@ -38374,12 +39287,45 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-securite-justice-11",
+              "text": "Juger comme des adultes les mineurs auteurs d'homicide",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-securite-justice-12",
+              "text": "Traiter en priorité les affaires judiciaires concernant des enfants et doter police et justice de moyens spécialisés contre les violences sexuelles sur enfants",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-securite-justice-13",
+              "text": "Suspendre à titre préventif les adultes mis en cause travaillant au contact d'enfants",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (rubrique protection sociale), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-immigration-1",
@@ -38402,6 +39348,17 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-immigration-9",
+              "text": "Remettre en cause le regroupement familial",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot, édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippot-immigration-3",
@@ -38473,7 +39430,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-ecologie-energie-1",
@@ -38589,18 +39546,18 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-agriculture-1",
-              "text": "Remplacer la PAC par une Politique agricole française fondée sur les circuits courts et la qualité",
+              "text": "Remplacer la PAC par une Politique agricole française fondée sur les circuits courts et la qualité, en conservant environ 9 Md€ pour les agriculteurs après la sortie de l'UE",
               "source": {
-                "label": "Projet pour la France (Les Patriotes), mesures relayées par votons-2027.fr – Économie, non daté, consulté le 04/12/2026",
-                "url": "https://votons-2027.fr/candidats/philippot/programme/economie",
-                "date": "2026-12-04"
+                "label": "Polradar, page candidat Florian Philippot (relève une vidéo de F. Philippot du 02/12/2026)",
+                "url": "https://polradar.fr/en/candidates/philippot/",
+                "date": "2026-12-02"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippot-agriculture-2",
@@ -38678,12 +39635,23 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-agriculture-9",
+              "text": "Privilégier les produits agricoles français dans les cantines scolaires et les achats publics, après la sortie de l'UE, sans part chiffrée",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève une vidéo de F. Philippot du 02/12/2026)",
+                "url": "https://polradar.fr/en/candidates/philippot/",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-institutions-1",
@@ -38739,12 +39707,23 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-institutions-6",
+              "text": "Remplacer les parrainages d'élus pour la présidentielle par 150 000 signatures d'électeurs inscrits (100 000 dans sa lettre aux maires de janvier 2025)",
+              "source": {
+                "label": "Polradar, fiche « Remplacer les parrainages d'élus par 150 000 signatures d'électeurs » (relève un entretien Europe 1 du 10/11/2026), vérifiée le 24/11/2026",
+                "url": "https://polradar.fr/engagements/philippot-institutions-presidentielle/",
+                "date": "2026-11-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-europe-defense-1",
@@ -38767,6 +39746,28 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-europe-defense-18",
+              "text": "Confier les taux directeurs à la Banque de France et organiser un flottement contrôlé du franc après la sortie de l'euro",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2, p. 15), édition du 10/12/2026",
+                "url": "https://polradar.fr/en/candidates/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-europe-defense-13",
+              "text": "Porter le budget militaire à 4 % du PIB",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot, édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippot-europe-defense-3",
@@ -38877,12 +39878,67 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-europe-defense-14",
+              "text": "Reprendre le dialogue avec la Russie",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot, édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-europe-defense-15",
+              "text": "Retirer de la Constitution le titre consacré à l'Union européenne dans le cadre du Frexit",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-europe-defense-16",
+              "text": "Demander le départ des institutions européennes implantées en France après la sortie de l'UE et donner un nouvel usage au siège du Parlement européen à Strasbourg",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-europe-defense-17",
+              "text": "Accompagner la reconversion des agents français des institutions européennes après la sortie de l'UE",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot, édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-europe-defense-19",
+              "text": "Contrôler temporairement les mouvements de capitaux et convertir en francs les contrats et dettes de droit français lors du retour au franc",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2, p. 15), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "philippot-numerique-societe-1",
@@ -38930,14 +39986,14 @@
             },
             {
               "id": "philippot-numerique-societe-5",
-              "text": "Supprimer les lois restreignant la liberté d'expression",
+              "text": "Supprimer les lois restreignant la liberté d'expression et contester le règlement européen sur les services numériques (DSA)",
               "source": {
-                "label": "Projet pour la France (Les Patriotes), mesures relayées par votons-2027.fr – Institutions & société, non daté, consulté le 04/12/2026",
-                "url": "https://votons-2027.fr/candidats/philippot/programme/institutions",
-                "date": "2026-12-04"
+                "label": "Polradar, page candidat Florian Philippot, édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "philippot-numerique-societe-6",
@@ -38949,6 +40005,50 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "philippot-numerique-societe-7",
+              "text": "Exclure les données de santé des systèmes généralisés d'identité numérique",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève une vidéo santé examinée le 27/11/2026), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-numerique-societe-8",
+              "text": "Recourir à des technologies de décision publique vérifiables",
+              "source": {
+                "label": "Polradar, page candidat Florian Philippot (relève le Projet pour la France 2026, PDF v2), édition du 10/12/2026",
+                "url": "https://polradar.fr/candidats/philippot/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-numerique-societe-9",
+              "text": "Imposer des critères de qualité esthétique aux projets d'aménagement public",
+              "source": {
+                "label": "Projet pour la France (Les Patriotes), mesures relayées par votons-2027.fr – Institutions & société, non daté, consulté le 11/12/2026",
+                "url": "https://votons-2027.fr/candidats/philippot/programme/institutions",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippot-numerique-societe-10",
+              "text": "Produire et diffuser des contenus médiatiques valorisant le patrimoine, les grands textes et les figures fondatrices de la culture française",
+              "source": {
+                "label": "Projet pour la France (Les Patriotes), mesures relayées par votons-2027.fr – Éducation, non daté, consulté le 11/12/2026",
+                "url": "https://votons-2027.fr/candidats/philippot/programme/education",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ]
         }
@@ -38965,7 +40065,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-pouvoir-achat-1",
@@ -38993,7 +40093,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-finances-publiques-1",
@@ -39010,11 +40110,11 @@
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-04"
+          "checkedAt": "2026-12-11"
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-education-1",
@@ -39042,22 +40142,22 @@
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-04"
+          "checkedAt": "2026-12-11"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-securite-justice-1",
-              "text": "Dissoudre les Frères musulmans et les mouvements qualifiés d'islamistes, et agir contre leurs soutiens",
+              "text": "Dissoudre les Frères musulmans et les mouvements qualifiés d'islamistes, et agir contre leurs soutiens, y compris ceux que le candidat qualifie d'ultra-gauche",
               "source": {
-                "label": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée (Dijon Actualités)",
-                "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
-                "date": "2026-10-10"
+                "label": "Présidentielles 2027 - Gilles Platret : une candidature de combat, de vérité (L'infoRmateur de Bourgogne, communiqué de campagne)",
+                "url": "https://linformateurdebourgogne.com/presidentielles-2027-gilles-platret-une-candidature-de-combat-de-verite/",
+                "date": "2026-10-09"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "platret-securite-justice-2",
@@ -39074,7 +40174,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-immigration-1",
@@ -39113,11 +40213,11 @@
         },
         "ecologie-energie": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-04"
+          "checkedAt": "2026-12-11"
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-agriculture-1",
@@ -39134,7 +40234,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-institutions-1",
@@ -39173,7 +40273,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-europe-defense-1",
@@ -39223,7 +40323,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-11",
           "measures": [
             {
               "id": "platret-numerique-societe-1",
@@ -39243,7 +40343,10 @@
     {
       "id": "polony",
       "programme": {
-        "status": "none"
+        "status": "partial",
+        "label": "« 15 mesures » publiées sur npolony.fr (projet annoncé en 14 livres, dont Outre-mer et Handicap en ligne), présentées avant le meeting du 12/12/2026",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-10"
       },
       "themes": {
         "pouvoir-achat": {
@@ -39369,9 +40472,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "polony-pouvoir-achat-12",
+              "text": "Créer un fonds souverain d'au moins 400 Md€ alimenté par l'épargne des Français, visant un million d'emplois industriels directs d'ici 2040",
+              "source": {
+                "label": "Le JDD, « Présidentielle : le programme de Natacha Polony, entre \"gaullisme et social-démocratie danoise\" », 10/12/2026",
+                "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "polony-pouvoir-achat-13",
+              "text": "Créer un droit opposable à une solution de garde dès six mois, avec 200 000 places supplémentaires d'ici 2032",
+              "source": {
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "finances-publiques": {
           "status": "measures",
@@ -39491,9 +40616,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "polony-sante-8",
+              "text": "Affecter 20 000 médecins aux déserts médicaux via un service territorial obligatoire de trois ans, et ouvrir 4 000 places de plus par an en médecine",
+              "source": {
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "education": {
           "status": "measures",
@@ -39533,14 +40669,14 @@
             },
             {
               "id": "polony-education-7",
-              "text": "Revoir entièrement la formation des enseignants et augmenter leur nombre",
+              "text": "Recréer des Écoles normales pour former les enseignants, avec 100 heures de formation continue par an et une hausse de 20 % des rémunérations ; augmenter leur nombre",
               "source": {
-                "label": "Le Tribunal du Net – Natacha Polony se lance en politique",
-                "url": "https://www.letribunaldunet.fr/politique/natacha-polony-politique-entre-soi.html",
-                "date": "2026-08-31"
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
               },
               "addedAt": "2026-12-07",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "polony-education-8",
@@ -39618,13 +40754,48 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "polony-education-12",
+              "text": "Remplacer le baccalauréat par des certifications nationales anonymes, de la sixième à la terminale",
+              "source": {
+                "label": "Le JDD, « Présidentielle : le programme de Natacha Polony, entre \"gaullisme et social-démocratie danoise\" », 10/12/2026",
+                "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "polony-education-13",
+              "text": "Planifier à quinze ans les besoins en emplois et compétences et ajuster chaque année les places de formation",
+              "source": {
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "logement": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-07"
+          "status": "measures",
+          "checkedAt": "2026-12-11",
+          "measures": [
+            {
+              "id": "polony-logement-1",
+              "text": "Encadrer les loyers et geler pendant cinq ans les loyers nouvellement plafonnés",
+              "source": {
+                "label": "Mesinfos / Affiches Parisiennes, « Présidentielle 2027 : Natacha Polony tient son premier meeting à Paris », 10/12/2026 (reprend les 15 mesures du site npolony.fr)",
+                "url": "https://mesinfos.fr/75000-paris/presidentielle-2027-natacha-polony-tient-son-premier-meeting-a-paris-345015.html",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            }
+          ]
         },
         "securite-justice": {
           "status": "measures",
@@ -39694,9 +40865,31 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "polony-securite-justice-7",
+              "text": "Prononcer une peine de prison ferme dès la première condamnation pour violence, infraction avec arme ou narcotrafic",
+              "source": {
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "polony-securite-justice-8",
+              "text": "Rendre imprescriptibles les crimes sexuels sur mineurs et créer une ordonnance de sûreté de l'enfant délivrée sous 24 heures",
+              "source": {
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "immigration": {
           "status": "measures",
@@ -39788,9 +40981,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "polony-immigration-9",
+              "text": "Conditionner le regroupement familial à cinq ans de résidence et à un niveau de revenus minimal",
+              "source": {
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -39860,9 +41064,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "polony-ecologie-energie-7",
+              "text": "Multiplier par dix la réutilisation des eaux usées traitées d'ici 2030 et garantir l'eau potable en continu dans les outre-mer d'ici 2032",
+              "source": {
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "agriculture": {
           "status": "measures",
@@ -40026,9 +41241,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "polony-institutions-5",
+              "text": "Instaurer un référendum d'initiative citoyenne : 1 million de signatures pour la Constitution, 500 000 pour une loi ou une abrogation ; lois budgétaires exclues",
+              "source": {
+                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
+                "url": "https://www.npolony.fr/projet/mesures",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "europe-defense": {
           "status": "measures",
@@ -40545,9 +41771,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "retailleau-finances-publiques-13",
+              "text": "Présenter en juillet 2027 un projet de loi de finances rectificative pour revoir le budget hérité (montants non précisés)",
+              "source": {
+                "label": "PolitiqueMatin, « Sur LCI, Bruno Retailleau précise son calendrier s'il est élu en 2027 » (Grand Entretien LCI du 09/12/2026)",
+                "url": "https://www.politiquematin.fr/bruno-retailleau-lci-calendrier-dissolution-budget-juillet-9-decembre-2026",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "sante": {
           "status": "measures",
@@ -41045,14 +42282,14 @@
           "measures": [
             {
               "id": "retailleau-securite-justice-1",
-              "text": "Organiser un référendum sur la politique pénale en cas de victoire à la présidentielle",
+              "text": "Organiser le 12 décembre 2027 un référendum sur la politique pénale, le même jour qu'un référendum sur l'immigration",
               "source": {
-                "label": "PolitiqueMatin, B. Retailleau sur CNews et Europe 1, 02/12/2026",
-                "url": "https://www.politiquematin.fr/bruno-retailleau-cnews-europe-1-candidat-unique-debut-2027-2-decembre-2026",
-                "date": "2026-12-02"
+                "label": "PolitiqueMatin, « Sur LCI, Bruno Retailleau précise son calendrier s'il est élu en 2027 » (Grand Entretien LCI du 09/12/2026)",
+                "url": "https://www.politiquematin.fr/bruno-retailleau-lci-calendrier-dissolution-budget-juillet-9-decembre-2026",
+                "date": "2026-12-09"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "retailleau-securite-justice-2",
@@ -41795,14 +43032,14 @@
           "measures": [
             {
               "id": "retailleau-institutions-1",
-              "text": "Soumettre à référendum à l'automne 2027 une révision constitutionnelle et une Charte de l'ordre républicain (sécurité, laïcité, nationalité, immigration)",
+              "text": "Transmettre au Sénat dès le 25 mai 2027 une révision constitutionnelle et une Charte de l'ordre républicain (sécurité, laïcité, nationalité, immigration), soumises à référendum le 3 octobre 2027",
               "source": {
-                "label": "Public Sénat, réforme constitutionnelle de Bruno Retailleau, 03/09/2026",
-                "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
-                "date": "2026-09-03"
+                "label": "PolitiqueMatin, « Sur LCI, Bruno Retailleau précise son calendrier s'il est élu en 2027 » (Grand Entretien LCI du 09/12/2026)",
+                "url": "https://www.politiquematin.fr/bruno-retailleau-lci-calendrier-dissolution-budget-juillet-9-decembre-2026",
+                "date": "2026-12-09"
               },
               "addedAt": "2026-12-07",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-11"
             },
             {
               "id": "retailleau-institutions-2",
@@ -41847,9 +43084,20 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "retailleau-institutions-6",
+              "text": "Dissoudre l'Assemblée nationale le 15 mai 2027 et organiser les élections législatives les 6 et 13 juin 2027",
+              "source": {
+                "label": "PolitiqueMatin, « Sur LCI, Bruno Retailleau précise son calendrier s'il est élu en 2027 » (Grand Entretien LCI du 09/12/2026)",
+                "url": "https://www.politiquematin.fr/bruno-retailleau-lci-calendrier-dissolution-budget-juillet-9-decembre-2026",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-11",
+              "updatedAt": "2026-12-11"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-11"
         },
         "europe-defense": {
           "status": "measures",

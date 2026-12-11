@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-09",
+  "publishedAt": "2026-12-11",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -1580,7 +1580,7 @@
       "label": "Édouard Philippe",
       "sortName": "Philippe",
       "party": "Horizons",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-11",
       "params": {
         "bareme": {
           "value": [
@@ -1776,6 +1776,24 @@
             "label": "Programme Édouard Philippe, thème Économie, repris d'edouardphilippe.fr par Votons 2027 (non daté, consulté le 04/12/2026)",
             "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
             "date": "2026-12-04"
+          }
+        },
+        {
+          "text": "Viser une part de la capitalisation de 10 à 15 % des pensions versées dans quinze ans",
+          "modelled": false,
+          "source": {
+            "label": "La Gazette France (AFP), « Édouard Philippe réfute promettre aux Français du sang et des larmes » (entretien aux Échos), 30/06/2026",
+            "url": "https://www.lagazettefrance.fr/article/edouard-philippe-refute-promettre-aux-francais-du-sang-et-des-larmes",
+            "date": "2026-06-30"
+          }
+        },
+        {
+          "text": "Faire contribuer davantage les retraités au financement du système social (modalités non précisées)",
+          "modelled": false,
+          "source": {
+            "label": "Public Sénat, premier meeting d'Édouard Philippe (Adidas Arena), 05/07/2026",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pour-son-premier-meeting-edouard-philippe-joue-la-carte-du-bon-pere-de-famille-qui-veut-preparer-lavenir-de-nos-enfants",
+            "date": "2026-07-05"
           }
         }
       ]
@@ -3667,7 +3685,7 @@
       "label": "Gilles Platret",
       "sortName": "Platret",
       "party": "Sans étiquette",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-11",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3702,17 +3720,17 @@
       },
       "measures": [
         {
-          "text": "Candidature déclarée ; aucune proposition sur les retraites trouvée au 04/12/2026",
+          "text": "Limiter le recul de l'âge légal de départ grâce au retour aux 39 heures hebdomadaires, sans paramètre chiffré",
           "modelled": false,
           "source": {
-            "label": "Liste des candidatures, candidats2027.org (15/11/2026)",
-            "url": "https://candidats2027.org/",
-            "date": "2026-11-15"
+            "label": "Présidentielles 2027 - Gilles Platret : une candidature de combat, de vérité (L'infoRmateur de Bourgogne, communiqué de campagne)",
+            "url": "https://linformateurdebourgogne.com/presidentielles-2027-gilles-platret-une-candidature-de-combat-de-verite/",
+            "date": "2026-10-09"
           }
         }
       ],
       "computable": false,
-      "notComputableReason": "Aucune proposition sur les retraites publiée à la date de vérification."
+      "notComputableReason": "Aucun paramètre de retraite chiffré à la date de vérification."
     },
     {
       "id": "polony",
@@ -3720,7 +3738,7 @@
       "label": "Natacha Polony",
       "sortName": "Polony",
       "party": "Nous sommes la France",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-11",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3761,6 +3779,15 @@
             "label": "Le Grand Jury RTL-Public Sénat-Ouest-France-M6 (vidéo)",
             "url": "https://www.youtube.com/watch?v=LcC11i20EPA&t=2190s",
             "date": "2026-11-01"
+          }
+        },
+        {
+          "text": "Désindexer les pensions de retraite supérieures à 2 500 €",
+          "modelled": false,
+          "source": {
+            "label": "Le JDD, « Présidentielle : le programme de Natacha Polony, entre \"gaullisme et social-démocratie danoise\" », 10/12/2026",
+            "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+            "date": "2026-12-10"
           }
         }
       ],
