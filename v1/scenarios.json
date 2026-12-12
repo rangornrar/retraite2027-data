@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-11",
+  "publishedAt": "2026-12-12",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -920,7 +920,7 @@
       "label": "Marine Le Pen",
       "sortName": "Le Pen",
       "party": "Rassemblement national",
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-12",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1156,6 +1156,15 @@
             "label": "Acteurs publics, réforme des retraites RN (non daté, consulté le 05/12/2026)",
             "url": "https://acteurspublics.fr/articles/reforme-des-retraites-le-rn-nenvisage-pas-de-convergence-entre-les-regles-de-calcul-du-prive-et-de-la-fonction-publique/",
             "date": "2026-12-05"
+          }
+        },
+        {
+          "text": "Favoriser le cumul emploi-retraite des personnels soignants pour lutter contre les déserts médicaux (0,2 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
           }
         }
       ]

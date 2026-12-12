@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-11",
+  "publishedAt": "2026-12-12",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -1043,6 +1043,186 @@
             "label": "Journal de l'Agence, « Congrès de la FNAIM : les candidats à la présidentielle dévoilent leurs propositions logement » ; position du RN présentée par J.-P. Tanguy",
             "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
             "date": "2026-12-08"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Geler pendant cinq ans les cotisations sur les hausses de salaire de 10 % décidées par l'employeur, jusqu'à trois Smic",
+          "modelled": false,
+          "source": {
+            "label": "Économie Matin, « Hausse de salaire de 10 % sur LCI : en quoi consiste le gel de cotisations proposé par Marine Le Pen ? »",
+            "url": "https://www.economiematin.fr/?p=244478",
+            "date": "2026-11-25"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Généraliser la demi-part fiscale pour les veuves et veufs (1 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Ramener le prélèvement forfaitaire unique à 30 % en annulant la hausse de 1,4 point (1,5 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer de droits de succession l'immobilier transmis jusqu'à 300 000 € (1,2 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Aligner les donations des grands-parents sur celles des parents : 100 000 € par enfant tous les dix ans (0,5 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Supprimer les droits de succession sur la transmission des exploitations agricoles",
+          "modelled": false,
+          "source": {
+            "label": "Terre-net, « Cinq visions politiques de l'agriculture présentées au congrès des JA » (RN représenté par J.-P. Tanguy)",
+            "url": "https://www.terre-net.fr/jeunes-agriculteurs/article/899501/cinq-visions-politiques-de-l-agriculture-presentees-au-congres-des-ja",
+            "date": "2026-06-05"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Ramener la TICPE sur les carburants à son niveau de 2017 (3,9 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer à 14 % les transferts d'argent vers les pays tiers (1,92 Md€ de recettes estimées)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Réformer le malus automobile en le calculant sur l'ensemble de la chaîne de fabrication du véhicule",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Recentrer l'octroi de mer sur les produits concurrents de la production locale, avec compensation des collectivités (1,8 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Outremers360, « Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer… » (conférence du 27/11/2026)",
+            "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Créer un timbre sur les visas touristiques (0,1 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Instaurer une taxe de 1 000 € par an pour l'embauche d'un salarié extra-européen (1 Md€ de recettes estimées)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer un mécanisme de correction de l'IS assis sur le chiffre d'affaires (3,75 Md€) et une taxe sur les superdividendes (0,75 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Faire contribuer les grands acteurs du numérique au financement des réseaux (0,3 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer un suramortissement pour l'investissement industriel et agricole (2,1 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Rétablir en outre-mer des dispositifs ciblés de défiscalisation de l'investissement (lois Pons, Girardin)",
+          "modelled": false,
+          "source": {
+            "label": "Outremers360, « Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer… » (conférence du 27/11/2026)",
+            "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Supprimer l'exonération de taxe foncière des éoliennes et relever la taxe sur l'éolien en mer (0,2 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Créer une redevance d'accès au marché historique de l'électricité et du gaz (0,8 Md€)",
+          "modelled": false,
+          "source": {
+            "label": "Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)",
+            "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+            "date": "2026-10-01"
           }
         },
         {
@@ -2407,6 +2587,56 @@
         },
         {
           "theme": "CONSOMMATION",
+          "text": "Abaisser de 20 % à 5,5 % la TVA sur le gaz et l'électricité",
+          "modelled": false,
+          "source": {
+            "label": "PolitiqueMatin – Fabien Roussel sur BFMTV, 7 décembre 2026",
+            "url": "https://www.politiquematin.fr/fabien-roussel-bfmtv-aide-10000-euros-voiture-electrique-fabriquee-france-7-decembre-2026",
+            "date": "2026-12-07"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Appliquer le taux réduit de TVA de 5,5 % à la construction et à la rénovation du parc HLM",
+          "modelled": false,
+          "source": {
+            "label": "PCF – Les cahiers thématiques des Jours heureux : Logement",
+            "url": "https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf",
+            "date": "2025-09-09"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Instaurer une fiscalité dissuasive sur les logements vacants et les résidences secondaires et alourdir celle des meublés touristiques",
+          "modelled": false,
+          "source": {
+            "label": "PCF – Les cahiers thématiques des Jours heureux : Logement",
+            "url": "https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf",
+            "date": "2025-09-09"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Porter la participation des employeurs à l'effort de construction de 0,45 % à 2 % de la masse salariale, sans seuil d'effectif",
+          "modelled": false,
+          "source": {
+            "label": "PCF – Les cahiers thématiques des Jours heureux : Logement",
+            "url": "https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf",
+            "date": "2025-09-09"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Établir l'égalité fiscale entre grandes entreprises et petits commerçants, restaurateurs et hôteliers",
+          "modelled": false,
+          "source": {
+            "label": "L'Écho touristique – Grand oral du tourisme, 1er décembre 2026",
+            "url": "https://www.lechotouristique.com/france/tourisme-ce-que-promettent-7-candidats-a-la-presidentielle-de-lisnard-a-philippe",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
           "text": "Baisser la TVA sur les carburants de 20 % à 5,5 %, soit environ 30 centimes de moins par litre d'essence selon le candidat",
           "modelled": false,
           "source": {
@@ -2588,6 +2818,116 @@
             "label": "Journal de l'Agence, « Congrès de la FNAIM : les candidats à la présidentielle dévoilent leurs propositions logement »",
             "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
             "date": "2026-12-08"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Augmenter la fiscalité des grandes entreprises et instaurer un impôt minimal sur les grandes entreprises",
+          "modelled": false,
+          "source": {
+            "label": "La Campagne 2027, fiche Marine Tondelier (d'après le programme officiel)",
+            "url": "https://lacampagne2027.com/candidats/marine-tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Instaurer une taxe exceptionnelle sur les superprofits des secteurs pétrolier et du transport maritime",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier (citant « Pour une prospérité écologique », p. 66)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les exonérations de cotisations au-delà de 1,6 Smic et conditionner les autres à des hausses des salaires sous 2 000 € net",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier (citant « Pour une prospérité écologique », p. 67)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Créer une taxe sur les médicaments sous brevet pour financer un pôle public européen de recherche pharmaceutique (taux non précisé)",
+          "modelled": false,
+          "source": {
+            "label": "Le Moniteur des pharmacies, « Présidentielle 2027 : quelle place pour les pharmaciens dans le programme de Marine Tondelier ? »",
+            "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/presidentielle-2027-quelle-place-pour-les-pharmaciens-dans-le-programme-de-marine-tondelier",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Taxer à 3 % les recettes publicitaires des plateformes pour financer l'audiovisuel public",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier (citant « Pour une prospérité écologique », p. 175, et interview 2026)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer progressivement les niches fiscales favorables aux énergies fossiles",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier (citant « Pour une prospérité écologique », p. 16)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Relever la taxe de solidarité sur les billets d'avion (TSBA) et la TVA sur les billets d'avion",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier (citant « Pour une prospérité écologique », p. 25)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxer la fast fashion avec un seuil de 5 000 modèles et un malus environnemental",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier (citant « Pour une prospérité écologique », p. 75)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser les taux de TVA sur les produits de première nécessité, dans le cadre de la TVA verte",
+          "modelled": false,
+          "source": {
+            "label": "MonVote2027, fiche Marine Tondelier (citant « Pour une prospérité écologique », p. 67)",
+            "url": "https://monvote2027.fr/candidat/tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Baisser la TVA sur la construction de logements HLM",
+          "modelled": false,
+          "source": {
+            "label": "La Campagne 2027, fiche Marine Tondelier (d'après le programme officiel)",
+            "url": "https://lacampagne2027.com/candidats/marine-tondelier",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Taxer au barème actuel les plus-values latentes transmises lors des héritages supérieurs à 4 M€",
+          "modelled": false,
+          "source": {
+            "label": "Cabinet Devorsine, Observatoire 2027 – Marine Tondelier (dossier de presse du 26/08/2026)",
+            "url": "https://www.devorsine.com/publications/observatoire-2027/marine-tondelier.html",
+            "date": "2026-08-31"
           }
         },
         {
@@ -4642,6 +4982,16 @@
             "label": "Le programme du MEI (Mouvement écologiste indépendant), 30/10/2026",
             "url": "https://les-ecologistes-mei.org/programme-du-mei/",
             "date": "2026-10-30"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer tout taux de TVA avantageux pour les produits phytosanitaires, y compris à usage strictement agricole",
+          "modelled": false,
+          "source": {
+            "label": "MEI, « La position du MEI sur les pesticides », 20/11/2026",
+            "url": "https://www.les-ecologistes-mei.org/post/la-position-du-mei-sur-les-pesticides",
+            "date": "2026-11-20"
           }
         }
       ]
