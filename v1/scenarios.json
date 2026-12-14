@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-14",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -1175,7 +1175,7 @@
       "label": "David Lisnard",
       "sortName": "Lisnard",
       "party": "Nouvelle Énergie",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-14",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1366,6 +1366,15 @@
             "url": "https://lessentieldeleco.fr/9412-david-lisnard-un-programme-de-rupture-pour-la-droite/",
             "date": "2026-11-15"
           }
+        },
+        {
+          "text": "Ajouter un étage de capitalisation obligatoire et individuel au-dessus de la répartition, l'âge de départ étant choisi selon le capital accumulé (meeting de Lyon, 13/12/2026)",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « À Lyon, David Lisnard fait le plein »",
+            "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+            "date": "2026-12-13"
+          }
         }
       ]
     },
@@ -1375,7 +1384,7 @@
       "label": "Jean-Luc Mélenchon",
       "sortName": "Mélenchon",
       "party": "La France insoumise",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-14",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1579,6 +1588,15 @@
             "label": "Mélenchon 2027, plan thématique « Ruralité »",
             "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
             "date": "2026-10-09"
+          }
+        },
+        {
+          "text": "Créer un statut du bénévole associatif ouvrant des droits à la retraite",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Défendre un sport populaire »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+            "date": "2026-12-11"
           }
         }
       ]

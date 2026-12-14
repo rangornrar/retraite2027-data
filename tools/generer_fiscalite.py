@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-12"
+MAJ = "2026-12-14"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -540,7 +540,7 @@ cand("zemmour", {"inheritance": v({"abolished": True, "childAllowance": 100000, 
                  "wealthTax": v(None, S_ZEM),
                  "cvae": v(None, S_ZEM), "c3s": v(None, S_ZEM), "cfeCoefficient": v(0, S_ZEM)}, mesures=[
     m("PATRIMOINE", "Suppression des droits de succession, notamment pour la transmission des fermes ; le 26/11/2026, suppression annoncée des droits sur les transmissions en ligne directe (8 Md€)", True, pt("Entretien TV Agri, rapporté par Agra", "2026-10-07")),
-    m("REVENU", "Suppression de la CSG sur les revenus d'activité (salariés, indépendants, fonctionnaires), présentée comme une hausse de 10 % des revenus. L'app retire la CSG du salaire et garde la CRDS (non évoquée)", True, S_ZEM),
+    m("REVENU", "Suppression de la CSG sur les revenus d'activité (salariés, indépendants, fonctionnaires), présentée comme une hausse de 10 % des revenus (coût annoncé : environ 90 Md€). L'app retire la CSG du salaire et garde la CRDS (non évoquée)", True, S_ZEM),
     m("PATRIMOINE", "Abrogation de l'impôt sur la fortune immobilière", True, S_ZEM),
     m("PRODUCTION", "Suppression des impôts de production (16 Md€) ; l'app retire CVAE, C3S et CFE", True, S_ZEM),
     m("CONSOMMATION", "Taxes sur les carburants baissées d'un tiers, environ 40 centimes par litre (12 Md€ par an)", False, S_ZEM)])
@@ -661,6 +661,47 @@ C['attal']["measures"] += [
     m("REVENU", "« Droit au brut » chiffré à environ 40 Md€, financés par un gel des dépenses de l'État, la fin des doublons administratifs, la réforme du chômage et un gel d'un an des prestations", False, src("attalpresident.fr, déplacement dans la Manche", "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut", "2026-12-10")),
 ]
 C['lisnard']["measures"].append(m("REVENU", "Maintenir l'abattement fiscal de 10 % des retraités et s'opposer à l'abaissement de son plafond à 1 000 € prévu par le gouvernement", False, src("La DH (AFP), « Présidentielle : Lisnard se pose en meilleur antidote contre les extrêmes », 10/12/2026", "https://www.dhnet.be/dernieres-depeches/2026/12/10/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-CWOOO44Z6VC3PLZAMNIKGGB6RY/", "2026-12-10")))
+
+# Revue et veille du 14/12/2026 (revue d'Arthaud, Asselineau, Mélenchon, Villepin, Zemmour ; veille)
+S_VIL_EM = src("Economie Matin, « Retraites : Villepin veut supprimer l'abattement fiscal de 10 % pour les plus aisés » (d'après franceinfo)", "https://www.economiematin.fr/retraites-abattement-fiscal-10-pour-cent-dominique-de-villepin", "2026-12-13")
+S_VIL_BB = src("La France humaniste, chronique « Big Bang : la règle républicaine »", "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html", "2026-08-28")
+S_VIL_ECO = src("La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)", "https://lafrancehumaniste.fr/programme/economie.html", "2026-12-14")
+C['villepin']["measures"] += [
+    m("REVENU", "Supprimer l'abattement fiscal de 10 % sur les pensions des retraités aisés (seuil cité « autour de 2 000 € », assiette non précisée), en le maintenant pour les retraités modestes", False, S_VIL_EM),
+    m("REVENU", "Relever la CSG d'un peu plus d'un point par an sur deux quinquennats pour basculer plus de 200 Md€ de cotisations, plus un demi-point pour amorcer le Fonds France", False, S_VIL_BB),
+    m("REVENU", "Maintenir le quotient familial", False, S_VIL_BB),
+    m("CONSOMMATION", "Maintenir le taux réduit de TVA sur les produits de première nécessité", False, S_VIL_BB),
+    m("PATRIMOINE", "Rendement annoncé de l'impôt unique sur la fortune : environ 8 Md€ de plus", False, S_VIL_BB),
+    m("CONSOMMATION", "Taxe environnementale d'un rendement annoncé d'environ 9 Md€, avec un dividende climat reversé aux ménages", False, S_VIL_BB),
+    m("REVENU", "Exiger dans la Constitution une majorité des 3/5 pour créer un impôt ou une niche ; code fiscal ramené à environ 40 pages", False, S_VIL_ECO),
+    m("SOCIETES", "Réserver le crédit d'impôt recherche aux activités menées en France", False, S_VIL_ECO),
+]
+C['asselineau']["measures"].append(m("PATRIMOINE", "Rétablir une taxe d'habitation pour redonner des marges financières aux communes, sans taux ni assiette", False,
+    src("UPR, F. Asselineau invité de C. Houdiakova sur Tocsin", "https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026", "2026-12-07")))
+S_LFI_SP = src("Plan thématique LFI « Défendre un sport populaire »", "https://melenchon2027.fr/programme/plans-thematiques/sport/", "2026-12-11")
+C['melenchon']["measures"] += [
+    m("REVENU", "Barème de l'impôt sur le revenu à 14 tranches, de 0 % à 70 % au-delà de 400 000 € par part, proposé par amendement des députés LFI au PLF 2027 (n° I-316, rejeté) ; non repris dans le livre-programme", False,
+      src("Assemblée nationale, amendement n° I-316 au projet de loi de finances pour 2027 (É. Coquerel et autres)", "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/316.pdf", "2026-10-07")),
+    m("REVENU", "Rendement annoncé de la suppression des niches fiscales : 22 Md€ ; impôt universel : 5 Md€", False,
+      src("L'Avenir en commun, « Faire la révolution fiscale » (édition 2027, consulté le 14/12/2026)", "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/", "2026-12-14")),
+    m("CONSOMMATION", "Rétablir la TVA à 20 % pour les établissements lucratifs fondés sur des animaux captifs", False,
+      src("Plan thématique LFI « Condition animale »", "https://melenchon2027.fr/programme/plans-thematiques/condition-animale/", "2026-12-08")),
+    m("CONSOMMATION", "Créer une taxe sur la vente d'équipements sportifs", False, S_LFI_SP),
+    m("SOCIETES", "Relever les prélèvements sur les paris sportifs et les jeux et déplafonner leur affectation au sport", False, S_LFI_SP),
+    m("SOCIETES", "Étendre la taxe Buffet aux droits de diffusion internationaux, la rendre progressive et refuser les exonérations fiscales et sociales des instances sportives", False, S_LFI_SP),
+    m("SOCIETES", "Conditionner la défiscalisation outre-mer à des objectifs sociaux et écologiques, dont le logement social", False,
+      src("Plan thématique LFI « Faire des Outre-mer des avant-gardes »", "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/", "2026-12-10")),
+    m("REVENU", "Supprimer les avantages fiscaux accordés aux cultes non prévus par la loi de 1905", False,
+      src("Plan thématique LFI « Laïcité »", "https://melenchon2027.fr/programme/plans-thematiques/laicite/", "2026-12-08")),
+    m("PRODUCTION", "Faire financer la politique de l'eau par les pollueurs (industrie, agro-industrie), payée aujourd'hui à 53 % par les ménages selon le plan", False,
+      src("Plan thématique LFI « Eau »", "https://melenchon2027.fr/programme/plans-thematiques/eau/", "2026-12-01")),
+]
+C['lisnard']["measures"].append(m("REVENU", "Baisser la CSG de 3 points pour chaque actif afin d'augmenter le salaire net (meeting de Lyon du 13/12/2026) ; répartition entre CSG déductible et non déductible non précisée", False,
+    src("Boursorama (Reuters), « En meeting à Lyon, Lisnard entend libérer la France réelle »", "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54", "2026-12-13")))
+C['retailleau']["measures"].append(m("SOCIETES", "Le 13/12/2026, baisse annoncée de 40 Md€ des charges et impôts des entreprises (30 Md€ annoncés en octobre)", False,
+    src("Le JDD, entretien avec Bruno Retailleau", "https://www.lejdd.fr/politique/bruno-retailleau-a-propos-de-david-lisnard-le-candidat-dont-je-me-sens-le-plus-proche-191220", "2026-12-13")))
+C['polony']["measures"].append(m("REVENU", "Financer la hausse des salaires par la suppression de niches fiscales et d'aides aux entreprises et une taxation accrue des très hauts revenus, gros héritages, capital et retraités aisés", False,
+    src("Politique Matin, passage de N. Polony sur franceinfo le 12/12/2026", "https://www.politiquematin.fr/natacha-polony-franceinfo-250-euros-salaires-csg-12-decembre-2026", "2026-12-12")))
 
 ids_retraite = [s["id"] for s in json.load(open(sys.argv[2], encoding="utf-8"))["scenarios"] if s["type"] == "candidate"]
 manquants = set(ids_retraite) - set(C); en_trop = set(C) - set(ids_retraite)

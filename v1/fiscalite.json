@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-14",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -1791,6 +1791,16 @@
             "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-CWOOO44Z6VC3PLZAMNIKGGB6RY/",
             "date": "2026-12-10"
           }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Baisser la CSG de 3 points pour chaque actif afin d'augmenter le salaire net (meeting de Lyon du 13/12/2026) ; répartition entre CSG déductible et non déductible non précisée",
+          "modelled": false,
+          "source": {
+            "label": "Boursorama (Reuters), « En meeting à Lyon, Lisnard entend libérer la France réelle »",
+            "url": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+            "date": "2026-12-13"
+          }
         }
       ]
     },
@@ -2103,6 +2113,96 @@
             "label": "L'Avenir en commun 2027, partie 4, chap. 3 « Humaniser par la culture et le sport »",
             "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
             "date": "2026-11-07"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Barème de l'impôt sur le revenu à 14 tranches, de 0 % à 70 % au-delà de 400 000 € par part, proposé par amendement des députés LFI au PLF 2027 (n° I-316, rejeté) ; non repris dans le livre-programme",
+          "modelled": false,
+          "source": {
+            "label": "Assemblée nationale, amendement n° I-316 au projet de loi de finances pour 2027 (É. Coquerel et autres)",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/316.pdf",
+            "date": "2026-10-07"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Rendement annoncé de la suppression des niches fiscales : 22 Md€ ; impôt universel : 5 Md€",
+          "modelled": false,
+          "source": {
+            "label": "L'Avenir en commun, « Faire la révolution fiscale » (édition 2027, consulté le 14/12/2026)",
+            "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Rétablir la TVA à 20 % pour les établissements lucratifs fondés sur des animaux captifs",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Condition animale »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/condition-animale/",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Créer une taxe sur la vente d'équipements sportifs",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Défendre un sport populaire »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Relever les prélèvements sur les paris sportifs et les jeux et déplafonner leur affectation au sport",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Défendre un sport populaire »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Étendre la taxe Buffet aux droits de diffusion internationaux, la rendre progressive et refuser les exonérations fiscales et sociales des instances sportives",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Défendre un sport populaire »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Conditionner la défiscalisation outre-mer à des objectifs sociaux et écologiques, dont le logement social",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Supprimer les avantages fiscaux accordés aux cultes non prévus par la loi de 1905",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Laïcité »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/laicite/",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Faire financer la politique de l'eau par les pollueurs (industrie, agro-industrie), payée aujourd'hui à 53 % par les ménages selon le plan",
+          "modelled": false,
+          "source": {
+            "label": "Plan thématique LFI « Eau »",
+            "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+            "date": "2026-12-01"
           }
         }
       ]
@@ -2513,6 +2613,16 @@
             "label": "Les Républicains, livret « Produire plus : nos propositions pour la France »",
             "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
             "date": "2026-02-01"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Le 13/12/2026, baisse annoncée de 40 Md€ des charges et impôts des entreprises (30 Md€ annoncés en octobre)",
+          "modelled": false,
+          "source": {
+            "label": "Le JDD, entretien avec Bruno Retailleau",
+            "url": "https://www.lejdd.fr/politique/bruno-retailleau-a-propos-de-david-lisnard-le-candidat-dont-je-me-sens-le-plus-proche-191220",
+            "date": "2026-12-13"
           }
         }
       ]
@@ -3185,7 +3295,7 @@
         },
         {
           "theme": "REVENU",
-          "text": "Suppression de la CSG sur les revenus d'activité (salariés, indépendants, fonctionnaires), présentée comme une hausse de 10 % des revenus. L'app retire la CSG du salaire et garde la CRDS (non évoquée)",
+          "text": "Suppression de la CSG sur les revenus d'activité (salariés, indépendants, fonctionnaires), présentée comme une hausse de 10 % des revenus (coût annoncé : environ 90 Md€). L'app retire la CSG du salaire et garde la CRDS (non évoquée)",
           "modelled": true,
           "source": {
             "label": "« Objectif Élysée 2027 » (CNews/Europe 1), annonces fiscales du 26/11/2026",
@@ -4200,6 +4310,16 @@
             "label": "Programme de l'UPR (upr.fr/notre-programme), cité par votons-2027.fr",
             "url": "https://votons-2027.fr/candidats/asselineau/programme/economie"
           }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Rétablir une taxe d'habitation pour redonner des marges financières aux communes, sans taux ni assiette",
+          "modelled": false,
+          "source": {
+            "label": "UPR, F. Asselineau invité de C. Houdiakova sur Tocsin",
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026",
+            "date": "2026-12-07"
+          }
         }
       ]
     },
@@ -4919,6 +5039,16 @@
             "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
             "date": "2026-12-10"
           }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Financer la hausse des salaires par la suppression de niches fiscales et d'aides aux entreprises et une taxation accrue des très hauts revenus, gros héritages, capital et retraités aisés",
+          "modelled": false,
+          "source": {
+            "label": "Politique Matin, passage de N. Polony sur franceinfo le 12/12/2026",
+            "url": "https://www.politiquematin.fr/natacha-polony-franceinfo-250-euros-salaires-csg-12-decembre-2026",
+            "date": "2026-12-12"
+          }
         }
       ]
     },
@@ -5279,6 +5409,86 @@
             "label": "La France humaniste, programme « Réussir à nouveau », chapitre 11, proposition 103 (présenté le 20/11/2026)",
             "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
             "date": "2026-11-20"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Supprimer l'abattement fiscal de 10 % sur les pensions des retraités aisés (seuil cité « autour de 2 000 € », assiette non précisée), en le maintenant pour les retraités modestes",
+          "modelled": false,
+          "source": {
+            "label": "Economie Matin, « Retraites : Villepin veut supprimer l'abattement fiscal de 10 % pour les plus aisés » (d'après franceinfo)",
+            "url": "https://www.economiematin.fr/retraites-abattement-fiscal-10-pour-cent-dominique-de-villepin",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Relever la CSG d'un peu plus d'un point par an sur deux quinquennats pour basculer plus de 200 Md€ de cotisations, plus un demi-point pour amorcer le Fonds France",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, chronique « Big Bang : la règle républicaine »",
+            "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+            "date": "2026-08-28"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Maintenir le quotient familial",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, chronique « Big Bang : la règle républicaine »",
+            "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+            "date": "2026-08-28"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Maintenir le taux réduit de TVA sur les produits de première nécessité",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, chronique « Big Bang : la règle républicaine »",
+            "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+            "date": "2026-08-28"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Rendement annoncé de l'impôt unique sur la fortune : environ 8 Md€ de plus",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, chronique « Big Bang : la règle républicaine »",
+            "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+            "date": "2026-08-28"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Taxe environnementale d'un rendement annoncé d'environ 9 Md€, avec un dividende climat reversé aux ménages",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, chronique « Big Bang : la règle républicaine »",
+            "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+            "date": "2026-08-28"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Exiger dans la Constitution une majorité des 3/5 pour créer un impôt ou une niche ; code fiscal ramené à environ 40 pages",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/economie.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Réserver le crédit d'impôt recherche aux activités menées en France",
+          "modelled": false,
+          "source": {
+            "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
+            "url": "https://lafrancehumaniste.fr/programme/economie.html",
+            "date": "2026-12-14"
           }
         }
       ]

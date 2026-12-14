@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-14",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -187,7 +187,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "finances-publiques": {
           "status": "measures",
@@ -237,7 +237,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "sante": {
           "status": "measures",
@@ -254,7 +254,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "education": {
           "status": "measures",
@@ -282,7 +282,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "logement": {
           "status": "measures",
@@ -299,7 +299,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "securite-justice": {
           "status": "measures",
@@ -316,7 +316,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "immigration": {
           "status": "measures",
@@ -366,7 +366,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -394,11 +394,11 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "institutions": {
           "status": "measures",
@@ -415,7 +415,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "europe-defense": {
           "status": "measures",
@@ -476,7 +476,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "numerique-societe": {
           "status": "measures",
@@ -504,7 +504,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         }
       }
     },
@@ -686,7 +686,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "finances-publiques": {
           "status": "measures",
@@ -855,9 +855,42 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "asselineau-finances-publiques-16",
+              "text": "Rétablir la possibilité pour la Banque de France de financer directement le Trésor public",
+              "source": {
+                "label": "UPR, F. Asselineau invité de F. Boulo sur Praxis",
+                "url": "https://upr.fr/actualites/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+                "date": "2026-12-12"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "asselineau-finances-publiques-17",
+              "text": "Réorienter les dépenses publiques vers l'énergie, les technologies, les transports, la recherche et la défense",
+              "source": {
+                "label": "UPR, F. Asselineau invité de F. Boulo sur Praxis",
+                "url": "https://upr.fr/actualites/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+                "date": "2026-12-12"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "asselineau-finances-publiques-18",
+              "text": "Réduire le coût des agences et structures administratives considérées comme redondantes",
+              "source": {
+                "label": "UPR, F. Asselineau invité de F. Boulo sur Praxis",
+                "url": "https://upr.fr/actualites/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+                "date": "2026-12-12"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "sante": {
           "status": "measures",
@@ -1050,7 +1083,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "education": {
           "status": "measures",
@@ -1298,7 +1331,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "logement": {
           "status": "measures",
@@ -1359,7 +1392,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "securite-justice": {
           "status": "measures",
@@ -1519,7 +1552,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "immigration": {
           "status": "measures",
@@ -1657,7 +1690,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -1718,7 +1751,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "agriculture": {
           "status": "measures",
@@ -1790,7 +1823,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "institutions": {
           "status": "measures",
@@ -2025,9 +2058,42 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "asselineau-institutions-22",
+              "text": "Engager la responsabilité du président par référendum, avec démission en cas de désaveu",
+              "source": {
+                "label": "UPR, F. Asselineau invité de F. Boulo sur Praxis",
+                "url": "https://upr.fr/actualites/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+                "date": "2026-12-12"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "asselineau-institutions-23",
+              "text": "Abroger l'intercommunalité obligatoire issue des lois NOTRe et MAPTAM",
+              "source": {
+                "label": "UPR, F. Asselineau invité de R. de Sèze sur Radio Courtoisie",
+                "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "asselineau-institutions-24",
+              "text": "Renforcer le contrôle des sondages et la vigilance face aux ingérences étrangères sur les réseaux sociaux",
+              "source": {
+                "label": "UPR, F. Asselineau invité de F. Boulo sur Praxis",
+                "url": "https://upr.fr/actualites/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+                "date": "2026-12-12"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "europe-defense": {
           "status": "measures",
@@ -2275,7 +2341,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "numerique-societe": {
           "status": "measures",
@@ -2457,7 +2523,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         }
       }
     },
@@ -25108,6 +25174,17 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "le-pen-sante-13",
+              "text": "Lancer un plan de modernisation hospitalière et créer un hôpital pédiatrique avec service d'urgences à Mayotte",
+              "source": {
+                "label": "Boursorama (AFP), « À Mayotte, Le Pen multiplie les promesses »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-1f88d0314ec6a3e4622624201ae8dece",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
@@ -25682,6 +25759,28 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "le-pen-immigration-13",
+              "text": "Geler les transferts d'argent et les avoirs financiers vers les Comores et bloquer les aides publiques à leur gouvernement",
+              "source": {
+                "label": "Boursorama (AFP), « À Mayotte, Le Pen multiplie les promesses »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-1f88d0314ec6a3e4622624201ae8dece",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "le-pen-immigration-14",
+              "text": "Déployer une frégate de la Marine nationale entre Mayotte et Anjouan, avec radars, drones et embarcations rapides",
+              "source": {
+                "label": "Boursorama (AFP), « À Mayotte, Le Pen multiplie les promesses »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-1f88d0314ec6a3e4622624201ae8dece",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
@@ -25831,6 +25930,17 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "le-pen-ecologie-energie-14",
+              "text": "Rétablir l'eau potable partout à Mayotte en 18 mois, via une dotation d'État « eau outre-mer » gérée par les préfets",
+              "source": {
+                "label": "Boursorama (AFP), « À Mayotte, Le Pen multiplie les promesses »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-1f88d0314ec6a3e4622624201ae8dece",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
@@ -25947,6 +26057,17 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "le-pen-agriculture-11",
+              "text": "Construire un port de pêche et des quais de débarquement à Mayotte",
+              "source": {
+                "label": "Boursorama (AFP), « À Mayotte, Le Pen multiplie les promesses »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-1f88d0314ec6a3e4622624201ae8dece",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
@@ -26333,6 +26454,17 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "le-pen-europe-defense-20",
+              "text": "Refuser le cadre financier pluriannuel de l'UE et le contester au Conseil européen s'il est signé par l'actuel président",
+              "source": {
+                "label": "Boursorama (AFP), « À Mayotte, Le Pen multiplie les promesses »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-1f88d0314ec6a3e4622624201ae8dece",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
@@ -26762,6 +26894,17 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-pouvoir-achat-28",
+              "text": "Sortir des 35 heures",
+              "source": {
+                "label": "Boursorama (Reuters), « En meeting à Lyon, Lisnard entend libérer la France réelle »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
           "checkedAt": "2026-12-10"
@@ -28420,6 +28563,28 @@
               },
               "addedAt": "2026-12-11",
               "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "lisnard-securite-justice-38",
+              "text": "Étendre la déchéance de nationalité des binationaux multirécidivistes aux crimes et délits",
+              "source": {
+                "label": "Boursorama (Reuters), « En meeting à Lyon, Lisnard entend libérer la France réelle »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "lisnard-securite-justice-39",
+              "text": "Faire payer les dégâts aux casseurs, ou à leurs parents s'ils sont mineurs",
+              "source": {
+                "label": "Boursorama (AFP), « Devant 15 000 personnes à Lyon, David Lisnard désigne son adversaire »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/devant-15-000-personnes-a-lyon-david-lisnard-designe-son-adversaire-jean-luc-melenchon-1db57b724a1f7c52597f8152fe79e65e",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
           "checkedAt": "2026-12-11"
@@ -28690,6 +28855,28 @@
               },
               "addedAt": "2026-12-11",
               "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "lisnard-immigration-25",
+              "text": "Conditionner les prestations sociales à 10 ans de présence régulière et retirer le titre de séjour après 6 mois de chômage",
+              "source": {
+                "label": "Boursorama (Reuters), « En meeting à Lyon, Lisnard entend libérer la France réelle »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "lisnard-immigration-26",
+              "text": "Réduire le nombre de cartes de séjour délivrées",
+              "source": {
+                "label": "Boursorama (Reuters), « En meeting à Lyon, Lisnard entend libérer la France réelle »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
           "checkedAt": "2026-12-11"
@@ -29412,6 +29599,17 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-institutions-25",
+              "text": "Former un gouvernement resserré avec un projet écrit pour les 200 premiers jours",
+              "source": {
+                "label": "Boursorama (Reuters), « En meeting à Lyon, Lisnard entend libérer la France réelle »",
+                "url": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
           "checkedAt": "2026-12-10"
@@ -29655,6 +29853,17 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-numerique-societe-7",
+              "text": "Faire de la lutte contre l'incivisme une grande cause nationale",
+              "source": {
+                "label": "LCP, « À Lyon, David Lisnard fait le plein »",
+                "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
           "checkedAt": "2026-12-10"
@@ -31425,9 +31634,119 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-70",
+              "text": "Remplacer le congé parental par un congé d'accueil de l'enfant de 20 semaines pour chaque parent, identique et obligatoire",
+              "source": {
+                "label": "Plan thématique LFI « Enfance »",
+                "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+                "date": "2026-11-19"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-71",
+              "text": "Obliger l'employeur à prouver l'égalité salariale femmes-hommes, faute de quoi verser une prime compensatoire d'au moins 10 % du salaire brut",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-72",
+              "text": "Interdire aux groupes de distribution de détenir plus de 25 % de parts de marché dans les Outre-mer",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-73",
+              "text": "Contrôler et bloquer si nécessaire le prix des billets d'avion entre Outre-mer et Hexagone, avec des vols de service public à tarifs réglementés",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-74",
+              "text": "Verser une aide financière d'urgence d'au moins 1 337 € par mois aux femmes victimes de violences conjugales",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-75",
+              "text": "Accorder un congé d'au moins 10 jours aux victimes de violences conjugales ou au travail pour leurs démarches",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-76",
+              "text": "Abaisser de 250 à 50 salariés le seuil du référent harcèlement et imposer un référent violences conjugales au-delà de 200 salariés",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-77",
+              "text": "Renforcer le contrôle de l'obligation d'emploi de 6 % de travailleurs handicapés dans les grandes entreprises",
+              "source": {
+                "label": "Plan thématique LFI « Handicap »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+                "date": "2026-12-01"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-78",
+              "text": "Fixer aux organismes publics des objectifs annuels contraignants contre le non-recours et réinvestir les sommes non versées dans l'accompagnement social",
+              "source": {
+                "label": "Plan thématique LFI « Pauvreté »",
+                "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+                "date": "2026-11-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-pouvoir-achat-79",
+              "text": "Garantir un salaire minimum et des droits sociaux, dont la maternité, aux sportifs de haut niveau",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "finances-publiques": {
           "status": "measures",
@@ -31742,17 +32061,39 @@
             },
             {
               "id": "melenchon-finances-publiques-29",
-              "text": "Adopter un plan pluriannuel d'investissement dans les services publics des Outre-mer, notamment en Guyane et à Mayotte",
+              "text": "Adopter un plan d'investissement de 2 Md€ par an (10 Md€ sur le quinquennat) dans les infrastructures et services publics des Outre-mer, dont Guyane et Mayotte",
               "source": {
-                "label": "L'Avenir en commun (éd. 2027), partie 5, ch. 3 « Une France sans déserts de droits »",
-                "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
-                "date": "2026-11-07"
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
               },
               "addedAt": "2026-12-07",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-finances-publiques-30",
+              "text": "Modifier les traités et les statuts de la BCE pour qu'elle achète de la dette publique sans passer par les banques, et lui interdire de revendre la dette détenue",
+              "source": {
+                "label": "LCP, « Ce qui change dans le nouveau programme de Jean-Luc Mélenchon », 06/11/2026",
+                "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+                "date": "2026-11-06"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-finances-publiques-31",
+              "text": "Supprimer l'Agence nationale du sport et réintégrer ses missions et ses agents dans l'État",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "sante": {
           "status": "measures",
@@ -32570,9 +32911,108 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-sante-76",
+              "text": "Fixer les effectifs hospitaliers à 120 % de la cible pour couvrir les absences",
+              "source": {
+                "label": "Plan thématique LFI « Santé »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/",
+                "date": "2026-10-30"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-sante-77",
+              "text": "Rendre obligatoire une visite de médecine du travail tous les 5 ans, et chaque année pour les soignants",
+              "source": {
+                "label": "Plan thématique LFI « Santé »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/",
+                "date": "2026-10-30"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-sante-78",
+              "text": "Ouvrir un centre IVG dans chaque hôpital",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-sante-79",
+              "text": "Rendre la contraception gratuite, dont la pilule sans ordonnance dès 15 ans",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-sante-80",
+              "text": "Autoriser le diagnostic préimplantatoire des aneuploïdies (DPI-A)",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-sante-81",
+              "text": "Relever le coefficient géographique des hôpitaux d'Outre-mer, reconstruire les hôpitaux et créer une réserve sanitaire stratégique",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-sante-82",
+              "text": "Étendre l'AME à Mayotte, accélérer la construction du second hôpital de Mayotte et créer un CHU en Polynésie",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-sante-83",
+              "text": "Créer un service public du grand âge aux Antilles",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-sante-84",
+              "text": "Faire rembourser l'activité physique prescrite aux malades chroniques et rétablir le certificat médical annuel de sport pour les mineurs",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "education": {
           "status": "measures",
@@ -33225,9 +33665,86 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-education-60",
+              "text": "Porter l'EPS à 4 heures par semaine, recruter des professeurs d'EPS et créer une association sportive dans chaque école primaire",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-education-61",
+              "text": "Lancer un plan national d'urgence d'apprentissage de la natation",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-education-62",
+              "text": "Construire 400 classes de primaire en Guyane en dix ans et étendre le programme de réussite éducative à tous les Outre-mer",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-education-63",
+              "text": "Soutenir à la demande l'enseignement des langues et cultures régionales ultramarines, dont le créole à La Réunion, et enseigner l'histoire des Outre-mer",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-education-64",
+              "text": "Abaisser de 384 à 320 heures le service des enseignants du supérieur sans recherche et accorder un congé de recherche d'un an tous les sept ans",
+              "source": {
+                "label": "Plan thématique LFI « Enseignement supérieur et recherche »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+                "date": "2026-10-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-education-65",
+              "text": "Élargir le programme PAUSE d'accueil des étudiants et chercheurs réfugiés",
+              "source": {
+                "label": "Plan thématique LFI « Enseignement supérieur et recherche »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+                "date": "2026-10-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-education-66",
+              "text": "Renforcer le contrôle public des établissements privés sous contrat et relancer l'enseignement laïque de la liberté de conscience",
+              "source": {
+                "label": "Plan thématique LFI « Laïcité »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/laicite/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "logement": {
           "status": "measures",
@@ -33561,9 +34078,20 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "melenchon-logement-31",
+              "text": "Construire au moins 5 000 logements sociaux par an à La Réunion",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-14"
         },
         "securite-justice": {
           "status": "measures",
@@ -34073,9 +34601,75 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-securite-justice-47",
+              "text": "Instaurer un certificat anti-discrimination obligatoire pour les policiers",
+              "source": {
+                "label": "LCP, « Ce qui change dans le nouveau programme de Jean-Luc Mélenchon », 06/11/2026",
+                "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+                "date": "2026-11-06"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-securite-justice-48",
+              "text": "Étendre les « téléphones grave danger » et bracelets anti-rapprochement et réduire le délai d'audience après plainte pour violences conjugales",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-securite-justice-49",
+              "text": "Créer une autorité administrative indépendante recueillant et sanctionnant les violences dans le sport, avec un référent par association",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-securite-justice-50",
+              "text": "Mettre fin à l'expérimentation de la vidéosurveillance algorithmique",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-securite-justice-51",
+              "text": "Créer une commission Vérité-Justice-Réconciliation en Kanaky, fermer le Camp-Est, amnistier et rapatrier les militants kanak détenus",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-securite-justice-52",
+              "text": "Renforcer justice, police et douanes contre le trafic de cocaïne via la Guyane et les Antilles et contre la méthamphétamine en Polynésie",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "immigration": {
           "status": "measures",
@@ -34255,9 +34849,31 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-immigration-17",
+              "text": "Supprimer le titre de séjour territorialisé de Mayotte et y rétablir le droit du sol",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-immigration-18",
+              "text": "Accueillir dans les centres nationaux les sportifs étrangers empêchés de s'entraîner dans leur pays",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -34649,14 +35265,14 @@
             },
             {
               "id": "melenchon-ecologie-energie-37",
-              "text": "Protéger strictement 10 % des zones maritimes et des fonds marins d'ici 2030 (accord LFI-Écologistes)",
+              "text": "Protéger 30 % de l'espace maritime et 30 % des terres d'ici 2030, dont 10 % des zones maritimes et des fonds marins en protection stricte",
               "source": {
-                "label": "Vert, « Ce que contient l'accord entre Les Écologistes et La France insoumise pour la présidentielle », 01/12/2026",
-                "url": "https://vert.eco/politique/guerre-en-ukraine-climat-ce-que-contient-laccord-entre-les-ecologistes-et-la-france-insoumise-pour-la-presidentielle/",
-                "date": "2026-12-01"
+                "label": "Plan thématique LFI « Mer »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+                "date": "2026-11-23"
               },
               "addedAt": "2026-12-07",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-14"
             },
             {
               "id": "melenchon-ecologie-energie-38",
@@ -34932,9 +35548,152 @@
               },
               "addedAt": "2026-12-09",
               "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "melenchon-ecologie-energie-63",
+              "text": "Supprimer le plafonnement du budget des agences de l'eau, leur affecter 100 % des redevances et les transformer en agences du cycle de l'eau",
+              "source": {
+                "label": "Plan thématique LFI « Eau »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+                "date": "2026-12-01"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-64",
+              "text": "Interdire les coupures et les réductions de débit d'eau",
+              "source": {
+                "label": "Plan thématique LFI « Eau »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+                "date": "2026-12-01"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-65",
+              "text": "Instaurer un moratoire sur l'osmose inverse, un audit anticorruption de l'eau tous les cinq ans et une réserve citoyenne de l'eau",
+              "source": {
+                "label": "Plan thématique LFI « Eau »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+                "date": "2026-12-01"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-66",
+              "text": "Déclarer d'intérêt national la rénovation des réseaux d'eau de Guadeloupe et Martinique, annuler les dettes d'eau des usagers et créer un plan ORSEC-eau",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-67",
+              "text": "Créer un fonds public de calamités Outre-mer, un plan ouragans aux Antilles, une détection précoce des tsunamis et un plan contre les sargasses",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-68",
+              "text": "Atteindre 5 GW d'énergie hydrolienne en 2050",
+              "source": {
+                "label": "Plan thématique LFI « Mer »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+                "date": "2026-11-23"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-69",
+              "text": "Électrifier tous les quais des ports d'ici 2030 et consacrer au moins 150 M€ des recettes du marché carbone européen à la décarbonation maritime dès 2027",
+              "source": {
+                "label": "Plan thématique LFI « Mer »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+                "date": "2026-11-23"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-70",
+              "text": "Constituer une flotte stratégique d'environ 1 Mt sous pavillon français et créer une prime à la casse pour les navires de plus de 30 ans",
+              "source": {
+                "label": "Plan thématique LFI « Mer »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+                "date": "2026-11-23"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-71",
+              "text": "Interdire le mouillage des yachts de plus de 50 m dans les eaux françaises, sauf raison de sécurité",
+              "source": {
+                "label": "Plan thématique LFI « Mer »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+                "date": "2026-11-23"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-72",
+              "text": "Combler le déficit annuel d'environ 10 M€ de l'Ifremer, moderniser Nautile et Victor 6000 d'ici 2035 et remplacer L'Atalante par un navire hybride à voile",
+              "source": {
+                "label": "Plan thématique LFI « Mer »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+                "date": "2026-11-23"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-73",
+              "text": "Transférer 250 000 ha à la Collectivité de Guyane et 400 000 ha aux peuples autochtones, et lutter contre l'orpaillage illégal",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-74",
+              "text": "Financer à 100 % la réfection de la piste de l'aéroport Aimé-Césaire et rétablir un train express à La Réunion",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-75",
+              "text": "Mettre fin au ski sur glacier au printemps et rendre contraignant le plan d'adaptation climatique du sport",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-14"
         },
         "agriculture": {
           "status": "measures",
@@ -35257,9 +36016,86 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-agriculture-30",
+              "text": "Servir au moins 50 % de repas végétariens dans la restauration collective d'ici 2032, avec au moins un menu végétarien hebdomadaire",
+              "source": {
+                "label": "Plan thématique LFI « Condition animale »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/condition-animale/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-agriculture-31",
+              "text": "Limiter le transport d'animaux vivants à 8 h (4 h pour les plus fragiles) et l'interdire sous 5 °C ou au-dessus de 25 °C",
+              "source": {
+                "label": "Plan thématique LFI « Condition animale »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/condition-animale/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-agriculture-32",
+              "text": "Interdire le transport des animaux non sevrés et l'abattage des femelles gestantes au-delà de 40 % de la gestation",
+              "source": {
+                "label": "Plan thématique LFI « Condition animale »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/condition-animale/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-agriculture-33",
+              "text": "Supprimer le délai de cinq ans pour retirer un terrain d'une ACCA et prévoir un poste vétérinaire dans chaque centre de soins de la faune",
+              "source": {
+                "label": "Plan thématique LFI « Condition animale »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/condition-animale/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-agriculture-34",
+              "text": "Créer une aide directe à l'hectare pour les cultures vivrières et une assurance-récolte publique aux Antilles",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-agriculture-35",
+              "text": "Cartographier gratuitement les sols contaminés au chlordécone, orienter les cultures selon la contamination et indemniser les agriculteurs",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-agriculture-36",
+              "text": "Définir la pêche artisanale comme celle des navires de moins de 12 m pratiquant les arts dormants, armateur à bord",
+              "source": {
+                "label": "Plan thématique LFI « Mer »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+                "date": "2026-11-23"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "institutions": {
           "status": "measures",
@@ -35574,14 +36410,14 @@
             },
             {
               "id": "melenchon-institutions-30",
-              "text": "Organiser l'accès de la Kanaky-Nouvelle-Calédonie à l'indépendance au 1er janvier 2028 par référendum national puis consultation locale",
+              "text": "Organiser un référendum national en septembre 2027 puis une consultation locale en décembre 2027 pour l'indépendance de la Kanaky au 1er janvier 2028",
               "source": {
-                "label": "L'Avenir en commun 2027, partie 5, chap. 1 « Le pouvoir au peuple »",
-                "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
-                "date": "2026-11-07"
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
               },
               "addedAt": "2026-12-07",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-14"
             },
             {
               "id": "melenchon-institutions-31",
@@ -35626,9 +36462,75 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-institutions-37",
+              "text": "Appliquer la loi de 1905 sur tout le territoire et abroger ses modifications ultérieures contraires à ses principes",
+              "source": {
+                "label": "Plan thématique LFI « Laïcité »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/laicite/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-institutions-38",
+              "text": "Interdire les hommages nationaux dans les lieux de culte et refuser le titre de chanoine de Latran pour le chef de l'État",
+              "source": {
+                "label": "Plan thématique LFI « Laïcité »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/laicite/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-institutions-39",
+              "text": "Lancer un plan de formation des agents publics à la laïcité",
+              "source": {
+                "label": "Plan thématique LFI « Laïcité »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/laicite/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-institutions-40",
+              "text": "Abroger l'alinéa 5 de l'article 73 de la Constitution et consulter les assemblées réunionnaises sur l'évolution institutionnelle",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-institutions-41",
+              "text": "Instaurer un code électoral et la parité dans les fédérations sportives, et une consultation citoyenne avant toute candidature à un grand événement sportif",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-institutions-42",
+              "text": "Numériser les archives ultramarines et rapatrier les archives physiques conservées à Aix-en-Provence",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "europe-defense": {
           "status": "measures",
@@ -36215,9 +37117,75 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "melenchon-europe-defense-54",
+              "text": "Rendre les atolls de Moruroa et Fangataufa à la Polynésie et reconnaître la responsabilité de l'État dans les 193 essais nucléaires",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-europe-defense-55",
+              "text": "Ratifier la convention 169 de l'OIT et défendre les fonds européens des régions ultrapériphériques, le POSEI et l'article 349 du TFUE",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-europe-defense-56",
+              "text": "Étendre les programmes Extraplac et Polyplac pour revendiquer les fonds marins au-delà de 200 milles",
+              "source": {
+                "label": "Plan thématique LFI « Mer »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+                "date": "2026-11-23"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-europe-defense-57",
+              "text": "Évoquer un État binational égalitaire comme option pour Israël et la Palestine",
+              "source": {
+                "label": "LCP, « Ce qui change dans le nouveau programme de Jean-Luc Mélenchon », 06/11/2026",
+                "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+                "date": "2026-11-06"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-europe-defense-58",
+              "text": "Retirer de la politique internationale française la référence au « choc des civilisations »",
+              "source": {
+                "label": "Plan thématique LFI « Laïcité »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/laicite/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-europe-defense-59",
+              "text": "Maintenir le financement des organisations féministes à l'étranger (fonds de soutien aux organisations féministes)",
+              "source": {
+                "label": "Plan thématique LFI « Féminisme »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+                "date": "2026-11-24"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-07"
+          "checkedAt": "2026-12-14"
         },
         "numerique-societe": {
           "status": "measures",
@@ -36903,9 +37871,130 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "melenchon-numerique-societe-66",
+              "text": "Porter le Pass Sport à 200 € et l'étendre aux 3-18 ans et aux adultes à faibles revenus",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-67",
+              "text": "Faire prendre en charge par l'État le fonctionnement des piscines publiques dans un plan de construction et de rénovation des équipements sportifs",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-68",
+              "text": "Ouvrir les équipements sportifs scolaires aux associations et généraliser les conventions pluriannuelles avec les associations sportives",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-69",
+              "text": "Créer un statut du bénévole associatif ouvrant des droits à la retraite et à la formation, et un congé bénévole",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-70",
+              "text": "Interdire le naming des équipements sportifs financés par l'argent public et leur délégation à des opérateurs privés",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-71",
+              "text": "Partager à égalité les droits TV entre clubs, diffuser en clair au moins un match par jour et créer une chaîne publique du sport sur la TNT",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-72",
+              "text": "Lever les interdictions de signes religieux dans le sport et les piscines, dans le respect des règles de sécurité et d'hygiène",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-73",
+              "text": "Aligner contrats, moyens et primes des sportives sur ceux des sportifs représentant la France",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-74",
+              "text": "Conditionner les financements des JO d'hiver 2030 à des garanties sociales et environnementales et abroger leur loi d'exception",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-75",
+              "text": "Renforcer l'AFLD, réguler les compléments alimentaires et encadrer l'e-sport",
+              "source": {
+                "label": "Plan thématique LFI « Défendre un sport populaire »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-76",
+              "text": "Développer une filière cinéma à La Réunion",
+              "source": {
+                "label": "Plan thématique LFI « Faire des Outre-mer des avant-gardes »",
+                "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-08"
+          "checkedAt": "2026-12-14"
         }
       }
     },
@@ -42293,6 +43382,17 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "retailleau-pouvoir-achat-22",
+              "text": "Supprimer les 35 heures et laisser chaque entreprise fixer sa durée du travail",
+              "source": {
+                "label": "Le JDD, entretien avec Bruno Retailleau",
+                "url": "https://www.lejdd.fr/politique/bruno-retailleau-a-propos-de-david-lisnard-le-candidat-dont-je-me-sens-le-plus-proche-191220",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ],
           "checkedAt": "2026-12-07"
@@ -51628,7 +52728,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-pouvoir-achat-1",
@@ -51643,14 +52743,14 @@
             },
             {
               "id": "villepin-pouvoir-achat-2",
-              "text": "Garantir aux ménages, via des contrats pour différence, un prix de l'électricité proche du coût de production du parc français pour 95 % de leur facture",
+              "text": "Garantir aux ménages, via des contrats pour différence, un prix de l'électricité proche du coût de production du parc français pour 95 % de la facture, soit environ 15 % de baisse",
               "source": {
-                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 12, proposition 116 (présenté le 20/11/2026)",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
-                "date": "2026-11-20"
+                "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
+                "url": "https://lafrancehumaniste.fr/programme/economie.html",
+                "date": "2026-12-14"
               },
               "addedAt": "2026-12-05",
-              "updatedAt": "2026-12-05"
+              "updatedAt": "2026-12-14"
             },
             {
               "id": "villepin-pouvoir-achat-3",
@@ -51775,14 +52875,14 @@
             },
             {
               "id": "villepin-pouvoir-achat-14",
-              "text": "Conclure avec les entreprises de plus de 1 000 salariés des contrats d'intérêt général regroupant les aides publiques, conditionnés à des engagements (seniors, alternance, carbone, R&D)",
+              "text": "Conclure avec les entreprises de plus de 1 000 salariés des contrats d'intérêt général conditionnant les aides (seniors, handicap, alternance, carbone, R&D, cessions hors Europe)",
               "source": {
-                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 23, proposition 240 (présenté le 20/11/2026)",
+                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 23",
                 "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
                 "date": "2026-11-20"
               },
               "addedAt": "2026-12-05",
-              "updatedAt": "2026-12-05"
+              "updatedAt": "2026-12-14"
             },
             {
               "id": "villepin-pouvoir-achat-15",
@@ -51849,12 +52949,34 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "villepin-pouvoir-achat-21",
+              "text": "Porter la part de l'industrie de 10 à 14 % de la valeur ajoutée",
+              "source": {
+                "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
+                "url": "https://lafrancehumaniste.fr/programme/economie.html",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "villepin-pouvoir-achat-22",
+              "text": "Mettre en œuvre la directive européenne de 2023 sur la transparence des salaires",
+              "source": {
+                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 18",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html",
+                "date": "2026-11-20"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-finances-publiques-1",
@@ -51976,12 +53098,34 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "villepin-finances-publiques-12",
+              "text": "Réduire le déficit d'environ 0,5 point de PIB par an, pour dégager 125 Md€ d'ici 2031",
+              "source": {
+                "label": "La France humaniste, chronique « Big Bang : la règle républicaine »",
+                "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+                "date": "2026-08-28"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "villepin-finances-publiques-13",
+              "text": "Renforcer la lutte contre la fraude pour 2,5 Md€ de recettes supplémentaires",
+              "source": {
+                "label": "La France humaniste, chronique « Big Bang : la règle républicaine »",
+                "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+                "date": "2026-08-28"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-sante-1",
@@ -52163,7 +53307,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-education-1",
@@ -52488,7 +53632,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-logement-1",
@@ -52577,12 +53721,23 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "villepin-logement-9",
+              "text": "Faire juger les litiges de logement en trois mois",
+              "source": {
+                "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
+                "url": "https://lafrancehumaniste.fr/programme/economie.html",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-securite-justice-1",
@@ -52740,14 +53895,14 @@
             },
             {
               "id": "villepin-securite-justice-15",
-              "text": "Juger les viols devant des cours d'assises avec jurés populaires",
+              "text": "Juger les viols devant des cours d'assises avec jurés populaires et supprimer les ordonnances sur requête rendues sans que le défendeur soit entendu",
               "source": {
-                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 3, proposition 021 (présenté le 20/11/2026)",
+                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 3",
                 "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
                 "date": "2026-11-20"
               },
               "addedAt": "2026-12-05",
-              "updatedAt": "2026-12-05"
+              "updatedAt": "2026-12-14"
             },
             {
               "id": "villepin-securite-justice-16",
@@ -52814,12 +53969,23 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "villepin-securite-justice-22",
+              "text": "Informer automatiquement le juge aux affaires familiales de toute mise en examen ou condamnation d'un parent pour violences sur son enfant",
+              "source": {
+                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 15",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+                "date": "2026-11-20"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-immigration-1",
@@ -52834,14 +54000,14 @@
             },
             {
               "id": "villepin-immigration-2",
-              "text": "Conclure des traités bilatéraux liant visas et laissez-passer consulaires pour accroître les réadmissions, en priorisant les OQTF menaçant l'ordre public",
+              "text": "Conclure des traités bilatéraux liant visas et laissez-passer consulaires, prioriser les OQTF menaçant l'ordre public et financer le retour volontaire par l'investissement local",
               "source": {
-                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 6, proposition 053 (présenté le 20/11/2026)",
+                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 6",
                 "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
                 "date": "2026-11-20"
               },
               "addedAt": "2026-12-05",
-              "updatedAt": "2026-12-05"
+              "updatedAt": "2026-12-14"
             },
             {
               "id": "villepin-immigration-3",
@@ -52902,7 +54068,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-ecologie-energie-1",
@@ -53112,12 +54278,23 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "villepin-ecologie-energie-20",
+              "text": "Financer l'installation d'un million de pompes à chaleur et verser un dividende climatique",
+              "source": {
+                "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
+                "url": "https://lafrancehumaniste.fr/programme/economie.html",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-agriculture-1",
@@ -53310,7 +54487,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-institutions-1",
@@ -53597,12 +54774,34 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "villepin-institutions-27",
+              "text": "Mettre fin aux surtranspositions des directives européennes",
+              "source": {
+                "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
+                "url": "https://lafrancehumaniste.fr/programme/economie.html",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "villepin-institutions-28",
+              "text": "Appliquer le principe « une compétence, une collectivité, un impôt voté localement »",
+              "source": {
+                "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
+                "url": "https://lafrancehumaniste.fr/programme/economie.html",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-europe-defense-1",
@@ -53861,7 +55060,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "villepin-numerique-societe-1",
@@ -54313,6 +55512,28 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "villepin-numerique-societe-42",
+              "text": "Garantir à chaque enfant un « savoir-bouger » en fin de CM2 et lancer un plan « adolescentes en mouvement » contre la sédentarité",
+              "source": {
+                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 17",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+                "date": "2026-11-20"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "villepin-numerique-societe-43",
+              "text": "Rendre accessibles tous les équipements sportifs publics d'ici 2032 et étendre les missions des Maisons Sport-Santé",
+              "source": {
+                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 17",
+                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+                "date": "2026-11-20"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         }
@@ -54329,7 +55550,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-pouvoir-achat-1",
@@ -54396,12 +55617,23 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "zemmour-pouvoir-achat-7",
+              "text": "Porter de 35 % à 50 % la part des jeunes en emploi grâce à la réforme de l'école",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-finances-publiques-1",
@@ -54451,7 +55683,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-sante-1",
@@ -54545,7 +55777,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-education-1",
@@ -54590,12 +55822,45 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "zemmour-education-5",
+              "text": "Rétablir une sélection à l'entrée en sixième et en troisième",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "zemmour-education-6",
+              "text": "Rétablir les classes de niveau",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "zemmour-education-7",
+              "text": "Renforcer la concurrence entre écoles privées et publiques",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-logement-1",
@@ -54645,7 +55910,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-securite-justice-1",
@@ -54734,23 +55999,56 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "zemmour-securite-justice-9",
+              "text": "Instaurer une présomption de légitime défense pour les policiers",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "zemmour-securite-justice-10",
+              "text": "Augmenter le budget de la justice (montant non précisé)",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "zemmour-securite-justice-11",
+              "text": "Faire lever par la police, y compris par la force, les blocus de lycées",
+              "source": {
+                "label": "Reconquête, publication d'É. Zemmour à Colmar relayée sur parti-reconquete.fr (12/12/2026)",
+                "url": "https://www.parti-reconquete.fr/",
+                "date": "2026-12-12"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-immigration-1",
-              "text": "Réduire de 2 millions le nombre d'immigrés d'ici la fin du quinquennat (« immigration négative »)",
+              "text": "Réduire de 2 millions le nombre d'immigrés en un quinquennat : 450 000 condamnés, 240 000 chômeurs de longue durée, 300 000 au RSA et plus d'un million de clandestins",
               "source": {
-                "label": "Politique Matin, « Présidentielle 2027 : Zemmour confirme sa candidature sur TF1 et détaille ses premières mesures », 10/11/2026",
-                "url": "https://www.politiquematin.fr/zemmour-presidentielle-2027-confirme-candidature-tf1-programme-101126-2055",
-                "date": "2026-11-10"
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
               },
               "addedAt": "2026-12-05",
-              "updatedAt": "2026-12-05"
+              "updatedAt": "2026-12-14"
             },
             {
               "id": "zemmour-immigration-2",
@@ -54905,12 +56203,23 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "zemmour-immigration-16",
+              "text": "Ne plus renouveler systématiquement les visas",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-ecologie-energie-1",
@@ -54944,12 +56253,23 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "zemmour-ecologie-energie-4",
+              "text": "Supprimer les certificats d'économies d'énergie (CEE)",
+              "source": {
+                "label": "Europe 1, « Objectif Élysée 2027 : suppression de la CSG… les annonces fiscales d'Éric Zemmour »",
+                "url": "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-agriculture-1",
@@ -54999,7 +56319,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-09",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-institutions-1",
@@ -55055,12 +56375,45 @@
               },
               "addedAt": "2026-12-09",
               "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "zemmour-institutions-6",
+              "text": "Réduire le gouvernement à dix ministères, la remigration relevant du ministère de l'Intérieur",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "zemmour-institutions-7",
+              "text": "Supprimer par une seule loi toutes les surtranspositions françaises du droit européen",
+              "source": {
+                "label": "Reconquête, vidéo d'É. Zemmour relayée sur parti-reconquete.fr (13/12/2026)",
+                "url": "https://www.parti-reconquete.fr/",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "zemmour-institutions-8",
+              "text": "Faire valoir accord le silence de l'administration au bout de deux ou trois mois",
+              "source": {
+                "label": "Reconquête, vidéo d'É. Zemmour relayée sur parti-reconquete.fr (13/12/2026)",
+                "url": "https://www.parti-reconquete.fr/",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-europe-defense-1",
@@ -55110,7 +56463,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-08",
+          "checkedAt": "2026-12-14",
           "measures": [
             {
               "id": "zemmour-numerique-societe-1",
@@ -55210,6 +56563,17 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "zemmour-numerique-societe-10",
+              "text": "Interdire aux associations d'engager des poursuites pour délits de presse",
+              "source": {
+                "label": "Europe 1, direct « Objectif Élysée 2027 » avec Éric Zemmour, 26/11/2026",
+                "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-14",
+              "updatedAt": "2026-12-14"
             }
           ]
         }
