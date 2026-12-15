@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-15",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -635,7 +635,7 @@
       "label": "Gabriel Attal",
       "sortName": "Attal",
       "party": "Renaissance",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-15",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -687,11 +687,12 @@
           }
         },
         {
-          "text": "1 000 € versés par l'État à chaque naissance sur un compte de capitalisation",
+          "text": "1 000 € versés par l'État à chaque naissance sur un compte de capitalisation bloqué jusqu'à la retraite, abondable sans impôt par parents et grands-parents jusqu'aux 18 ans (environ 50 000 € estimés au départ)",
           "modelled": false,
           "source": {
-            "label": "Gabriel Attal, présentation de sa proposition (LCP)",
-            "url": "https://lcp.fr/actualites/retraites-avant-le-debat-sur-la-suspension-de-la-reforme-gabriel-attal-prone-une"
+            "label": "attalpresident.fr, « 1 000 euros pour chaque bébé »",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe",
+            "date": "2026-12-12"
           }
         },
         {
@@ -749,12 +750,12 @@
           }
         },
         {
-          "text": "Confier la gestion du système de retraite aux partenaires sociaux",
+          "text": "Confier la gestion du système de retraite aux partenaires sociaux, avec une obligation d'équilibre",
           "modelled": false,
           "source": {
-            "label": "Campagne Attal – dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
-            "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
-            "date": "2026-12-02"
+            "label": "attalpresident.fr, « 1 000 euros pour chaque bébé »",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe",
+            "date": "2026-12-12"
           }
         },
         {
@@ -764,6 +765,15 @@
             "label": "attalpresident.fr – Vision économique (conférence de presse)",
             "url": "https://attalpresident.fr/actualites/gabriel-attal-vision-economique-liberer-innover-independance-france",
             "date": "2026-10-28"
+          }
+        },
+        {
+          "text": "Prévoir dans le système sans âge légal des protections pour les mères célibataires, les carrières hachées, les métiers pénibles et les carrières longues",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, « 1 000 euros pour chaque bébé »",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe",
+            "date": "2026-12-12"
           }
         }
       ],
@@ -1175,7 +1185,7 @@
       "label": "David Lisnard",
       "sortName": "Lisnard",
       "party": "Nouvelle Énergie",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1374,6 +1384,15 @@
             "label": "LCP, « À Lyon, David Lisnard fait le plein »",
             "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
             "date": "2026-12-13"
+          }
+        },
+        {
+          "text": "Rendre transmissible aux enfants une part de la retraite constituée par capitalisation",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Présidentielle 2027 : retraites, immigration, santé… que propose David Lisnard ? »",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+            "date": "2026-12-14"
           }
         }
       ]
@@ -1831,7 +1850,7 @@
       "label": "Bruno Retailleau",
       "sortName": "Retailleau",
       "party": "Les Républicains",
-      "updatedAt": "2026-12-07",
+      "updatedAt": "2026-12-15",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -1940,12 +1959,12 @@
           }
         },
         {
-          "text": "Capitalisation partielle financée par des cotisations salariales et patronales",
+          "text": "Créer pour les nouveaux entrants une part de capitalisation de 25 à 30 % de la retraite, financée par 0,5 point de cotisation salariale et 0,5 point patronale issus des baisses de cotisations",
           "modelled": false,
           "source": {
-            "label": "Var-Actu, synthèse des programmes retraite, 19/11/2026",
-            "url": "https://www.varactu.fr/retraite-a-60-62-ou-65-ans-voici-ce-qui-pourrait-changer-selon-le-prochain-president/",
-            "date": "2026-11-19"
+            "label": "Public Sénat, « Reculer ou avancer l'âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats »",
+            "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
+            "date": "2026-09-30"
           }
         },
         {

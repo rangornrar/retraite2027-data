@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-14"
+MAJ = "2026-12-15"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -94,13 +94,13 @@ cand("attal", {"csgSalary": v({"rate": .092, "deductible": .068, "crds": .005, "
       src("attalpresident.fr, entretien au Télégramme", "https://attalpresident.fr/actualites/dans-le-telegramme-gabriel-attal-veut-un-choc-de-salaires-et-instaurer-le-droit-au-brut", "2026-07-22")),
     m("REVENU", "Pensions alimentaires reçues pour les enfants exclues du revenu imposable du parent qui les perçoit", False,
       src("attalpresident.fr, mesures pour les familles monoparentales", "https://attalpresident.fr/actualites/gabriel-attal-annonce-ses-premieres-mesures-pour-les-familles-monoparentales-a-la-premiere-universite-d-ete", "2026-08-28")),
-    m("PATRIMOINE", "Exonération totale de plus-value pendant deux ans sur la vente de résidences secondaires ; statut fiscal du bailleur privé avec amortissement élargi contre un engagement de location", False, S_ATTAL_SO),
+    m("PATRIMOINE", "Exonération totale de plus-value pendant deux ans sur toute vente de logement (et non plus seulement les résidences secondaires) ; statut fiscal du bailleur privé avec amortissement élargi contre un engagement de location", False, S_ATTAL_DP),
     m("PATRIMOINE", "Donations des grands-parents aux petits-enfants exonérées jusqu'à 100 000 €, comme celles des parents aux enfants", False, S_ATTAL_DP),
     m("PATRIMOINE", "Pacte Dutreil sanctuarisé ; cadre fiscal des dons aux associations maintenu ; incitations fiscales pour les cédants agricoles", False,
       src("attalpresident.fr, Attal face aux petits patrons (LCI)", "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci", "2026-11-12")),
     m("SOCIETES", "Loi de programmation économique, fiscale et énergétique sur dix ans votée dès 2027, garantissant le crédit d'impôt recherche et le pacte Dutreil", False, S_ATTAL_FIS),
-    m("SOCIETES", "Suppression de plusieurs taxes adoptées depuis la dissolution de 2024 (liste non publiée)", False,
-      src("attalpresident.fr, mesure « aucune hausse d'impôts »", "https://attalpresident.fr/programme/mesures/aucune-hausse-impots", "2026-07-03")),
+    m("SOCIETES", "Revenir sur les hausses de fiscalité votées depuis la dissolution de 2024, dont celle de la taxe sur les billets d'avion (liste complète non publiée)", False,
+      src("attalpresident.fr, Grand oral du tourisme", "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme", "2026-12-14")),
     m("SOCIETES", "Crédit d'impôt productivité pour l'adoption de l'intelligence artificielle par les PME et ETI, sans taux", False,
       src("attalpresident.fr, Rencontres de l'avenir de Saint-Raphaël", "https://attalpresident.fr/actualites/gabriel-attal-rencontres-avenir-saint-raphael-france-premiere-puissance-europe-dix-ans", "2026-11-08")),
     m("SOCIETES", "Prélèvement de 2 % des revenus réalisés en France par les réseaux sociaux, affecté à la santé mentale des jeunes", False,
@@ -460,8 +460,8 @@ cand("retailleau", {"c3s": v(None, S_RET), "cvae": v(None, S_RET), "cfeIndustria
     m("PATRIMOINE", "Dons familiaux exonérés jusqu'à 150 000 € pour les moins de 30 ans pendant trois ans", False, pt("Projet logement")),
     m("REVENU", "Intérêts d'emprunt immobilier déductibles à 50 % au premier enfant, 75 % au deuxième, 100 % au troisième ; donations exonérées jusqu'à 100 000 € pour les moins de 40 ans", False,
       src("Yahoo Finance, « Trois enfants, zéro intérêt sur votre crédit immobilier », 03/11/2026", "https://fr.finance.yahoo.com/actualites/trois-enfants-z%C3%A9ro-int%C3%A9r%C3%AAt-cr%C3%A9dit-082625050.html", "2026-11-03")),
-    m("REVENU", "Revenu familial de 240 € par mois et par enfant dès le premier, remplaçant douze dispositifs dont le quotient familial (non modélisé : l'app garde le quotient familial)", False,
-      src("Kohen Avocats, synthèse des propositions sur l'impôt sur le revenu, 29/11/2026", "https://kohenavocats.com/impot-sur-le-revenu-exoneration-moins-30-ans-14-tranches-quotient-familial-presidentielle-2027-candidats-constitution/", "2026-11-29")),
+    m("REVENU", "Revenu familial de 240 € par mois et par enfant dès le premier, doublé pour le troisième enfant mineur (480 €, soit 960 € par mois pour trois enfants), remplaçant douze dispositifs dont le quotient familial (non modélisé : l'app garde le quotient familial)", False,
+      src("Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie", "https://votons-2027.fr/candidats/retailleau/programme/economie", "2026-12-06")),
     m("REVENU", "Exonérer de cotisations salariales et patronales (hors CSG-CRDS) les heures au-delà d'un seuil « zéro cotisation » de 1 623 heures par an, avec annualisation", False, src("Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie", "https://votons-2027.fr/candidats/retailleau/programme/economie", "2026-12-06")),
     m("SOCIETES", "Supprimer le forfait social sur l'intéressement et l'épargne retraite, maintenu à 20 % sur la participation obligatoire", False, src("Les Républicains, livret « Produire plus : nos propositions pour la France »", "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf", "2026-02-01")),
     m("SOCIETES", "Instaurer un suramortissement fiscal des investissements industriels productifs", False, src("Les Républicains, livret « Produire plus : nos propositions pour la France »", "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf", "2026-02-01")),
@@ -654,7 +654,7 @@ C['philippot']["measures"] += [
 ]
 C['polony']["measures"] += [
     m("SOCIETES", "Taxer les gains de l'intelligence artificielle et de la robotisation reversés en dividendes, le produit finançant notamment les retraites ; taux non publié", False, src("npolony.fr, « 15 mesures » (décembre 2026)", "https://www.npolony.fr/projet/mesures", "2026-12-10")),
-    m("PATRIMOINE", "Taxer davantage les héritages au-delà d'un million d'euros ; barème non publié", False, src("Le JDD, « Présidentielle : le programme de Natacha Polony, entre gaullisme et social-démocratie danoise », 10/12/2026", "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043", "2026-12-10")),
+    m("PATRIMOINE", "Dégager 5 Md€ de recettes par la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros ; barème non publié", False, src("npolony.fr, « 15 mesures » (programme-mesures.pdf, v1.0, décembre 2026)", "https://www.npolony.fr/projet/mesures/programme-mesures.pdf", "2026-12-10")),
 ]
 C['attal']["measures"] += [
     m("REVENU", "Précision du 10/12/2026 : CSG supprimée sur les salaires inférieurs à 3 000 € brut par mois à partir de l'été 2027, gain net allant jusqu'à 270 € par mois", False, src("attalpresident.fr, intelligence artificielle et salaires", "https://attalpresident.fr/actualites/intelligence-artificielle-gabriel-attal-salaires", "2026-12-10")),
@@ -702,6 +702,31 @@ C['retailleau']["measures"].append(m("SOCIETES", "Le 13/12/2026, baisse annoncé
     src("Le JDD, entretien avec Bruno Retailleau", "https://www.lejdd.fr/politique/bruno-retailleau-a-propos-de-david-lisnard-le-candidat-dont-je-me-sens-le-plus-proche-191220", "2026-12-13")))
 C['polony']["measures"].append(m("REVENU", "Financer la hausse des salaires par la suppression de niches fiscales et d'aides aux entreprises et une taxation accrue des très hauts revenus, gros héritages, capital et retraités aisés", False,
     src("Politique Matin, passage de N. Polony sur franceinfo le 12/12/2026", "https://www.politiquematin.fr/natacha-polony-franceinfo-250-euros-salaires-csg-12-decembre-2026", "2026-12-12")))
+
+# Revue et veille du 15/12/2026 (revue d'Attal, Batho, Becht, Polony, Retailleau ; veille)
+S_POL_15 = src("npolony.fr, « 15 mesures » (programme-mesures.pdf, v1.0, décembre 2026)", "https://www.npolony.fr/projet/mesures/programme-mesures.pdf", "2026-12-10")
+S_POL_OM = src("npolony.fr, livre « Outre-mer » (version du 29/11/2026)", "https://www.npolony.fr/projet/outre-mer", "2026-11-29")
+C['polony']["measures"] += [
+    m("REVENU", "Réaliser 30 Md€ d'économies sur les niches fiscales ; liste des niches non publiée", False, S_POL_15),
+    m("PATRIMOINE", "Taxer plus fortement les multipropriétaires en zone tendue ; taux non publié", False, S_POL_15),
+    m("CONSOMMATION", "Supprimer progressivement l'octroi de mer sur les produits importés sans équivalent local, le maintenir sur ceux concurrençant la production locale, avec compensation des communes", False, S_POL_OM),
+    m("PRODUCTION", "Préserver les exonérations de cotisations LODEOM et exonérer de façon ciblée les heures supplémentaires au-delà d'un quota dans les petites entreprises ultramarines", False, S_POL_OM),
+]
+C['becht']["measures"].append(m("PATRIMOINE", "Ne plus alourdir l'impôt de ceux qui investissent (sans mesure chiffrée)", False, S_BECHT(4)))
+S_ATTAL_AK = src("attalpresident.fr, présentation du programme économique (Aktionnaire)", "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique", "2026-12-11")
+C['attal']["measures"] += [
+    m("PATRIMOINE", "Opposition à la taxe Zucman ; viser une taxation minimale internationale des grandes fortunes et un mécanisme pour les quelque 18 000 foyers très aisés sans impôt sur le revenu", False, S_ATTAL_AK),
+    m("PATRIMOINE", "Exonération totale de plus-value pour une cession agricole à un jeune installé, abattement majoré pour un bail long consenti à un jeune, « pacte fiscal de transmission » (sans chiffres)", False,
+      src("Réussir, propositions des candidats sur l'installation (débat Agridées, représentante de la campagne)", "https://www.reussir.fr/articles/presidentielle-2027-quelles-propositions-des-candidats-sur-linstallation-et-la-viabilite", "2026-12-02")),
+]
+C['retailleau']["measures"] += [
+    m("PATRIMOINE", "Réformer les produits d'épargne : simplifier les supports et rendre la fiscalité plus incitative pour l'investissement productif de long terme, sans taux publié", False,
+      src("Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie", "https://votons-2027.fr/candidats/retailleau/programme/economie", "2026-12-06")),
+    m("CONSOMMATION", "Conserver l'octroi de mer lorsqu'une différence de taux est économiquement justifiée, avec une évaluation systématique de son effet sur les prix", False,
+      src("Outremers le mag, réponses de Bruno Retailleau", "https://www.outremerlemag.fr/politique/1057-presidentielle-2027-reponses-de-bruno-retailleau", "2026-09-10")),
+]
+C['lisnard']["measures"].append(m("CONSOMMATION", "Supprimer la part de l'État dans l'accise sur l'électricité", False,
+    src("LCP, « Présidentielle 2027 : retraites, immigration, santé… que propose David Lisnard ? »", "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "2026-12-14")))
 
 ids_retraite = [s["id"] for s in json.load(open(sys.argv[2], encoding="utf-8"))["scenarios"] if s["type"] == "candidate"]
 manquants = set(ids_retraite) - set(C); en_trop = set(C) - set(ids_retraite)

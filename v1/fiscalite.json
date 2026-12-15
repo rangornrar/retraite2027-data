@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-15",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -472,12 +472,12 @@
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Exonération totale de plus-value pendant deux ans sur la vente de résidences secondaires ; statut fiscal du bailleur privé avec amortissement élargi contre un engagement de location",
+          "text": "Exonération totale de plus-value pendant deux ans sur toute vente de logement (et non plus seulement les résidences secondaires) ; statut fiscal du bailleur privé avec amortissement élargi contre un engagement de location",
           "modelled": false,
           "source": {
-            "label": "attalpresident.fr, entretien à Sud Ouest",
-            "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
-            "date": "2026-11-11"
+            "label": "Campagne Attal, dossier de presse « Prenons un temps d'avance : les 20 mesures principales »",
+            "url": "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf",
+            "date": "2026-12-02"
           }
         },
         {
@@ -512,12 +512,12 @@
         },
         {
           "theme": "SOCIETES",
-          "text": "Suppression de plusieurs taxes adoptées depuis la dissolution de 2024 (liste non publiée)",
+          "text": "Revenir sur les hausses de fiscalité votées depuis la dissolution de 2024, dont celle de la taxe sur les billets d'avion (liste complète non publiée)",
           "modelled": false,
           "source": {
-            "label": "attalpresident.fr, mesure « aucune hausse d'impôts »",
-            "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
-            "date": "2026-07-03"
+            "label": "attalpresident.fr, Grand oral du tourisme",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme",
+            "date": "2026-12-14"
           }
         },
         {
@@ -598,6 +598,26 @@
             "label": "attalpresident.fr, déplacement dans la Manche",
             "url": "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut",
             "date": "2026-12-10"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Opposition à la taxe Zucman ; viser une taxation minimale internationale des grandes fortunes et un mécanisme pour les quelque 18 000 foyers très aisés sans impôt sur le revenu",
+          "modelled": false,
+          "source": {
+            "label": "attalpresident.fr, présentation du programme économique (Aktionnaire)",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonération totale de plus-value pour une cession agricole à un jeune installé, abattement majoré pour un bail long consenti à un jeune, « pacte fiscal de transmission » (sans chiffres)",
+          "modelled": false,
+          "source": {
+            "label": "Réussir, propositions des candidats sur l'installation (débat Agridées, représentante de la campagne)",
+            "url": "https://www.reussir.fr/articles/presidentielle-2027-quelles-propositions-des-candidats-sur-linstallation-et-la-viabilite",
+            "date": "2026-12-02"
           }
         }
       ]
@@ -1801,6 +1821,16 @@
             "url": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
             "date": "2026-12-13"
           }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer la part de l'État dans l'accise sur l'électricité",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Présidentielle 2027 : retraites, immigration, santé… que propose David Lisnard ? »",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+            "date": "2026-12-14"
+          }
         }
       ]
     },
@@ -2467,12 +2497,12 @@
         },
         {
           "theme": "REVENU",
-          "text": "Revenu familial de 240 € par mois et par enfant dès le premier, remplaçant douze dispositifs dont le quotient familial (non modélisé : l'app garde le quotient familial)",
+          "text": "Revenu familial de 240 € par mois et par enfant dès le premier, doublé pour le troisième enfant mineur (480 €, soit 960 € par mois pour trois enfants), remplaçant douze dispositifs dont le quotient familial (non modélisé : l'app garde le quotient familial)",
           "modelled": false,
           "source": {
-            "label": "Kohen Avocats, synthèse des propositions sur l'impôt sur le revenu, 29/11/2026",
-            "url": "https://kohenavocats.com/impot-sur-le-revenu-exoneration-moins-30-ans-14-tranches-quotient-familial-presidentielle-2027-candidats-constitution/",
-            "date": "2026-11-29"
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
           }
         },
         {
@@ -2623,6 +2653,26 @@
             "label": "Le JDD, entretien avec Bruno Retailleau",
             "url": "https://www.lejdd.fr/politique/bruno-retailleau-a-propos-de-david-lisnard-le-candidat-dont-je-me-sens-le-plus-proche-191220",
             "date": "2026-12-13"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Réformer les produits d'épargne : simplifier les supports et rendre la fiscalité plus incitative pour l'investissement productif de long terme, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie",
+            "url": "https://votons-2027.fr/candidats/retailleau/programme/economie",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Conserver l'octroi de mer lorsqu'une différence de taux est économiquement justifiée, avec une évaluation systématique de son effet sur les prix",
+          "modelled": false,
+          "source": {
+            "label": "Outremers le mag, réponses de Bruno Retailleau",
+            "url": "https://www.outremerlemag.fr/politique/1057-presidentielle-2027-reponses-de-bruno-retailleau",
+            "date": "2026-09-10"
           }
         }
       ]
@@ -4719,6 +4769,16 @@
             "url": "https://becht2027.fr/chapitre/partie-9/",
             "date": "2026-09-24"
           }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Ne plus alourdir l'impôt de ceux qui investissent (sans mesure chiffrée)",
+          "modelled": false,
+          "source": {
+            "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 4",
+            "url": "https://becht2027.fr/chapitre/partie-4/",
+            "date": "2026-09-24"
+          }
         }
       ]
     },
@@ -5032,11 +5092,11 @@
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Taxer davantage les héritages au-delà d'un million d'euros ; barème non publié",
+          "text": "Dégager 5 Md€ de recettes par la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros ; barème non publié",
           "modelled": false,
           "source": {
-            "label": "Le JDD, « Présidentielle : le programme de Natacha Polony, entre gaullisme et social-démocratie danoise », 10/12/2026",
-            "url": "https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043",
+            "label": "npolony.fr, « 15 mesures » (programme-mesures.pdf, v1.0, décembre 2026)",
+            "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
             "date": "2026-12-10"
           }
         },
@@ -5048,6 +5108,46 @@
             "label": "Politique Matin, passage de N. Polony sur franceinfo le 12/12/2026",
             "url": "https://www.politiquematin.fr/natacha-polony-franceinfo-250-euros-salaires-csg-12-decembre-2026",
             "date": "2026-12-12"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Réaliser 30 Md€ d'économies sur les niches fiscales ; liste des niches non publiée",
+          "modelled": false,
+          "source": {
+            "label": "npolony.fr, « 15 mesures » (programme-mesures.pdf, v1.0, décembre 2026)",
+            "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Taxer plus fortement les multipropriétaires en zone tendue ; taux non publié",
+          "modelled": false,
+          "source": {
+            "label": "npolony.fr, « 15 mesures » (programme-mesures.pdf, v1.0, décembre 2026)",
+            "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer progressivement l'octroi de mer sur les produits importés sans équivalent local, le maintenir sur ceux concurrençant la production locale, avec compensation des communes",
+          "modelled": false,
+          "source": {
+            "label": "npolony.fr, livre « Outre-mer » (version du 29/11/2026)",
+            "url": "https://www.npolony.fr/projet/outre-mer",
+            "date": "2026-11-29"
+          }
+        },
+        {
+          "theme": "PRODUCTION",
+          "text": "Préserver les exonérations de cotisations LODEOM et exonérer de façon ciblée les heures supplémentaires au-delà d'un quota dans les petites entreprises ultramarines",
+          "modelled": false,
+          "source": {
+            "label": "npolony.fr, livre « Outre-mer » (version du 29/11/2026)",
+            "url": "https://www.npolony.fr/projet/outre-mer",
+            "date": "2026-11-29"
           }
         }
       ]
