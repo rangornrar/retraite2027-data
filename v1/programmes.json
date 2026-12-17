@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-16",
+  "publishedAt": "2026-12-17",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -19995,7 +19995,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "finances-publiques": {
           "status": "measures",
@@ -20045,7 +20045,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "sante": {
           "status": "measures",
@@ -20128,7 +20128,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "education": {
           "status": "measures",
@@ -20156,7 +20156,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "logement": {
           "status": "measures",
@@ -20173,7 +20173,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "securite-justice": {
           "status": "measures",
@@ -20223,7 +20223,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "immigration": {
           "status": "measures",
@@ -20240,7 +20240,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -20356,7 +20356,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "agriculture": {
           "status": "measures",
@@ -20373,7 +20373,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "institutions": {
           "status": "measures",
@@ -20412,7 +20412,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "europe-defense": {
           "status": "measures",
@@ -20484,7 +20484,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "numerique-societe": {
           "status": "measures",
@@ -20534,7 +20534,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         }
       }
     },
@@ -20550,7 +20550,7 @@
         "pouvoir-achat": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "finances-publiques": {
           "status": "measures",
@@ -20631,9 +20631,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-finances-publiques-8",
+              "text": "Présenter publiquement le budget et rendre ses débats accessibles aux citoyens",
+              "source": {
+                "label": "Polradar, fiche « Présenter publiquement le budget et rendre ses débats accessibles » (Clara Egger)",
+                "url": "https://polradar.fr/mesures/egger-rendre-debat-budget-accessible/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "sante": {
           "status": "measures",
@@ -20683,7 +20694,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "education": {
           "status": "measures",
@@ -20733,12 +20744,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "logement": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "securite-justice": {
           "status": "measures",
@@ -20799,7 +20810,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "immigration": {
           "status": "measures",
@@ -20860,7 +20871,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -20943,7 +20954,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "agriculture": {
           "status": "measures",
@@ -20960,7 +20971,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "institutions": {
           "status": "measures",
@@ -21153,7 +21164,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "europe-defense": {
           "status": "measures",
@@ -21247,12 +21258,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         },
         "numerique-societe": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-09"
+          "checkedAt": "2026-12-17"
         }
       }
     },
@@ -21610,7 +21621,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "finances-publiques": {
           "status": "measures",
@@ -21746,9 +21757,20 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-finances-publiques-13",
+              "text": "Refuser d'utiliser l'intelligence artificielle pour supprimer des postes de fonctionnaires",
+              "source": {
+                "label": "LCP, « Intelligence artificielle, fonction publique, modèle social, Europe : ce qu'il faut retenir » (débat BFMTV)",
+                "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+                "date": "2026-12-04"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "sante": {
           "status": "measures",
@@ -21985,7 +22007,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "education": {
           "status": "measures",
@@ -22253,9 +22275,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "glucksmann-education-25",
+              "text": "Créer un « Erasmus pour tous » ouvert aux apprentis, aux lycées professionnels et aux jeunes des quartiers et des campagnes",
+              "source": {
+                "label": "Sauvons l'Europe, entretien « Raphaël Glucksmann : Je ne ferai pas campagne en m'excusant d'être européen »",
+                "url": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "glucksmann-education-26",
+              "text": "Enseigner plus tôt et plus en profondeur le fonctionnement de l'Union européenne à l'école",
+              "source": {
+                "label": "Sauvons l'Europe, entretien « Raphaël Glucksmann : Je ne ferai pas campagne en m'excusant d'être européen »",
+                "url": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "logement": {
           "status": "measures",
@@ -22393,7 +22437,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "securite-justice": {
           "status": "measures",
@@ -22608,7 +22652,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "immigration": {
           "status": "measures",
@@ -22637,14 +22681,14 @@
             },
             {
               "id": "glucksmann-immigration-3",
-              "text": "Régulariser 250 000 travailleurs sans papiers",
+              "text": "Régulariser de 250 000 à 300 000 travailleurs sans papiers",
               "source": {
-                "label": "L-Post, premier meeting de Raphaël Glucksmann à Paris",
-                "url": "https://lpost.be/premier-meeting-raphael-glucksmann-cherche-a-donner-une-stature-presidentielle-a-sa-campagne-en-reunissant-pres-de-12-000-supporters/",
+                "label": "Ouest-France, « En meeting à Paris, Raphaël Glucksmann annonce plusieurs chantiers… »",
+                "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-meeting-a-paris-raphael-glucksmann-annonce-plusieurs-chantiers-et-lache-ses-coups-pour-relancer-sa-campagne-4edc9ce4-f173-11f1-bc2f-c3f38f7e51a5",
                 "date": "2026-12-06"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-17"
             },
             {
               "id": "glucksmann-immigration-4",
@@ -22746,7 +22790,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -23214,7 +23258,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "agriculture": {
           "status": "measures",
@@ -23352,21 +23396,21 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "institutions": {
           "status": "measures",
           "measures": [
             {
               "id": "glucksmann-institutions-1",
-              "text": "Instaurer la proportionnelle, de préférence par circonscriptions régionales, votée dès le début du mandat avant une dissolution de l'Assemblée nationale",
+              "text": "Instaurer la proportionnelle par circonscriptions régionales, avec fléchage départemental des candidats, votée avant toute dissolution de l'Assemblée",
               "source": {
-                "label": "L-Post, premier meeting de Raphaël Glucksmann à Paris",
-                "url": "https://lpost.be/premier-meeting-raphael-glucksmann-cherche-a-donner-une-stature-presidentielle-a-sa-campagne-en-reunissant-pres-de-12-000-supporters/",
-                "date": "2026-12-06"
+                "label": "Acteurs publics, « Raphaël Glucksmann veut que le maire ne soit plus \"l'obligé du préfet\" »",
+                "url": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/",
+                "date": "2026-12-10"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-17"
             },
             {
               "id": "glucksmann-institutions-2",
@@ -23499,9 +23543,31 @@
               },
               "addedAt": "2026-12-07",
               "updatedAt": "2026-12-07"
+            },
+            {
+              "id": "glucksmann-institutions-14",
+              "text": "Renforcer le pouvoir d'initiative et d'amendement du Parlement",
+              "source": {
+                "label": "Acteurs publics, « Raphaël Glucksmann veut que le maire ne soit plus \"l'obligé du préfet\" »",
+                "url": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "glucksmann-institutions-15",
+              "text": "Renforcer le pouvoir d'imposition des collectivités locales",
+              "source": {
+                "label": "Acteurs publics, « Raphaël Glucksmann veut que le maire ne soit plus \"l'obligé du préfet\" »",
+                "url": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "europe-defense": {
           "status": "measures",
@@ -23846,9 +23912,53 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-europe-defense-32",
+              "text": "Cesser d'acheter du matériel militaire américain et produire en commun des équipements européens",
+              "source": {
+                "label": "Sauvons l'Europe, entretien « Raphaël Glucksmann : Je ne ferai pas campagne en m'excusant d'être européen »",
+                "url": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "glucksmann-europe-defense-33",
+              "text": "Passer à la majorité qualifiée sur les sanctions par les clauses passerelles ; recourir aux coopérations renforcées",
+              "source": {
+                "label": "Sauvons l'Europe, entretien « Raphaël Glucksmann : Je ne ferai pas campagne en m'excusant d'être européen »",
+                "url": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "glucksmann-europe-defense-34",
+              "text": "Garantir des moyens à chaque région dans la politique de cohésion, avec des fonds conditionnés au droit du travail et à l'État de droit",
+              "source": {
+                "label": "Sauvons l'Europe, entretien « Raphaël Glucksmann : Je ne ferai pas campagne en m'excusant d'être européen »",
+                "url": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "glucksmann-europe-defense-35",
+              "text": "Aider les régions ultrapériphériques à conquérir leur autonomie, à commencer par l'énergie",
+              "source": {
+                "label": "Sauvons l'Europe, entretien « Raphaël Glucksmann : Je ne ferai pas campagne en m'excusant d'être européen »",
+                "url": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "numerique-societe": {
           "status": "measures",
@@ -24207,14 +24317,14 @@
             },
             {
               "id": "glucksmann-numerique-societe-33",
-              "text": "Élaborer un plan européen pour l'IA couvrant les puces, le cloud et les compétences",
+              "text": "Lancer un « plan Gutenberg » européen pour l'IA (puces, cloud, compétences), avec des pays volontaires si les 27 sont bloqués",
               "source": {
-                "label": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann – Toute l'Europe",
-                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
-                "date": "2026-12-08"
+                "label": "LCP, « Intelligence artificielle, fonction publique, modèle social, Europe : ce qu'il faut retenir » (débat BFMTV)",
+                "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+                "date": "2026-12-04"
               },
               "addedAt": "2026-12-10",
-              "updatedAt": "2026-12-10"
+              "updatedAt": "2026-12-17"
             },
             {
               "id": "glucksmann-numerique-societe-34",
@@ -24248,9 +24358,31 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "glucksmann-numerique-societe-37",
+              "text": "Migrer les administrations vers des solutions numériques européennes",
+              "source": {
+                "label": "Sauvons l'Europe, entretien « Raphaël Glucksmann : Je ne ferai pas campagne en m'excusant d'être européen »",
+                "url": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "glucksmann-numerique-societe-38",
+              "text": "Imposer aux médias une part de pages et de temps d'antenne consacrée aux sujets européens ; soutenir Arte",
+              "source": {
+                "label": "Sauvons l'Europe, entretien « Raphaël Glucksmann : Je ne ferai pas campagne en m'excusant d'être européen »",
+                "url": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         }
       }
     },
@@ -24364,9 +24496,42 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-pouvoir-achat-10",
+              "text": "Interdire le travail de nuit, les horaires décalés et le travail du dimanche dans les secteurs non essentiels",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "kazib-pouvoir-achat-11",
+              "text": "Créer une allocation universelle au niveau du Smic pour les personnes sans revenu ou ayant perdu une part importante de leur revenu",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "kazib-pouvoir-achat-12",
+              "text": "Ouvrir les livres de comptes des entreprises qui licencient",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "finances-publiques": {
           "status": "measures",
@@ -24471,7 +24636,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "sante": {
           "status": "measures",
@@ -24486,9 +24651,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-sante-2",
+              "text": "Instaurer une Sécurité sociale universelle couvrant l'ensemble des soins, financée par les employeurs",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "kazib-sante-3",
+              "text": "Nationaliser l'industrie pharmaceutique",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "education": {
           "status": "measures",
@@ -24514,9 +24701,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-education-3",
+              "text": "Abroger les réformes de sélection à l'université et augmenter les moyens de l'éducation et de l'enseignement supérieur",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "logement": {
           "status": "measures",
@@ -24544,7 +24742,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "securite-justice": {
           "status": "measures",
@@ -24581,9 +24779,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-securite-justice-4",
+              "text": "Légaliser de façon encadrée les stupéfiants, à commencer par le cannabis, sous contrôle de l'État et avec suivi médical",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "kazib-securite-justice-5",
+              "text": "Élire les juges au suffrage direct, généraliser les jurys populaires et rémunérer magistrats et personnels de justice au salaire médian",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "immigration": {
           "status": "measures",
@@ -24609,9 +24829,20 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "kazib-immigration-3",
+              "text": "Fermer les centres de rétention, arrêter immédiatement les expulsions et défendre le regroupement familial",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -24637,14 +24868,25 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-ecologie-energie-3",
+              "text": "Développer massivement les transports collectifs en expropriant les grands groupes automobiles et métallurgiques, dont la production serait réorientée",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "agriculture": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "institutions": {
           "status": "measures",
@@ -24681,9 +24923,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-institutions-4",
+              "text": "Accorder aux personnes immigrées le droit de vote à toutes les élections",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "europe-defense": {
           "status": "measures",
@@ -24799,7 +25052,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "numerique-societe": {
           "status": "measures",
@@ -24825,9 +25078,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "kazib-numerique-societe-3",
+              "text": "Donner des moyens aux structures d'accueil des mineurs victimes de violences LGBTIphobes ; créer une allocation d'autonomie pour tous les jeunes dès 16 ans",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib (mesures reprises d'anasse2027.fr)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         }
       }
     },
@@ -24919,17 +25183,120 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "labib-pouvoir-achat-8",
+              "text": "Indexer les salaires, les pensions et les allocations sur les prix",
+              "source": {
+                "label": "Polradar, fiche « Indexer les allocations » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-indexer-allocations/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "labib-pouvoir-achat-9",
+              "text": "Faire recenser par les salariés les besoins d'embauche dans les ateliers, services, écoles et hôpitaux",
+              "source": {
+                "label": "Polradar, fiche « Recenser les besoins d'embauche » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-travail-embauches/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "labib-pouvoir-achat-10",
+              "text": "Supprimer les trois jours de carence en cas d'arrêt maladie",
+              "source": {
+                "label": "Polradar, fiche « Cesser d'imposer trois jours de carence » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-cesser-imposer-trois-jours-carence-maladie/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "labib-pouvoir-achat-11",
+              "text": "Contester le délai de 48 heures de déclaration individuelle de grève dans les transports",
+              "source": {
+                "label": "Polradar, fiche « Contester la déclaration préalable de grève dans les transports » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-contester-declaration-prealable-greve-transports/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "finances-publiques": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-10"
+          "status": "measures",
+          "checkedAt": "2026-12-17",
+          "measures": [
+            {
+              "id": "labib-finances-publiques-1",
+              "text": "Annuler la dette publique pour mettre fin à la rémunération des créanciers",
+              "source": {
+                "label": "Polradar, fiche « Annuler la dette » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-fiscalite-annulation-dette/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "labib-finances-publiques-2",
+              "text": "Socialiser les banques et les institutions financières",
+              "source": {
+                "label": "Polradar, fiche « Socialiser les banques » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-fiscalite-socialisation-banques/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "labib-finances-publiques-3",
+              "text": "Contrôler les mouvements de capitaux",
+              "source": {
+                "label": "Polradar, fiche « Contrôler les capitaux » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-fiscalite-controle-capitaux/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            }
+          ]
         },
         "sante": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-10"
+          "status": "measures",
+          "checkedAt": "2026-12-17",
+          "measures": [
+            {
+              "id": "labib-sante-1",
+              "text": "Renforcer les moyens de la santé, de l'éducation et des transports, sans montant précisé",
+              "source": {
+                "label": "Polradar, fiche « Renforcer les moyens des services utiles » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-renforcer-moyens-services-utiles/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "labib-sante-2",
+              "text": "Garantir un accès effectif à l'IVG",
+              "source": {
+                "label": "Polradar, fiche « Défendre l'accès effectif à l'IVG » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-defendre-acces-effectif-ivg/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            }
+          ]
         },
         "education": {
           "status": "measures",
@@ -24977,9 +25344,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "labib-education-5",
+              "text": "Renforcer l'isolation thermique des écoles face aux canicules",
+              "source": {
+                "label": "Polradar, fiche « Renforcer l'isolation thermique des écoles » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-renforcer-isolation-thermique-ecoles/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "logement": {
           "status": "measures",
@@ -25016,9 +25394,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "labib-logement-4",
+              "text": "Réquisitionner les logements vacants, sans critères ni modalités précisés",
+              "source": {
+                "label": "Polradar, fiche « Réquisitionner les logements vacants » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-requisition-logements-vacants/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "securite-justice": {
           "status": "measures",
@@ -25035,7 +25424,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "immigration": {
           "status": "measures",
@@ -25096,7 +25485,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -25124,11 +25513,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "institutions": {
           "status": "measures",
@@ -25143,9 +25532,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "labib-institutions-2",
+              "text": "Accorder le droit de vote aux étrangers, sans précision de scrutin ni de durée de résidence",
+              "source": {
+                "label": "Polradar, fiche « Droit de vote des étrangers » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-droit-vote-etrangers/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "labib-institutions-3",
+              "text": "Donner aux travailleurs le pouvoir de décision sur l'État et l'économie, par des assemblées générales",
+              "source": {
+                "label": "Polradar, fiche « Pouvoir de décision des travailleurs » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-pouvoir-decision-travailleurs-etat/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "europe-defense": {
           "status": "measures",
@@ -25206,7 +25617,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         },
         "numerique-societe": {
           "status": "measures",
@@ -25221,9 +25632,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "labib-numerique-societe-2",
+              "text": "Orienter l'intelligence artificielle vers l'émancipation et la planification, et non vers les licenciements",
+              "source": {
+                "label": "Polradar, fiche « IA, émancipation et planification » (Selma Labib)",
+                "url": "https://polradar.fr/mesures/labib-ia-emancipation-planification/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-17",
+              "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-17"
         }
       }
     },

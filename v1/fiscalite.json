@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-16",
+  "publishedAt": "2026-12-17",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -732,6 +732,16 @@
             "label": "Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie",
             "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie",
             "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Étendre l'assiette de financement du modèle social à l'intelligence artificielle, aux robots et à « ce qui crée de la plus-value », sans taux ni assiette précisés",
+          "modelled": false,
+          "source": {
+            "label": "LCP, « Intelligence artificielle, fonction publique, modèle social, Europe : ce qu'il faut retenir » (débat BFMTV)",
+            "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+            "date": "2026-12-04"
           }
         },
         {
@@ -3063,8 +3073,73 @@
     {
       "id": "kazib",
       "params": {},
-      "notComputable": {},
-      "measures": []
+      "notComputable": {
+        "IMPOT_REVENU": "Impôt sur le revenu plus progressif, jusqu'à 100 % sur les revenus du capital au-delà de 260 000 €, sans barème complet",
+        "PATRIMOINE": "Rétablissement de l'impôt sur les grandes fortunes, sans barème publié",
+        "IMPOT_SOCIETES": "Impôt sur les sociétés à 50 % minimum, sans précision sur le taux réduit des PME"
+      },
+      "measures": [
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer immédiatement la TVA",
+          "modelled": false,
+          "source": {
+            "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+            "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Rendre l'impôt sur le revenu plus progressif, avec un taux pouvant aller jusqu'à 100 % sur les revenus du capital au-delà de 260 000 €",
+          "modelled": false,
+          "source": {
+            "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+            "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Porter l'impôt sur les sociétés à 50 % au minimum",
+          "modelled": false,
+          "source": {
+            "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+            "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Rétablir l'impôt sur les grandes fortunes",
+          "modelled": false,
+          "source": {
+            "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+            "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Augmenter les amendes des grands fraudeurs fiscaux et les moyens de lutte contre l'évasion fiscale",
+          "modelled": false,
+          "source": {
+            "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+            "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les aides publiques aux grandes entreprises",
+          "modelled": false,
+          "source": {
+            "label": "Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)",
+            "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+            "date": "2026-12-16"
+          }
+        }
+      ]
     },
     {
       "id": "dupont-aignan",
@@ -3892,9 +3967,30 @@
       "id": "labib",
       "params": {},
       "notComputable": {
-        "PATRIMOINE": "Prélèvements sur les actionnaires et les milliardaires non chiffrés"
+        "PATRIMOINE": "Prélèvements sur les actionnaires et les milliardaires non chiffrés",
+        "IMPOT_REVENU": "Impôt fortement progressif sur les revenus remplaçant la TVA et les taxes sur les carburants, sans barème"
       },
       "measures": [
+        {
+          "theme": "CONSOMMATION",
+          "text": "Remplacer la TVA et les taxes sur les carburants par un impôt fortement progressif sur les revenus et sur les bénéfices des grandes entreprises",
+          "modelled": false,
+          "source": {
+            "label": "Polradar, fiche « TVA et progressivité » (Selma Labib)",
+            "url": "https://polradar.fr/mesures/labib-fiscalite-tva-progressivite/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Supprimer les allègements de cotisations et les niches fiscales et sociales des entreprises et des grandes fortunes",
+          "modelled": false,
+          "source": {
+            "label": "Polradar, fiche « Aides aux entreprises » (Selma Labib)",
+            "url": "https://polradar.fr/mesures/labib-fiscalite-aides-entreprises/",
+            "date": "2026-12-16"
+          }
+        },
         {
           "theme": "REVENU",
           "text": "Refuser la baisse ou la suppression des cotisations sociales et augmenter le brut et le super-brut avec les salaires",

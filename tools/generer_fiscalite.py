@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-16"
+MAJ = "2026-12-17"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -256,6 +256,7 @@ cand("glucksmann", {"topFortunes": v([{"threshold": 1e8, "rate": .05}], S_GLU)},
     m("PATRIMOINE", "Contribution exceptionnelle climat de 5 % sur les patrimoines de plus de 100 M€, une seule année (50 Md€ attendus), versée à un fonds climat", True, src("Public Sénat, « Raphaël Glucksmann met 200 milliards sur la table… »", "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique", "2026-11-09")),
     m("PATRIMOINE", "Effort fiscal ciblant les très hauts patrimoines ; rééquilibrer la taxation du travail, du capital, de l'héritage et des retraites", False, src("Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie", "https://votons-2027.fr/candidats/glucksmann/programme/economie", "2026-12-03")),
     m("PATRIMOINE", "Fiscalité progressive sur la vacance longue des logements", False, src("Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie", "https://votons-2027.fr/candidats/glucksmann/programme/economie", "2026-12-03")),
+    m("SOCIETES", "Étendre l'assiette de financement du modèle social à l'intelligence artificielle, aux robots et à « ce qui crée de la plus-value », sans taux ni assiette précisés", False, src("LCP, « Intelligence artificielle, fonction publique, modèle social, Europe : ce qu'il faut retenir » (débat BFMTV)", "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir", "2026-12-04")),
     m("SOCIETES", "Défendre une taxe européenne sur les superprofits pétroliers et gaziers", False, src("Livret de campagne « Révolution pour sortir des énergies fossiles : les premiers 100 jours » (glucks2027.fr)", "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "2026-11-09")),
     m("SOCIETES", "Mécanisme automatique de taxation des superprofits des multinationales et des profiteurs de guerre", False, src("Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie", "https://votons-2027.fr/candidats/glucksmann/programme/economie", "2026-12-03")),
     m("SOCIETES", "Supprimer les niches et avantages fiscaux inefficaces, notamment ceux des grandes entreprises et des ultra-riches", False, src("Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie", "https://votons-2027.fr/candidats/glucksmann/programme/economie", "2026-12-03")),
@@ -272,8 +273,20 @@ cand("glucksmann", {"topFortunes": v([{"threshold": 1e8, "rate": .05}], S_GLU)},
     m("CONSOMMATION", "Renforcer la taxation des boissons trop sucrées", False, src("Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème sante", "https://votons-2027.fr/candidats/glucksmann/programme/sante", "2026-12-03")),
     m("CONSOMMATION", "Supprimer les niches fiscales polluantes", False, src("Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème climat", "https://votons-2027.fr/candidats/glucksmann/programme/climat", "2026-12-03")),
     m("CONSOMMATION", "Outre-mer : affecter une part de l'octroi de mer à l'investissement local, avec un seuil minimum", False, src("Projet de Place publique « L'Acte I », via votons-2027.fr (agrégateur ; PDF original non lisible), thème economie", "https://votons-2027.fr/candidats/glucksmann/programme/economie", "2026-12-03"))])
-cand("kazib")
-cand("labib", nc={"PATRIMOINE": "Prélèvements sur les actionnaires et les milliardaires non chiffrés"}, mesures=[
+S_KAZ = src("Votons-2027.fr, programme d'Anasse Kazib, thème économie (mesures reprises d'anasse2027.fr)", "https://votons-2027.fr/candidats/kazib/programme/economie", "2026-12-16")
+cand("kazib", nc={"IMPOT_REVENU": "Impôt sur le revenu plus progressif, jusqu'à 100 % sur les revenus du capital au-delà de 260 000 €, sans barème complet",
+                  "PATRIMOINE": "Rétablissement de l'impôt sur les grandes fortunes, sans barème publié",
+                  "IMPOT_SOCIETES": "Impôt sur les sociétés à 50 % minimum, sans précision sur le taux réduit des PME"}, mesures=[
+    m("CONSOMMATION", "Supprimer immédiatement la TVA", False, S_KAZ),
+    m("REVENU", "Rendre l'impôt sur le revenu plus progressif, avec un taux pouvant aller jusqu'à 100 % sur les revenus du capital au-delà de 260 000 €", False, S_KAZ),
+    m("SOCIETES", "Porter l'impôt sur les sociétés à 50 % au minimum", False, S_KAZ),
+    m("PATRIMOINE", "Rétablir l'impôt sur les grandes fortunes", False, S_KAZ),
+    m("REVENU", "Augmenter les amendes des grands fraudeurs fiscaux et les moyens de lutte contre l'évasion fiscale", False, S_KAZ),
+    m("SOCIETES", "Supprimer les aides publiques aux grandes entreprises", False, S_KAZ)])
+cand("labib", nc={"PATRIMOINE": "Prélèvements sur les actionnaires et les milliardaires non chiffrés",
+                  "IMPOT_REVENU": "Impôt fortement progressif sur les revenus remplaçant la TVA et les taxes sur les carburants, sans barème"}, mesures=[
+    m("CONSOMMATION", "Remplacer la TVA et les taxes sur les carburants par un impôt fortement progressif sur les revenus et sur les bénéfices des grandes entreprises", False, src("Polradar, fiche « TVA et progressivité » (Selma Labib)", "https://polradar.fr/mesures/labib-fiscalite-tva-progressivite/", "2026-12-16")),
+    m("SOCIETES", "Supprimer les allègements de cotisations et les niches fiscales et sociales des entreprises et des grandes fortunes", False, src("Polradar, fiche « Aides aux entreprises » (Selma Labib)", "https://polradar.fr/mesures/labib-fiscalite-aides-entreprises/", "2026-12-16")),
     m("REVENU", "Refuser la baisse ou la suppression des cotisations sociales et augmenter le brut et le super-brut avec les salaires", False, src("NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)", "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026", "2026-09-15")),
     m("PATRIMOINE", "Faire payer en premier les actionnaires et les milliardaires pour financer les mesures sociales ; taxe Zucman de 2 % jugée insuffisante", False, src("NPA-R, « Intervention de Selma Labib au meeting du 28 novembre » (texte et vidéo)", "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r", "2026-11-30")),
     m("SOCIETES", "Refuser la suppression de la contribution sur les bénéfices des grands groupes", False, src("NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)", "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026", "2026-09-15"))])

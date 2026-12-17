@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-16",
+  "publishedAt": "2026-12-17",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -2825,7 +2825,7 @@
       "label": "Selma Labib",
       "sortName": "Labib",
       "party": "NPA-Révolutionnaires",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-17",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2893,6 +2893,15 @@
             "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
             "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
             "date": "2026-09-15"
+          }
+        },
+        {
+          "text": "Indexer les pensions sur les prix, sans montant précisé",
+          "modelled": false,
+          "source": {
+            "label": "Polradar, fiche « Indexer les pensions » (Selma Labib)",
+            "url": "https://polradar.fr/mesures/labib-indexer-pensions/",
+            "date": "2026-12-16"
           }
         }
       ],
