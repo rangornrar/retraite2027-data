@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-17",
+  "publishedAt": "2026-12-18",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -25660,7 +25660,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "finances-publiques": {
           "status": "measures",
@@ -25710,7 +25710,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "sante": {
           "status": "measures",
@@ -25738,7 +25738,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "education": {
           "status": "measures",
@@ -25755,11 +25755,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "securite-justice": {
           "status": "measures",
@@ -25798,11 +25798,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -25819,7 +25819,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "agriculture": {
           "status": "measures",
@@ -25858,7 +25858,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "institutions": {
           "status": "measures",
@@ -25908,7 +25908,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "europe-defense": {
           "status": "measures",
@@ -25991,7 +25991,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "numerique-societe": {
           "status": "measures",
@@ -26019,7 +26019,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         }
       }
     },
@@ -28264,7 +28264,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "finances-publiques": {
           "status": "measures",
@@ -28348,14 +28348,14 @@
             },
             {
               "id": "lisnard-finances-publiques-8",
-              "text": "Réduire de 12 % les effectifs d'agents publics sur le quinquennat (400 000 à 450 000 postes) par non-remplacement des départs, en commençant par l'administratif",
+              "text": "Réduire de 12 % les postes bureaucratiques (750 000, dont 300 000 redéployés sur le terrain), soit 450 000 postes nets en moins par non-remplacement des départs ; environ 30 Md€ d'économies par an",
               "source": {
-                "label": "Nouvelle Énergie, FAQ « Quel candidat veut réduire le nombre de fonctionnaires ? » (BFMTV-Le Figaro, 22/11/2026) »",
-                "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/",
-                "date": "2026-11-27"
+                "label": "Acteurs publics, « Fonction publique : David Lisnard vise 12 % de postes bureaucratiques en moins » (L'Heure de vérité, 10/12/2026)",
+                "url": "https://acteurspublics.fr/articles/fonction-publique-david-lisnard-vise-12-de-postes-bureaucratiques-en-moins-et-fustige-les-appels-a-candidatures-pour-les-recrutements/",
+                "date": "2026-12-11"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-18"
             },
             {
               "id": "lisnard-finances-publiques-9",
@@ -28675,9 +28675,31 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-finances-publiques-38",
+              "text": "Supprimer l'obligation de publier un appel à candidatures pour les promotions internes dans la fonction publique",
+              "source": {
+                "label": "Acteurs publics, « Fonction publique : David Lisnard vise 12 % de postes bureaucratiques en moins » (L'Heure de vérité, 10/12/2026)",
+                "url": "https://acteurspublics.fr/articles/fonction-publique-david-lisnard-vise-12-de-postes-bureaucratiques-en-moins-et-fustige-les-appels-a-candidatures-pour-les-recrutements/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-18",
+              "updatedAt": "2026-12-18"
+            },
+            {
+              "id": "lisnard-finances-publiques-39",
+              "text": "Lancer un plan de management participatif dans la fonction publique et réduire normes et procédures pour recentrer l'État sur ses missions",
+              "source": {
+                "label": "Acteurs publics, « Fonction publique : David Lisnard vise 12 % de postes bureaucratiques en moins » (L'Heure de vérité, 10/12/2026)",
+                "url": "https://acteurspublics.fr/articles/fonction-publique-david-lisnard-vise-12-de-postes-bureaucratiques-en-moins-et-fustige-les-appels-a-candidatures-pour-les-recrutements/",
+                "date": "2026-12-11"
+              },
+              "addedAt": "2026-12-18",
+              "updatedAt": "2026-12-18"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "sante": {
           "status": "measures",
@@ -29090,7 +29112,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "education": {
           "status": "measures",
@@ -29360,7 +29382,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "logement": {
           "status": "measures",
@@ -29520,7 +29542,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "securite-justice": {
           "status": "measures",
@@ -29966,7 +29988,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "immigration": {
           "status": "measures",
@@ -30258,7 +30280,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -30462,7 +30484,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "agriculture": {
           "status": "measures",
@@ -30710,7 +30732,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "institutions": {
           "status": "measures",
@@ -30991,7 +31013,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "europe-defense": {
           "status": "measures",
@@ -31162,7 +31184,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         },
         "numerique-societe": {
           "status": "measures",
@@ -31256,7 +31278,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-10"
+          "checkedAt": "2026-12-18"
         }
       }
     },
@@ -31271,11 +31293,11 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "sante": {
           "status": "measures",
@@ -31325,7 +31347,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "education": {
           "status": "measures",
@@ -31375,11 +31397,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "securite-justice": {
           "status": "measures",
@@ -31451,11 +31473,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -31549,7 +31571,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "agriculture": {
           "status": "measures",
@@ -31764,7 +31786,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "institutions": {
           "status": "measures",
@@ -31847,7 +31869,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "europe-defense": {
           "status": "measures",
@@ -31908,7 +31930,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "numerique-societe": {
           "status": "measures",
@@ -32090,7 +32112,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         }
       }
     },
@@ -32105,39 +32127,39 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "education": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "securite-justice": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "ecologie-energie": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "institutions": {
           "status": "measures",
@@ -32242,15 +32264,15 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "europe-defense": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         },
         "numerique-societe": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-18"
         }
       }
     },
@@ -39399,7 +39421,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-pouvoir-achat-1",
@@ -39592,7 +39614,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-finances-publiques-1",
@@ -39719,7 +39741,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-sante-1",
@@ -40055,7 +40077,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-education-1",
@@ -40292,7 +40314,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-logement-1",
@@ -40496,7 +40518,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-securite-justice-1",
@@ -40898,7 +40920,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-immigration-1",
@@ -41124,7 +41146,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-ecologie-energie-1",
@@ -41394,7 +41416,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-agriculture-1",
@@ -41466,7 +41488,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-institutions-1",
@@ -41527,7 +41549,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-europe-defense-1",
@@ -41687,7 +41709,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-18",
           "measures": [
             {
               "id": "philippe-numerique-societe-1",
