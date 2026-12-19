@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-18",
+  "publishedAt": "2026-12-19",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -26034,7 +26034,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-pouvoir-achat-1",
@@ -26183,7 +26183,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-finances-publiques-1",
@@ -26398,7 +26398,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-sante-1",
@@ -26547,7 +26547,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-education-1",
@@ -26663,7 +26663,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-logement-1",
@@ -26878,7 +26878,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-securite-justice-1",
@@ -26983,7 +26983,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-immigration-1",
@@ -27143,7 +27143,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-ecologie-energie-1",
@@ -27303,7 +27303,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-agriculture-1",
@@ -27430,7 +27430,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-institutions-1",
@@ -27601,7 +27601,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-europe-defense-1",
@@ -27827,7 +27827,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "le-pen-numerique-societe-1",
@@ -37103,6 +37103,17 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-ecologie-energie-76",
+              "text": "Investir 2,3 Md€ sur le quinquennat pour le droit à l'eau et à l'assainissement en Guadeloupe, dont 670 M€ la première année, via une opération d'intérêt national de sept ans",
+              "source": {
+                "label": "Ouest-France, « Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour venir à bout de la crise de l'eau en Guadeloupe »",
+                "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-19",
+              "updatedAt": "2026-12-19"
             }
           ],
           "checkedAt": "2026-12-14"
@@ -41858,7 +41869,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-pouvoir-achat-1",
@@ -41919,7 +41930,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-finances-publiques-1",
@@ -42002,7 +42013,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-sante-1",
@@ -42206,7 +42217,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-education-1",
@@ -42333,11 +42344,11 @@
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-19"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-securite-justice-1",
@@ -42486,7 +42497,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-immigration-1",
@@ -42591,7 +42602,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-ecologie-energie-1",
@@ -42707,7 +42718,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-agriculture-1",
@@ -42812,7 +42823,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-institutions-1",
@@ -42884,7 +42895,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-europe-defense-1",
@@ -43099,7 +43110,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "philippot-numerique-societe-1",
@@ -43226,7 +43237,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-pouvoir-achat-1",
@@ -43254,7 +43265,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-finances-publiques-1",
@@ -43271,11 +43282,11 @@
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-19"
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-education-1",
@@ -43303,11 +43314,11 @@
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-19"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-securite-justice-1",
@@ -43335,7 +43346,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-immigration-1",
@@ -43374,11 +43385,11 @@
         },
         "ecologie-energie": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-19"
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-agriculture-1",
@@ -43395,7 +43406,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-institutions-1",
@@ -43434,7 +43445,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-europe-defense-1",
@@ -43484,7 +43495,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "platret-numerique-societe-1",
@@ -47737,7 +47748,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "riner-pouvoir-achat-1",
@@ -47782,12 +47793,23 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "riner-pouvoir-achat-5",
+              "text": "Défendre l'industrie implantée en France (mesures non détaillées)",
+              "source": {
+                "label": "AFP via DH, « Pour rebondir, Teddy Riner tente de se faire petit » (déplacement à Toulouse du 16/12/2026)",
+                "url": "https://www.dhnet.be/dernieres-depeches/2026/12/16/pour-rebondir-teddy-riner-tente-de-se-faire-petit-GXRXQT756ZBJNHVT4VBUWE637Y/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-19",
+              "updatedAt": "2026-12-19"
             }
           ]
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "riner-finances-publiques-1",
@@ -47815,7 +47837,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "riner-sante-1",
@@ -47831,16 +47853,29 @@
           ]
         },
         "education": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-12"
+          "status": "measures",
+          "checkedAt": "2026-12-19",
+          "measures": [
+            {
+              "id": "riner-education-1",
+              "text": "Faire découvrir concrètement des métiers aux collégiens, par exemple la boulangerie (modalités non précisées)",
+              "source": {
+                "label": "Le Tribunal du Net, article du 01/12/2026 sur le déplacement de Teddy Riner dans la Manche",
+                "url": "https://www.letribunaldunet.fr/people/teddy-riner-bianca-hanouna-faire-du-pain.html",
+                "date": "2026-12-01"
+              },
+              "addedAt": "2026-12-19",
+              "updatedAt": "2026-12-19"
+            }
+          ]
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-19"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "riner-securite-justice-1",
@@ -47857,11 +47892,11 @@
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-19"
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "riner-ecologie-energie-1",
@@ -47878,11 +47913,11 @@
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-19"
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "riner-institutions-1",
@@ -47899,7 +47934,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "riner-europe-defense-1",
@@ -47949,7 +47984,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "riner-numerique-societe-1",
@@ -47977,7 +48012,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-pouvoir-achat-1",
@@ -48027,7 +48062,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-finances-publiques-1",
@@ -48055,7 +48090,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-sante-1",
@@ -48072,7 +48107,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-education-1",
@@ -48111,7 +48146,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-logement-1",
@@ -48183,15 +48218,15 @@
         },
         "securite-justice": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-19"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-19"
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-ecologie-energie-1",
@@ -48439,7 +48474,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-agriculture-1",
@@ -48599,7 +48634,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-institutions-1",
@@ -48682,7 +48717,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-europe-defense-1",
@@ -48743,7 +48778,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-19",
           "measures": [
             {
               "id": "rohou-numerique-societe-1",
@@ -50813,6 +50848,17 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "villepin-pouvoir-achat-23",
+              "text": "Créer un « tarif résident » sur les liaisons aériennes entre la Martinique et l'Hexagone",
+              "source": {
+                "label": "RCI Martinique, « Présidentielle 2027 : Dominique de Villepin veut rattacher les Outre-mer directement à l'Élysée » (journal de 13 h du 18/12/2026)",
+                "url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-19",
+              "updatedAt": "2026-12-19"
             }
           ]
         },
@@ -52897,6 +52943,17 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "villepin-europe-defense-24",
+              "text": "Renforcer les échanges économiques et humains des Antilles avec les pays de la Caraïbe",
+              "source": {
+                "label": "RCI Martinique, « Présidentielle 2027 : Dominique de Villepin veut rattacher les Outre-mer directement à l'Élysée » (journal de 13 h du 18/12/2026)",
+                "url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-19",
+              "updatedAt": "2026-12-19"
             }
           ]
         },

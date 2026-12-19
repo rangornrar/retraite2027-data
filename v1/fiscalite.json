@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-17",
+  "publishedAt": "2026-12-19",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -5350,6 +5350,16 @@
             "label": "La France humaniste, programme économique en 20 propositions (non daté, consulté le 14/12/2026)",
             "url": "https://lafrancehumaniste.fr/programme/economie.html",
             "date": "2026-12-14"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Outre-mer : remettre à plat la fiscalité ultramarine (taux, frais d'approche, coûts portuaires, chaîne d'importation) plutôt que supprimer l'octroi de mer",
+          "modelled": false,
+          "source": {
+            "label": "RCI Martinique, « Présidentielle 2027 : Dominique de Villepin veut rattacher les Outre-mer directement à l'Élysée » (journal de 13 h du 18/12/2026)",
+            "url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+            "date": "2026-12-18"
           }
         }
       ]

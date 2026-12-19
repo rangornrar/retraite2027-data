@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-17"
+MAJ = "2026-12-19"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -700,6 +700,10 @@ C['retailleau']["measures"] += [
 ]
 C['lisnard']["measures"].append(m("CONSOMMATION", "Supprimer la part de l'État dans l'accise sur l'électricité", False,
     src("LCP, « Présidentielle 2027 : retraites, immigration, santé… que propose David Lisnard ? »", "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "2026-12-14")))
+
+# Veille du 19/12/2026 (revue de Le Pen, Philippot, Platret, Riner, Rohou ; veille)
+C['villepin']["measures"].append(m("CONSOMMATION", "Outre-mer : remettre à plat la fiscalité ultramarine (taux, frais d'approche, coûts portuaires, chaîne d'importation) plutôt que supprimer l'octroi de mer", False,
+    src("RCI Martinique, « Présidentielle 2027 : Dominique de Villepin veut rattacher les Outre-mer directement à l'Élysée » (journal de 13 h du 18/12/2026)", "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer", "2026-12-18")))
 
 ids_retraite = [s["id"] for s in json.load(open(sys.argv[2], encoding="utf-8"))["scenarios"] if s["type"] == "candidate"]
 manquants = set(ids_retraite) - set(C); en_trop = set(C) - set(ids_retraite)
