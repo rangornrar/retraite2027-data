@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-17",
+  "publishedAt": "2026-12-21",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -2667,104 +2667,6 @@
       ],
       "computable": false,
       "notComputableReason": "Le recul de l'âge légal et la décote anticipée ne sont pas chiffrés."
-    },
-    {
-      "id": "cazeneuve",
-      "type": "candidate",
-      "label": "Bernard Cazeneuve",
-      "sortName": "Cazeneuve",
-      "party": "La Convention",
-      "updatedAt": "2026-12-03",
-      "params": {
-        "bareme": {
-          "status": "unspecified"
-        },
-        "legalAge": {
-          "status": "unspecified"
-        },
-        "requiredQuarters": {
-          "status": "unspecified"
-        },
-        "startAgeRules": {
-          "status": "unspecified"
-        },
-        "earlyRetirement": {
-          "status": "unspecified"
-        },
-        "decotePerQuarter": {
-          "status": "unspecified"
-        },
-        "decoteMaxQuarters": {
-          "status": "unspecified"
-        },
-        "fullRateAge": {
-          "status": "unspecified"
-        },
-        "surcotePerQuarter": {
-          "status": "unspecified"
-        },
-        "minimumNetMonthly": {
-          "status": "unspecified"
-        }
-      },
-      "measures": [
-        {
-          "text": "Privilégier l'allongement de la durée de cotisation plutôt que le recul de l'âge légal, en renégociant la trajectoire de la réforme de 2014",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "text": "Rétablir les critères de pénibilité (postures, charges, vibrations, risques chimiques) ouvrant droit à un départ anticipé",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "text": "Rendre sa cohérence au dispositif carrières longues : départ plus tôt pour ceux entrés au travail à 16 ou 18 ans",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "text": "Corriger les pensions des femmes pénalisées par des carrières interrompues",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "text": "Développer la retraite progressive et laisser la liberté de travailler plus longtemps à qui le souhaite",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "text": "Maintenir le système par répartition et négocier la réforme avec les partenaires sociaux, via une grande conférence sociale",
-          "modelled": false,
-          "source": {
-            "label": "Grand entretien. Bernard Cazeneuve : « La France n'a pas besoin de rompre, elle a besoin de renouer » (Destimed)",
-            "url": "https://www.destimed.fr/grand-entretien-bernard-cazeneuve-la-seule-urgence-aujourdhui-est-dempecher-la-victoire-du-rassemblement-national/",
-            "date": "2026-07-20"
-          }
-        }
-      ],
-      "computable": false,
-      "notComputableReason": "Ni âge ni durée de cotisation chiffrés."
     },
     {
       "id": "philippot",

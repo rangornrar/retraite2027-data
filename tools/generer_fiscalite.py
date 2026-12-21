@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-19"
+MAJ = "2026-12-21"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -58,8 +58,8 @@ reference = {"id": "loi-actuelle", "params": {
     "cfeIndustrialExempt": v(False, LOI),
     "dividendTax": v([], LOI),
 }, "measures": [
-    m("REVENU", "Projet de loi de finances 2027 en discussion : barème revalorisé de 2,1 %, contribution exceptionnelle des grandes entreprises reconduite. L'app applique la loi votée pour 2026.", False,
-      src("Toutsurmesfinances, barème 2027", "https://www.toutsurmesfinances.com/impots/bareme-de-l-impot-sur-le-revenu.html")),
+    m("REVENU", "Loi de finances 2027 adoptée définitivement le 18/12/2026, non promulguée (Conseil constitutionnel) : barème revalorisé de 2,2 %, abattement de 10 % sur les pensions plafonné à 1 000 € par foyer. L'app applique la loi votée pour 2026.", False,
+      src("Dates et droits, « Barème impôt 2027 : tranches, décote, budget adopté »", "https://www.datesetdroits.fr/impots-budget/bareme-impot-2027/", "2026-12-20")),
     m("PRODUCTION", "CVAE : suppression progressive jusqu'en 2030 (0,19 % en 2028, 0,09 % en 2029)", False, BERCY_TA),
 ]}
 
@@ -162,13 +162,6 @@ cand("branco", {"newCompanyMoratoriumYears": v(3, S_BRANCO)},
     m("SOCIETES", "Suppression du crédit d'impôt recherche, pour financer une hausse de 30 % de la R&D publique et le doublement du budget du CNRS", False, S_BRA_E),
     m("SOCIETES", "Taux d'imposition réduit pour les SCOP, sans taux publié", False, S_BRA_E),
     m("SOCIETES", "Taxe sur les transactions financières, sans taux publié", False, S_BRA_E)])
-S_CAZ = src("Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)", "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf", "2026-07-15")
-cand("cazeneuve", nc={"PATRIMOINE": "Contribution des très grandes fortunes non chiffrée", "PRODUCTION": "Baisse des impôts de production non chiffrée"}, mesures=[
-    m("PATRIMOINE", "Faire payer effectivement l'impôt aux très grandes fortunes, sans taux ni seuil publiés", False, S_CAZ),
-    m("REVENU", "Accroître la contribution des plus hauts revenus du capital et des rentes ; rééquilibrer la taxation entre travail et capital (sans taux publié)", False, S_CAZ),
-    m("PRODUCTION", "Baisse des impôts de production au bénéfice des ETI, PME et TPE, financée par une réduction des aides fiscales ; impôts visés non précisés", False, S_CAZ),
-    m("REVENU", "Réduire les dérogations et niches fiscales pour simplifier l'impôt", False, S_CAZ),
-    m("SOCIETES", "Cibler les incitations fiscales sur la recherche et l'investissement productif", False, S_CAZ)])
 S_DUB = src("« Ce qui change pour vous », dubuisson2027.fr (non daté, consulté le 03/12/2026)", "https://www.dubuisson2027.fr/ce-qui-change-pour-vous", "2026-12-03")
 cand("dubuisson", mesures=[
     m("PATRIMOINE", "Opposé à une taxe de 2 % sur les patrimoines de plus de 100 M€ (20 Md€ de rendement, 15,6 Md€ de pertes et 46 400 emplois exposés selon lui) ; souhaite une contribution des grandes fortunes, sans mécanisme", False, src("Dossier 9 « Fiscalité et budget », dubuisson2027.fr", "https://www.dubuisson2027.fr/dossiers/9-fiscalite-budget", "2026-10-19")),

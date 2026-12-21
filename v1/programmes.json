@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-19",
+  "publishedAt": "2026-12-21",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -187,7 +187,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "finances-publiques": {
           "status": "measures",
@@ -237,7 +237,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "sante": {
           "status": "measures",
@@ -254,7 +254,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "education": {
           "status": "measures",
@@ -282,7 +282,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "logement": {
           "status": "measures",
@@ -299,7 +299,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "securite-justice": {
           "status": "measures",
@@ -316,7 +316,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "immigration": {
           "status": "measures",
@@ -366,7 +366,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -394,11 +394,11 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "institutions": {
           "status": "measures",
@@ -415,7 +415,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "europe-defense": {
           "status": "measures",
@@ -476,7 +476,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "numerique-societe": {
           "status": "measures",
@@ -504,7 +504,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         }
       }
     },
@@ -686,7 +686,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "finances-publiques": {
           "status": "measures",
@@ -890,7 +890,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "sante": {
           "status": "measures",
@@ -1083,7 +1083,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "education": {
           "status": "measures",
@@ -1331,7 +1331,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "logement": {
           "status": "measures",
@@ -1392,7 +1392,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "securite-justice": {
           "status": "measures",
@@ -1552,7 +1552,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "immigration": {
           "status": "measures",
@@ -1690,7 +1690,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -1751,7 +1751,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "agriculture": {
           "status": "measures",
@@ -1823,7 +1823,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "institutions": {
           "status": "measures",
@@ -2093,7 +2093,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "europe-defense": {
           "status": "measures",
@@ -2341,7 +2341,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "numerique-societe": {
           "status": "measures",
@@ -2523,7 +2523,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         }
       }
     },
@@ -5384,14 +5384,14 @@
             },
             {
               "id": "attal-europe-defense-19",
-              "text": "Défendre la saisie des avoirs russes gelés",
+              "text": "Mobiliser les avoirs russes gelés (plus de 200 Md€ en Europe selon le candidat) pour financer l'aide à l'Ukraine",
               "source": {
-                "label": "Votons 2027 – Attal, Sécurité (reprise attalpresident.fr)",
-                "url": "https://votons-2027.fr/candidats/attal/programme/securite",
-                "date": "2026-12-02"
+                "label": "attalpresident.fr, Gabriel Attal sur BFMTV depuis Kyiv (18/12/2026)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+                "date": "2026-12-19"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-21"
             },
             {
               "id": "attal-europe-defense-20",
@@ -5458,6 +5458,17 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "attal-europe-defense-26",
+              "text": "Faire adhérer progressivement l'Ukraine à l'Union européenne, en protégeant notamment les intérêts agricoles",
+              "source": {
+                "label": "attalpresident.fr, Gabriel Attal sur BFMTV depuis Kyiv (18/12/2026)",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+                "date": "2026-12-19"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ],
           "checkedAt": "2026-12-15"
@@ -13657,914 +13668,6 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        }
-      }
-    },
-    {
-      "id": "cazeneuve",
-      "programme": {
-        "status": "published",
-        "label": "Lettre aux Français « Tenir la promesse de la France » (86 p., 30 propositions) et sa synthèse",
-        "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-        "date": "2026-07-15"
-      },
-      "themes": {
-        "pouvoir-achat": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-pouvoir-achat-1",
-              "text": "Instaurer une protection des transitions professionnelles inspirée du modèle scandinave et une formation tout au long de la vie",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-pouvoir-achat-2",
-              "text": "Relever l'emploi des seniors (aménagement des postes, retraite progressive, sanction des discriminations à l'embauche), présenté comme un gisement de 800 000 emplois",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-pouvoir-achat-3",
-              "text": "Simplifier, unifier et automatiser le versement des aides sociales fondamentales",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-pouvoir-achat-4",
-              "text": "Créer une « avance jeunesse » de 3 000 € pour les 18-24 ans sans diplôme ni emploi, sous conditions de ressources, complétable par les collectivités",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-pouvoir-achat-5",
-              "text": "Refaire du CDI la norme d'embauche des jeunes et encadrer les stages abusifs",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-pouvoir-achat-6",
-              "text": "Résorber les écarts de salaire entre femmes et hommes et lever les plafonds de verre",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-pouvoir-achat-7",
-              "text": "Refonder la politique familiale avec une prise en charge renforcée de la petite enfance",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-pouvoir-achat-8",
-              "text": "Soutenir le pouvoir d'achat par un ensemble de leviers (travail, loyers, facture d'énergie, services publics), sans mesure unique ni chiffrage publié",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "finances-publiques": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-finances-publiques-1",
-              "text": "Instaurer une « règle d'or sociale » : compenser à l'euro près toute exonération de cotisations, indexée sur les salaires, avec effet rétroactif depuis 2019",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-finances-publiques-2",
-              "text": "Apprécier l'équilibre des branches maladie, vieillesse et autonomie sur 5 ans, retour à l'équilibre en 10 ans au plus en cas de crise majeure",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-finances-publiques-3",
-              "text": "Créer une loi annuelle d'approbation des comptes sociaux distincte du budget de l'État, avec avis du HCFP et rapport du Gouvernement au Parlement dès que les comptes se dégradent",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 27",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-09"
-            },
-            {
-              "id": "cazeneuve-finances-publiques-4",
-              "text": "Laisser la politique familiale et les minima sociaux au budget de l'État, hors du périmètre de la règle d'or sociale",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-finances-publiques-5",
-              "text": "Redresser les comptes publics et maîtriser la dette, en mobilisant plus de 150 experts (« le politique d'abord, l'expert ensuite »)",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-finances-publiques-6",
-              "text": "Supprimer deux normes pour toute norme créée, via une revue systématique des normes",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-finances-publiques-7",
-              "text": "Restaurer la vocation de service de la haute fonction publique, avec des passerelles régulées vers le privé, les collectivités et la recherche",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-finances-publiques-8",
-              "text": "Faire correspondre les autorisations de dépenses de la loi de programmation militaire (436 Md€) à des crédits de paiement effectifs",
-              "source": {
-                "label": "Grand entretien. Bernard Cazeneuve : « La France n'a pas besoin de rompre, elle a besoin de renouer » (Destimed)",
-                "url": "https://www.destimed.fr/grand-entretien-bernard-cazeneuve-la-seule-urgence-aujourdhui-est-dempecher-la-victoire-du-rassemblement-national/",
-                "date": "2026-07-20"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "sante": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-sante-1",
-              "text": "Faire de la santé mentale une grande cause nationale, avec formation des personnels de santé et de l'éducation",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-sante-2",
-              "text": "Revaloriser les métiers du soin et la reconnaissance des soignants dans tous les territoires",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-sante-3",
-              "text": "Organiser la prise en charge du grand âge et de la dépendance et soutenir les aidants familiaux, avec soutenabilité financière garantie aux familles modestes",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-sante-4",
-              "text": "Encourager les usages de l'intelligence artificielle en médecine",
-              "source": {
-                "label": "Grand entretien. Bernard Cazeneuve : « La France n'a pas besoin de rompre, elle a besoin de renouer » (Destimed)",
-                "url": "https://www.destimed.fr/grand-entretien-bernard-cazeneuve-la-seule-urgence-aujourdhui-est-dempecher-la-victoire-du-rassemblement-national/",
-                "date": "2026-07-20"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "education": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-education-1",
-              "text": "Mieux former, mieux payer et mieux considérer les enseignants (sans montant publié)",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-education-2",
-              "text": "Verser au moins 2 000 € d'aide supplémentaire à chaque étudiant boursier pendant ses deux premières années d'études",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-education-3",
-              "text": "Créer un cadre national unifié pour la petite enfance : personnels formés en nombre suffisant et mieux rémunérés, compétences vérifiées, inspections publiques, signalement à délai fixe",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 16",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-09"
-            },
-            {
-              "id": "cazeneuve-education-4",
-              "text": "Lancer un plan École-Climat-Solidarité sur 10 ans pour rénover les établissements scolaires (cours désimperméabilisées, îlots de fraîcheur)",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-education-5",
-              "text": "Enseigner l'éthique des données et l'esprit critique dès le collège et la philosophie dès la classe de seconde",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-education-6",
-              "text": "Renforcer les humanités ainsi que les sciences et les mathématiques",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-education-7",
-              "text": "Généraliser l'apprentissage dès le premier cycle universitaire et revaloriser les métiers manuels, techniques et industriels",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-education-8",
-              "text": "Former massivement les enseignants au numérique et créer un service public de l'intelligence artificielle éducative",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-education-9",
-              "text": "Lutter contre la ségrégation et l'évitement scolaires",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-education-10",
-              "text": "Simplifier et rationaliser les aides destinées aux jeunes",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "logement": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-logement-1",
-              "text": "Lancer un grand plan de construction et de rénovation de logements, social et écologique, pour faire baisser les prix",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-logement-2",
-              "text": "Créer des mécanismes nouveaux d'accession à la propriété (non détaillés)",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-logement-3",
-              "text": "Engager une rénovation massive des logements dans le cadre d'une écologie planifiée",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "securite-justice": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-securite-justice-1",
-              "text": "Rétablir une police de proximité dotée d'effectifs dédiés et formés",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-2",
-              "text": "Lutter contre le narcotrafic : unités spécialisées, peines exécutées, Parquet européen aux compétences élargies, gel des avoirs",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-3",
-              "text": "Créer une police judiciaire hautement spécialisée et durcir les régimes carcéraux coupant les contacts avec l'extérieur",
-              "source": {
-                "label": "Grand entretien. Bernard Cazeneuve : « La France n'a pas besoin de rompre, elle a besoin de renouer » (Destimed)",
-                "url": "https://www.destimed.fr/grand-entretien-bernard-cazeneuve-la-seule-urgence-aujourdhui-est-dempecher-la-victoire-du-rassemblement-national/",
-                "date": "2026-07-20"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-4",
-              "text": "Accroître les moyens de la justice, reconnaître son indépendance et protéger les magistrats contre les intimidations",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-5",
-              "text": "Sortir du recours systématique à la comparution immédiate et de la prison comme réponse par défaut",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-6",
-              "text": "Ne laisser aucune plainte pour violences sur enfant sans réponse, en rappelant des magistrats retraités volontaires",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-7",
-              "text": "Renforcer les capacités d'enquête sur les violences faites aux enfants (temps long, spécialisation)",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-8",
-              "text": "Lutter contre les violences faites aux femmes et les féminicides",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-9",
-              "text": "Développer la prévention de la délinquance (école, structures de prévention, dispositifs de seconde chance)",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-10",
-              "text": "Consacrer aux outre-mer (Mayotte, Guyane, Nouvelle-Calédonie) les mêmes moyens et la même exigence qu'au reste du territoire",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-securite-justice-11",
-              "text": "Clarifier les missions de la justice : au pénal, protéger l'ordre collectif ; au civil, servir les droits de chacun",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 31",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-09",
-              "updatedAt": "2026-12-09"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "immigration": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-immigration-1",
-              "text": "Appliquer trois principes : droit d'asile, intégration (français, lois communes, égalité femmes-hommes) et fermeté contre l'immigration irrégulière",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-immigration-2",
-              "text": "Démanteler les filières criminelles d'immigration irrégulière",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-immigration-3",
-              "text": "Conduire la politique migratoire à l'échelle européenne",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "ecologie-energie": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-ecologie-energie-1",
-              "text": "Assumer la filière électronucléaire et planifier le renouvellement du parc, avec des EPR2 et des réacteurs à neutrons rapides",
-              "source": {
-                "label": "Grand entretien. Bernard Cazeneuve : « La France n'a pas besoin de rompre, elle a besoin de renouer » (Destimed)",
-                "url": "https://www.destimed.fr/grand-entretien-bernard-cazeneuve-la-seule-urgence-aujourdhui-est-dempecher-la-victoire-du-rassemblement-national/",
-                "date": "2026-07-20"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-ecologie-energie-2",
-              "text": "Rationaliser les investissements dans les renouvelables, électrifier les usages et sortir des énergies fossiles",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-ecologie-energie-3",
-              "text": "Créer une « DATAR du climat » rattachée au Premier ministre pour cartographier les vulnérabilités de chaque région",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-ecologie-energie-4",
-              "text": "Développer les transports collectifs dans les territoires qui en manquent",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-ecologie-energie-5",
-              "text": "Structurer une filière française et européenne du bâtiment écologique",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-ecologie-energie-6",
-              "text": "Rendre la commande publique durable (exigences sanitaires, sociales et environnementales)",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-ecologie-energie-7",
-              "text": "Lancer un plan de réindustrialisation sur 10 ans : filières stratégiques sécurisées, zones décarbonées, écoles de métiers, centres de recherche appliquée, cofinancement des collectivités",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 41",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-09"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "agriculture": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-agriculture-1",
-              "text": "Viser la souveraineté alimentaire et garantir des prix dignes aux producteurs",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-agriculture-2",
-              "text": "Protéger le foncier agricole et garantir son accès à ceux qui veulent en vivre",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-agriculture-3",
-              "text": "Accompagner les exploitations vers des pratiques plus sobres et protectrices des sols",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "institutions": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-institutions-1",
-              "text": "Rétablir le septennat présidentiel",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-institutions-2",
-              "text": "Introduire une dose de proportionnelle aux élections législatives",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-institutions-3",
-              "text": "Faire engager la responsabilité du Premier ministre devant le Parlement dès son entrée en fonction",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-institutions-4",
-              "text": "Encadrer le recours au 49.3, aux ordonnances et aux procédures accélérées",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-institutions-5",
-              "text": "Simplifier la fabrique de la loi, à commencer par les textes budgétaires, et l'ouvrir à la participation citoyenne",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-institutions-6",
-              "text": "Refonder la territorialité de la République et clarifier les compétences entre État et collectivités",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "europe-defense": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-europe-defense-1",
-              "text": "Réarmer à proportion de la menace et consolider l'industrie de défense, avec préférence aux productions nationales et européennes",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-europe-defense-2",
-              "text": "Rester dans l'OTAN en y bâtissant un pilier européen et réfléchir à l'apport de la dissuasion, y compris avec le Royaume-Uni",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-europe-defense-3",
-              "text": "Coordonner une protection antimissile européenne",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-europe-defense-4",
-              "text": "Élargir la réserve citoyenne",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-europe-defense-5",
-              "text": "Supprimer la règle de l'unanimité dans l'UE au profit du vote à la majorité",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-europe-defense-6",
-              "text": "Réformer le budget européen, bâtir une politique industrielle commune et une doctrine de concurrence et commerciale révisée",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-europe-defense-7",
-              "text": "Réformer le Conseil de sécurité de l'ONU et nouer un nouveau partenariat avec le Sud global",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            }
-          ],
-          "checkedAt": "2026-12-16"
-        },
-        "numerique-societe": {
-          "status": "measures",
-          "measures": [
-            {
-              "id": "cazeneuve-numerique-societe-1",
-              "text": "Instaurer un droit de recours humain : aucun refus d'aide, de place ou de titre sans examen et explication par un agent, dans un délai opposable",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF), p. 59",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-09"
-            },
-            {
-              "id": "cazeneuve-numerique-societe-2",
-              "text": "Transformer l'INESIA en autorité dotée d'un pouvoir contraignant pour évaluer les IA les plus puissantes avant et après déploiement",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-numerique-societe-3",
-              "text": "Orienter l'épargne européenne vers la puissance de calcul, priorité aux usages publics, et stocker les données des Français en Europe",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-numerique-societe-4",
-              "text": "Ouvrir un débat collectif dans l'entreprise sur le déploiement des outils d'intelligence artificielle",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
-            },
-            {
-              "id": "cazeneuve-numerique-societe-5",
-              "text": "Fixer par la loi des limites à la concentration capitalistique des médias",
-              "source": {
-                "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention, PDF)",
-                "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-                "date": "2026-07-15"
-              },
-              "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
             }
           ],
           "checkedAt": "2026-12-16"
@@ -27298,6 +26401,17 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "le-pen-ecologie-energie-15",
+              "text": "Moderniser les routes et les infrastructures aéroportuaires de Mayotte, avec un financement partiel de l'Union européenne",
+              "source": {
+                "label": "DH Les Sports+ (AFP), « A Mayotte, Le Pen multiplie les promesses »",
+                "url": "https://www.dhnet.be/dernieres-depeches/2026/12/13/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron-SSBLYQ3BOBBWDCALMFMJPVH3SQ/",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ]
         },
@@ -27596,6 +26710,17 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "le-pen-institutions-16",
+              "text": "Permettre au référendum d'initiative populaire de reprendre un texte censuré par le Conseil constitutionnel",
+              "source": {
+                "label": "La Gazette France (AFP), 09/12/2026",
+                "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
+                "date": "2026-12-09"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ]
         },
@@ -33158,7 +32283,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "finances-publiques": {
           "status": "measures",
@@ -33505,7 +32630,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "sante": {
           "status": "measures",
@@ -34424,7 +33549,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "education": {
           "status": "measures",
@@ -35156,7 +34281,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "logement": {
           "status": "measures",
@@ -35503,7 +34628,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "securite-justice": {
           "status": "measures",
@@ -36081,7 +35206,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "immigration": {
           "status": "measures",
@@ -36285,7 +35410,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -37116,7 +36241,7 @@
               "updatedAt": "2026-12-19"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "agriculture": {
           "status": "measures",
@@ -37518,7 +36643,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "institutions": {
           "status": "measures",
@@ -37953,7 +37078,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "europe-defense": {
           "status": "measures",
@@ -38608,7 +37733,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         },
         "numerique-societe": {
           "status": "measures",
@@ -39417,7 +38542,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-14"
+          "checkedAt": "2026-12-21"
         }
       }
     },
@@ -48821,14 +47946,14 @@
       "id": "roussel",
       "programme": {
         "status": "partial",
-        "label": "fabienroussel2027.fr – « Nos propositions » et cahiers thématiques des Jours heureux du PCF ; aucun programme complet 2027 publié au 12/12/2026",
+        "label": "fabienroussel2027.fr – « Nos propositions » et cahiers thématiques des Jours heureux du PCF ; aucun programme complet 2027 publié au 21/12/2026",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
         "date": "2026-12-05"
       },
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-pouvoir-achat-1",
@@ -48997,14 +48122,14 @@
             },
             {
               "id": "roussel-pouvoir-achat-16",
-              "text": "Donner aux salariés 50 % des droits de vote dans les conseils d'administration des grandes entreprises, seuils et modalités non précisés",
+              "text": "Donner aux salariés 50 % des droits de vote dans les conseils d'administration des grandes entreprises, avec un droit de veto sur les délocalisations",
               "source": {
-                "label": "Économie Matin – Droits de vote des salariés (LCI, 24/11/2026)",
-                "url": "https://www.economiematin.fr/?p=244310",
-                "date": "2026-11-24"
+                "label": "Travailleur alpin, réunion publique de Fabien Roussel à Échirolles (15/12/2026)",
+                "url": "https://travailleur-alpin.fr/2026/12/17/industrie-jeunesse-vie-chere-a-echirolles-fabien-roussel-marque-sa-difference/",
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-12",
-              "updatedAt": "2026-12-12"
+              "updatedAt": "2026-12-21"
             },
             {
               "id": "roussel-pouvoir-achat-17",
@@ -49082,12 +48207,56 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "roussel-pouvoir-achat-24",
+              "text": "Rendre en moyenne 400 € de pouvoir d'achat par mois aux salariés et aux retraités",
+              "source": {
+                "label": "Travailleur alpin, réunion publique de Fabien Roussel à Échirolles (15/12/2026)",
+                "url": "https://travailleur-alpin.fr/2026/12/17/industrie-jeunesse-vie-chere-a-echirolles-fabien-roussel-marque-sa-difference/",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
+            },
+            {
+              "id": "roussel-pouvoir-achat-25",
+              "text": "Porter la part de l'industrie de 10 à 15 % du PIB d'ici 2035",
+              "source": {
+                "label": "fabienroussel2027.fr, actualités : présentation du plan climat Empreinte 2050, 14/12/2026",
+                "url": "https://www.fabienroussel2027.fr/posts",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
+            },
+            {
+              "id": "roussel-pouvoir-achat-26",
+              "text": "Refuser la fin des 35 heures",
+              "source": {
+                "label": "fabienroussel2027.fr, actualités : BFMTV, 14/12/2026",
+                "url": "https://www.fabienroussel2027.fr/posts",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
+            },
+            {
+              "id": "roussel-pouvoir-achat-27",
+              "text": "Confier les autoroutes à une entreprise publique à la fin des concessions (2031-2035) et baisser fortement les péages, sans taux précisé",
+              "source": {
+                "label": "fabienroussel2027.fr, actualités : BFMTV, 14/12/2026",
+                "url": "https://www.fabienroussel2027.fr/posts",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ]
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-finances-publiques-1",
@@ -49192,7 +48361,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-sante-1",
@@ -49308,7 +48477,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-education-1",
@@ -49441,12 +48610,23 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "roussel-education-13",
+              "text": "Créer une allocation d'autonomie pour les étudiants, sans montant précisé",
+              "source": {
+                "label": "Travailleur alpin, réunion publique de Fabien Roussel à Échirolles (15/12/2026)",
+                "url": "https://travailleur-alpin.fr/2026/12/17/industrie-jeunesse-vie-chere-a-echirolles-fabien-roussel-marque-sa-difference/",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ]
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-logement-1",
@@ -49837,7 +49017,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-securite-justice-1",
@@ -49915,12 +49095,34 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "roussel-securite-justice-8",
+              "text": "Renforcer les effectifs de la police nationale, de la justice et des douanes contre le narcotrafic et démanteler les circuits financiers des réseaux",
+              "source": {
+                "label": "Travailleur alpin, réunion publique de Fabien Roussel à Échirolles (15/12/2026)",
+                "url": "https://travailleur-alpin.fr/2026/12/17/industrie-jeunesse-vie-chere-a-echirolles-fabien-roussel-marque-sa-difference/",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
+            },
+            {
+              "id": "roussel-securite-justice-9",
+              "text": "Adopter une loi d'amnistie pour les syndicalistes poursuivis",
+              "source": {
+                "label": "Travailleur alpin, réunion publique de Fabien Roussel à Échirolles (15/12/2026)",
+                "url": "https://travailleur-alpin.fr/2026/12/17/industrie-jeunesse-vie-chere-a-echirolles-fabien-roussel-marque-sa-difference/",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ]
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-immigration-1",
@@ -49948,7 +49150,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-ecologie-energie-1",
@@ -50125,12 +49327,34 @@
               },
               "addedAt": "2026-12-05",
               "updatedAt": "2026-12-05"
+            },
+            {
+              "id": "roussel-ecologie-energie-17",
+              "text": "Relancer la filière des réacteurs nucléaires à neutrons rapides",
+              "source": {
+                "label": "fabienroussel2027.fr, actualités : présentation du plan climat Empreinte 2050, 14/12/2026",
+                "url": "https://www.fabienroussel2027.fr/posts",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
+            },
+            {
+              "id": "roussel-ecologie-energie-18",
+              "text": "Produire en France un million de pompes à chaleur dans le cadre d'un plan de sortie du gaz et du fioul",
+              "source": {
+                "label": "Travailleur alpin, réunion publique de Fabien Roussel à Échirolles (15/12/2026)",
+                "url": "https://travailleur-alpin.fr/2026/12/17/industrie-jeunesse-vie-chere-a-echirolles-fabien-roussel-marque-sa-difference/",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ]
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-agriculture-1",
@@ -50246,7 +49470,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-institutions-1",
@@ -50296,7 +49520,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-europe-defense-1",
@@ -50489,7 +49713,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-12",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "roussel-numerique-societe-1",
@@ -50589,6 +49813,17 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "roussel-numerique-societe-10",
+              "text": "Réguler les usages de l'intelligence artificielle à l'échelle internationale",
+              "source": {
+                "label": "Travailleur alpin, réunion publique de Fabien Roussel à Échirolles (15/12/2026)",
+                "url": "https://travailleur-alpin.fr/2026/12/17/industrie-jeunesse-vie-chere-a-echirolles-fabien-roussel-marque-sa-difference/",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ]
         }
@@ -50605,7 +49840,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-pouvoir-achat-1",
@@ -50864,7 +50099,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-finances-publiques-1",
@@ -51013,7 +50248,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-sante-1",
@@ -51195,7 +50430,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-education-1",
@@ -51520,7 +50755,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-logement-1",
@@ -51625,7 +50860,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-securite-justice-1",
@@ -51873,7 +51108,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-immigration-1",
@@ -51956,7 +51191,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-ecologie-energie-1",
@@ -52177,12 +51412,23 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "villepin-ecologie-energie-21",
+              "text": "Créer un institut de recherche environnementale consacré aux sargasses",
+              "source": {
+                "label": "Outremers 360 (AFP), « En Martinique, Dominique de Villepin esquisse son programme pour l'Outre-mer »",
+                "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
+                "date": "2026-12-19"
+              },
+              "addedAt": "2026-12-21",
+              "updatedAt": "2026-12-21"
             }
           ]
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-agriculture-1",
@@ -52375,7 +51621,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-institutions-1",
@@ -52599,14 +51845,14 @@
             },
             {
               "id": "villepin-institutions-21",
-              "text": "Nommer à l'Élysée un secrétaire général aux outre-mer doté d'un pouvoir d'arbitrage",
+              "text": "Rattacher les Outre-mer à l'Élysée : secrétaire général doté d'un pouvoir d'arbitrage et conseil des Outre-mer réuni chaque mois",
               "source": {
-                "label": "La France humaniste, programme « Réussir à nouveau », chapitre 9, proposition 083 (présenté le 20/11/2026)",
-                "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html",
-                "date": "2026-11-20"
+                "label": "RCI Martinique, entretien de Dominique de Villepin (journal de 13 h)",
+                "url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
+                "date": "2026-12-18"
               },
               "addedAt": "2026-12-05",
-              "updatedAt": "2026-12-05"
+              "updatedAt": "2026-12-21"
             },
             {
               "id": "villepin-institutions-22",
@@ -52689,7 +51935,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-europe-defense-1",
@@ -52959,7 +52205,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-21",
           "measures": [
             {
               "id": "villepin-numerique-societe-1",

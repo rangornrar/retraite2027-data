@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-19",
+  "publishedAt": "2026-12-21",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -305,11 +305,12 @@
     "measures": [
       {
         "theme": "REVENU",
-        "text": "Projet de loi de finances 2027 en discussion : barème revalorisé de 2,1 %, contribution exceptionnelle des grandes entreprises reconduite. L'app applique la loi votée pour 2026.",
+        "text": "Loi de finances 2027 adoptée définitivement le 18/12/2026, non promulguée (Conseil constitutionnel) : barème revalorisé de 2,2 %, abattement de 10 % sur les pensions plafonné à 1 000 € par foyer. L'app applique la loi votée pour 2026.",
         "modelled": false,
         "source": {
-          "label": "Toutsurmesfinances, barème 2027",
-          "url": "https://www.toutsurmesfinances.com/impots/bareme-de-l-impot-sur-le-revenu.html"
+          "label": "Dates et droits, « Barème impôt 2027 : tranches, décote, budget adopté »",
+          "url": "https://www.datesetdroits.fr/impots-budget/bareme-impot-2027/",
+          "date": "2026-12-20"
         }
       },
       {
@@ -3810,66 +3811,6 @@
             "label": "Nous France, page « Vision » (non datée, consultée le 03/12/2026, relevé votons-2027.fr)",
             "url": "https://www.nousfrance.fr/vision/",
             "date": "2026-12-03"
-          }
-        }
-      ]
-    },
-    {
-      "id": "cazeneuve",
-      "params": {},
-      "notComputable": {
-        "PATRIMOINE": "Contribution des très grandes fortunes non chiffrée",
-        "PRODUCTION": "Baisse des impôts de production non chiffrée"
-      },
-      "measures": [
-        {
-          "theme": "PATRIMOINE",
-          "text": "Faire payer effectivement l'impôt aux très grandes fortunes, sans taux ni seuil publiés",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "theme": "REVENU",
-          "text": "Accroître la contribution des plus hauts revenus du capital et des rentes ; rééquilibrer la taxation entre travail et capital (sans taux publié)",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "theme": "PRODUCTION",
-          "text": "Baisse des impôts de production au bénéfice des ETI, PME et TPE, financée par une réduction des aides fiscales ; impôts visés non précisés",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "theme": "REVENU",
-          "text": "Réduire les dérogations et niches fiscales pour simplifier l'impôt",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
-          }
-        },
-        {
-          "theme": "SOCIETES",
-          "text": "Cibler les incitations fiscales sur la recherche et l'investissement productif",
-          "modelled": false,
-          "source": {
-            "label": "Lettre de Bernard Cazeneuve aux Français, « Tenir la promesse de la France » (La Convention)",
-            "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
-            "date": "2026-07-15"
           }
         }
       ]
