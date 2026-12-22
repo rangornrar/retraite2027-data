@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-21",
+  "publishedAt": "2026-12-22",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -4383,6 +4383,16 @@
             "label": "delphinebatho.fr, « Les artisans du bâtiment veulent du travail ! »",
             "url": "https://www.delphinebatho.fr/les-artisans-du-batiment-veulent-du-travail/",
             "date": "2026-09-29"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Maintien de l'exonération d'accise sur l'électricité pour l'autoconsommation collective, dont le projet de loi de finances 2027 prévoyait la suppression",
+          "modelled": false,
+          "source": {
+            "label": "delphinebatho.fr, « Énergies renouvelables : l'État doit respecter ses engagements »",
+            "url": "https://delphinebatho.fr/energies-renouvelables-letat-doit-respecter-ses-engagements/",
+            "date": "2026-12-17"
           }
         }
       ]

@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-21"
+MAJ = "2026-12-22"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -123,7 +123,9 @@ cand("asselineau", nc={"IMPOT_REVENU": "Deux tranches supplémentaires au-delà 
     m("PRODUCTION", "Abattement supplémentaire de 5 % des cotisations pour les entreprises respectant l'égalité salariale entre femmes et hommes ; soutien fiscal aux productions locales", False, S_UPR),
     m("SOCIETES", "Imposition des GAFAM sur les bénéfices réalisés en France, sans taux", False, S_UPR)])
 cand("batho", mesures=[m("CONSOMMATION", "Soutien à une TVA à taux réduit sur tous les travaux de rénovation, demandée par la CAPEB (taux non précisé)", False,
-    src("delphinebatho.fr, « Les artisans du bâtiment veulent du travail ! »", "https://www.delphinebatho.fr/les-artisans-du-batiment-veulent-du-travail/", "2026-09-29"))])
+    src("delphinebatho.fr, « Les artisans du bâtiment veulent du travail ! »", "https://www.delphinebatho.fr/les-artisans-du-batiment-veulent-du-travail/", "2026-09-29")),
+    m("CONSOMMATION", "Maintien de l'exonération d'accise sur l'électricité pour l'autoconsommation collective, dont le projet de loi de finances 2027 prévoyait la suppression", False,
+      src("delphinebatho.fr, « Énergies renouvelables : l'État doit respecter ses engagements »", "https://delphinebatho.fr/energies-renouvelables-letat-doit-respecter-ses-engagements/", "2026-12-17"))])
 def S_BECHT(n): return src(f"Olivier Becht, « Le Projet France – Refonder ou périr », partie {n}", f"https://becht2027.fr/chapitre/partie-{n}/", "2026-09-24")
 cand("becht", mesures=[
     m("REVENU", "Taux des impôts maintenus, sans hausse ni baisse, pendant le redressement des comptes publics", False, S_BECHT(10)),

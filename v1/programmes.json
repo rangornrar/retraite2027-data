@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-21",
+  "publishedAt": "2026-12-22",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -2815,7 +2815,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "finances-publiques": {
           "status": "measures",
@@ -3019,7 +3019,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "sante": {
           "status": "measures",
@@ -3245,7 +3245,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "education": {
           "status": "measures",
@@ -3285,14 +3285,14 @@
             },
             {
               "id": "attal-education-4",
-              "text": "Soumettre à référendum l'interdiction des réseaux sociaux aux moins de 15 ans",
+              "text": "Soumettre à référendum (article 11) l'interdiction des réseaux sociaux aux moins de 15 ans : fils d'actualité supprimés, messageries gardées, âge vérifié par un tiers sans données d'identité",
               "source": {
-                "label": "attalpresident.fr – Dans La Tribune Dimanche",
-                "url": "https://attalpresident.fr/actualites/dans-la-tribune-dimanche-gabriel-attal-veut-un-referendum-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans",
-                "date": "2026-08-16"
+                "label": "attalpresident.fr, « Amende contre TikTok : ce que propose Gabriel Attal »",
+                "url": "https://attalpresident.fr/actualites/amende-tiktok-propose-gabriel-attal",
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-22"
             },
             {
               "id": "attal-education-5",
@@ -3713,7 +3713,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "logement": {
           "status": "measures",
@@ -3862,7 +3862,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "securite-justice": {
           "status": "measures",
@@ -4352,7 +4352,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "immigration": {
           "status": "measures",
@@ -4457,7 +4457,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -4771,7 +4771,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "agriculture": {
           "status": "measures",
@@ -4942,7 +4942,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "institutions": {
           "status": "measures",
@@ -5179,7 +5179,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "europe-defense": {
           "status": "measures",
@@ -5274,14 +5274,14 @@
             },
             {
               "id": "attal-europe-defense-9",
-              "text": "Lancer une revue complète des programmes d'armement dès les premiers mois pour contrôler coûts et délais",
+              "text": "Revoir dès 2027 les programmes d'armement pour contrôler coûts et délais, en priorité drones, robotique, IA et quantique, avec les enseignements de la guerre en Ukraine",
               "source": {
-                "label": "attalpresident.fr – Mesure : audit des programmes d'armement",
-                "url": "https://attalpresident.fr/programme/mesures/audit-programmes-armement",
-                "date": "2026-07-03"
+                "label": "Armees.com, « Gabriel Attal : un livre blanc de la défense en 2027 »",
+                "url": "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones",
+                "date": "2026-12-18"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-22"
             },
             {
               "id": "attal-europe-defense-10",
@@ -5469,9 +5469,64 @@
               },
               "addedAt": "2026-12-21",
               "updatedAt": "2026-12-21"
+            },
+            {
+              "id": "attal-europe-defense-27",
+              "text": "Poursuivre et amplifier le soutien de la France à l'Ukraine",
+              "source": {
+                "label": "La Gazette France (AFP), « Présidentielle : le souhait de Poutine est que Le Pen soit élue, selon Attal »",
+                "url": "https://www.lagazettefrance.fr/article/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "attal-europe-defense-28",
+              "text": "Conditionner toute perspective de paix en Ukraine au respect de sa souveraineté et de son intégrité territoriale",
+              "source": {
+                "label": "attalpresident.fr, « Gabriel Attal se rend en Ukraine pour réaffirmer son soutien au peuple ukrainien »",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-se-rend-en-ukraine",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "attal-europe-defense-29",
+              "text": "Soutenir le développement d'une capacité antibalistique commune ukraino-européenne",
+              "source": {
+                "label": "Armees.com, « Gabriel Attal : un livre blanc de la défense en 2027 »",
+                "url": "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "attal-europe-defense-30",
+              "text": "Réaliser un inventaire minier européen dès fin 2027 et créer une filière européenne de recyclage des métaux critiques et des terres rares",
+              "source": {
+                "label": "Toute l'Europe, « Programmes de la présidentielle 2027 : l'Europe souveraine dans le programme de Gabriel Attal »",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "attal-europe-defense-31",
+              "text": "Développer à l'échelle européenne les interconnexions énergétiques et le stockage, et recourir à l'endettement commun pour l'adaptation au climat",
+              "source": {
+                "label": "Toute l'Europe, « Programmes de la présidentielle 2027 : l'Europe souveraine dans le programme de Gabriel Attal »",
+                "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "numerique-societe": {
           "status": "measures",
@@ -5708,7 +5763,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         }
       }
     },
@@ -5758,7 +5813,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "finances-publiques": {
           "status": "measures",
@@ -5797,7 +5852,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "sante": {
           "status": "measures",
@@ -5836,7 +5891,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "education": {
           "status": "measures",
@@ -5886,7 +5941,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "logement": {
           "status": "measures",
@@ -5925,7 +5980,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "securite-justice": {
           "status": "measures",
@@ -6019,11 +6074,11 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -6181,9 +6236,20 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "batho-ecologie-energie-15",
+              "text": "Maintenir les quelque 220 000 contrats d'achat d'électricité photovoltaïque (S06, S10) dont le projet de loi de finances 2027 prévoit la résiliation, sans remise en cause rétroactive",
+              "source": {
+                "label": "delphinebatho.fr, « Énergies renouvelables : l'État doit respecter ses engagements »",
+                "url": "https://delphinebatho.fr/energies-renouvelables-letat-doit-respecter-ses-engagements/",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "agriculture": {
           "status": "measures",
@@ -6266,7 +6332,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "institutions": {
           "status": "measures",
@@ -6338,7 +6404,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "europe-defense": {
           "status": "measures",
@@ -6410,7 +6476,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "numerique-societe": {
           "status": "measures",
@@ -6460,7 +6526,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         }
       }
     },
@@ -6673,9 +6739,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "becht-pouvoir-achat-19",
+              "text": "Ramener la France parmi les 5 premières puissances économiques mondiales",
+              "source": {
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 3",
+                "url": "https://becht2027.fr/chapitre/partie-3/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "finances-publiques": {
           "status": "measures",
@@ -6748,14 +6825,14 @@
             },
             {
               "id": "becht-finances-publiques-7",
-              "text": "Créer le Fonds Marianne, fonds souverain garanti par l'État visant à terme un cinquième de l'épargne nationale (plus de 1 200 Md€), investi en France et outre-mer",
+              "text": "Créer le Fonds Marianne, fonds souverain à capital et rémunération garantis par l'État, visant un cinquième de l'épargne nationale (plus de 1 200 Md€), investi en France et outre-mer",
               "source": {
-                "label": "Le Projet France, partie 4 (modèle économique)",
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 4",
                 "url": "https://becht2027.fr/chapitre/partie-4/",
                 "date": "2026-09-24"
               },
               "addedAt": "2026-12-02",
-              "updatedAt": "2026-12-02"
+              "updatedAt": "2026-12-22"
             },
             {
               "id": "becht-finances-publiques-8",
@@ -6791,7 +6868,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "sante": {
           "status": "measures",
@@ -7180,9 +7257,31 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "becht-sante-36",
+              "text": "Faire de la pharmacie le premier lieu de santé de proximité afin d'éviter la fermeture des officines",
+              "source": {
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 6",
+                "url": "https://becht2027.fr/chapitre/partie-6/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "becht-sante-37",
+              "text": "Communiquer chaque année à chaque assuré le détail de ce que la Sécurité sociale a pris en charge pour lui",
+              "source": {
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 8",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "education": {
           "status": "measures",
@@ -7494,9 +7593,31 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "becht-education-29",
+              "text": "Permettre aux directeurs des organismes de recherche de fixer les salaires des chercheurs",
+              "source": {
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 4",
+                "url": "https://becht2027.fr/chapitre/partie-4/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "becht-education-30",
+              "text": "Rendre les élèves responsables de la propreté de leur classe et de leur école",
+              "source": {
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 7",
+                "url": "https://becht2027.fr/chapitre/partie-7/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "logement": {
           "status": "measures",
@@ -7590,7 +7711,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "securite-justice": {
           "status": "measures",
@@ -7937,7 +8058,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "immigration": {
           "status": "measures",
@@ -8152,7 +8273,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -8356,7 +8477,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "agriculture": {
           "status": "measures",
@@ -8459,9 +8580,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "becht-agriculture-10",
+              "text": "Réviser la politique agricole commune (PAC)",
+              "source": {
+                "label": "Hérault Tribune, « Présidentielle 2027 : au milieu des vignes biterroises, Olivier Becht défend son \"projet France\" »",
+                "url": "https://echo-des-tribunes.com/herault-tribune/articles/presidentielle-2027-au-milieu-des-vignes-biterroises-olivier-becht-defend-son-projet-france",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "institutions": {
           "status": "measures",
@@ -8696,9 +8828,42 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "becht-institutions-22",
+              "text": "Organiser des agoras citoyennes dans chaque commune pendant les 6 mois de débat précédant un référendum d'initiative citoyenne",
+              "source": {
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 8",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "becht-institutions-23",
+              "text": "Axer la formation des fonctionnaires sur la recherche de solutions concrètes plutôt que sur l'application des normes",
+              "source": {
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 8",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "becht-institutions-24",
+              "text": "Engager une réflexion sur le vote obligatoire",
+              "source": {
+                "label": "Olivier Becht, « Le Projet France – Refonder ou périr », partie 8",
+                "url": "https://becht2027.fr/chapitre/partie-8/",
+                "date": "2026-09-24"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "europe-defense": {
           "status": "measures",
@@ -9023,7 +9188,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "numerique-societe": {
           "status": "measures",
@@ -9535,7 +9700,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         }
       }
     },
@@ -26947,6 +27112,17 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "le-pen-europe-defense-21",
+              "text": "Poursuivre les livraisons d'armes à l'Ukraine, sans nouvel engagement financier envers Kiev",
+              "source": {
+                "label": "Business AM, « Marine Le Pen souhaite continuer à fournir des armes à l'Ukraine, mais exclut toute nouvelle aide financière »",
+                "url": "https://fr.businessam.be/la-candidate-a-la-presidence-francaise-marine-le-pen-souhaite-continuer-a-fournir-des-armes-a-lukraine-mais-exclut-toute-nouvelle-aide-financiere",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ]
         },
@@ -42641,9 +42817,9 @@
       "id": "polony",
       "programme": {
         "status": "partial",
-        "label": "« 15 mesures » publiées sur npolony.fr (projet annoncé en 14 livres, dont Outre-mer et Handicap en ligne), présentées avant le meeting du 12/12/2026",
-        "url": "https://www.npolony.fr/projet/mesures",
-        "date": "2026-12-10"
+        "label": "« 15 mesures » (10/12/2026) et 3 livres thématiques sur 14 annoncés publiés sur npolony.fr (Outre-mer, Handicap, École en version 4 du 21/12/2026) ; programme détaillé annoncé pour début janvier 2027",
+        "url": "https://www.npolony.fr/projet",
+        "date": "2026-12-21"
       },
       "themes": {
         "pouvoir-achat": {
@@ -42859,7 +43035,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "finances-publiques": {
           "status": "measures",
@@ -42920,7 +43096,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "sante": {
           "status": "measures",
@@ -43069,7 +43245,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "education": {
           "status": "measures",
@@ -43087,14 +43263,14 @@
             },
             {
               "id": "polony-education-5",
-              "text": "Réorienter vers l'école primaire une partie des moyens consacrés au lycée",
+              "text": "Donner la priorité budgétaire à l'école primaire, notamment à la maternelle, pour réduire le nombre d'élèves par classe",
               "source": {
-                "label": "Sud Radio – propositions de Natacha Polony pour l'école",
-                "url": "https://www.sudradio.fr/sud-radio/no-future-et-irresponsabilite-generalisee-les-declarations-chocs-et-les-solutions-de-natacha-polony-pour-les-lycees-et-leducation",
-                "date": "2026-10-14"
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
               },
               "addedAt": "2026-12-07",
-              "updatedAt": "2026-12-07"
+              "updatedAt": "2026-12-22"
             },
             {
               "id": "polony-education-6",
@@ -43109,14 +43285,14 @@
             },
             {
               "id": "polony-education-7",
-              "text": "Recréer des Écoles normales pour former les enseignants, avec 100 heures de formation continue par an et une hausse de 20 % des rémunérations ; augmenter leur nombre",
+              "text": "Recréer des Écoles normales accueillant les futurs professeurs dès le bac, avec études rémunérées ; imposer 100 heures de formation continue par an ; augmenter les rémunérations d'au moins 20 %",
               "source": {
-                "label": "Site de campagne npolony.fr, « Les 15 mesures » (mention « décembre 2026 », présentées par la presse les 9-10/12/2026)",
-                "url": "https://www.npolony.fr/projet/mesures",
-                "date": "2026-12-10"
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
               },
               "addedAt": "2026-12-07",
-              "updatedAt": "2026-12-11"
+              "updatedAt": "2026-12-22"
             },
             {
               "id": "polony-education-8",
@@ -43197,14 +43373,14 @@
             },
             {
               "id": "polony-education-12",
-              "text": "Remplacer le baccalauréat par des certifications nationales anonymes de la 6e à la terminale, conçues par un organisme public indépendant et repassables autant de fois que nécessaire",
+              "text": "Remplacer le baccalauréat et le brevet par des certifications nationales anonymes à niveaux gradués, conçues par un organisme public indépendant (banque de sujets, en ligne), repassables à volonté",
               "source": {
-                "label": "« 15 mesures pour changer la France » (PDF, v1.0) — npolony.fr",
-                "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
-                "date": "2026-12-10"
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
               },
               "addedAt": "2026-12-11",
-              "updatedAt": "2026-12-15"
+              "updatedAt": "2026-12-22"
             },
             {
               "id": "polony-education-13",
@@ -43260,13 +43436,112 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "polony-education-18",
+              "text": "Créer un statut de directeur d'école sur le modèle des chefs d'établissement et laisser aux établissements des heures à répartir librement",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "polony-education-19",
+              "text": "Créer un organisme indépendant d'évaluation des établissements scolaires, dont les résultats seraient publics",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "polony-education-20",
+              "text": "Instaurer un moratoire sur les fermetures d'écoles dans les territoires ruraux et établir la carte scolaire sur trois ans",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "polony-education-21",
+              "text": "Réduire de 100 à 200 heures par an le temps de classe dans le second degré selon les niveaux ; au lycée, consacrer une journée par semaine au service civique, à l'engagement associatif ou aux stages",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "polony-education-22",
+              "text": "Supprimer le mouvement déconcentré et la double mobilité en début de carrière dans le second degré, et permettre de candidater sur un poste précis dans une académie",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "polony-education-23",
+              "text": "Créer un corps de professeurs « pairs experts », avec décharge d'heures ou rémunération complémentaire",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "polony-education-24",
+              "text": "Donner aux AED et aux AESH un statut d'assistant pédagogique, intégrés aux équipes et employés à temps complet",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "polony-education-25",
+              "text": "Certifier les professeurs des écoles pour l'apprentissage de la lecture au CP et labelliser les manuels scolaires",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "polony-education-26",
+              "text": "Fixer comme objectif le niveau A1 en anglais à la fin de l'école primaire",
+              "source": {
+                "label": "npolony.fr, Livre 06 « École » (version 4)",
+                "url": "https://www.npolony.fr/projet/ecole",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "polony-logement-1",
@@ -43461,7 +43736,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "immigration": {
           "status": "measures",
@@ -43610,7 +43885,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -43759,7 +44034,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "agriculture": {
           "status": "measures",
@@ -43897,7 +44172,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "institutions": {
           "status": "measures",
@@ -43991,7 +44266,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "europe-defense": {
           "status": "measures",
@@ -44107,7 +44382,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         },
         "numerique-societe": {
           "status": "measures",
@@ -44234,7 +44509,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-22"
         }
       }
     },
@@ -49117,6 +49392,17 @@
               },
               "addedAt": "2026-12-21",
               "updatedAt": "2026-12-21"
+            },
+            {
+              "id": "roussel-securite-justice-10",
+              "text": "Amnistier les jeunes condamnés pour leur seule participation à des manifestations, en excluant les auteurs de pillages ou de violences contre les forces de l'ordre",
+              "source": {
+                "label": "Beloud (reprise de BFMTV, BFM Politique), « Manifestations : Fabien Roussel demande l'amnistie des jeunes »",
+                "url": "https://www.beloud.com/news/153390342",
+                "date": "2026-12-20"
+              },
+              "addedAt": "2026-12-22",
+              "updatedAt": "2026-12-22"
             }
           ]
         },
@@ -52695,7 +52981,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-pouvoir-achat-1",
@@ -52778,7 +53064,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-finances-publiques-1",
@@ -52828,7 +53114,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-sante-1",
@@ -52922,7 +53208,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-education-1",
@@ -53005,7 +53291,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-logement-1",
@@ -53055,7 +53341,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-securite-justice-1",
@@ -53182,7 +53468,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-immigration-1",
@@ -53364,7 +53650,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-ecologie-energie-1",
@@ -53414,7 +53700,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-agriculture-1",
@@ -53464,7 +53750,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-institutions-1",
@@ -53558,7 +53844,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-europe-defense-1",
@@ -53608,7 +53894,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-22",
           "measures": [
             {
               "id": "zemmour-numerique-societe-1",
