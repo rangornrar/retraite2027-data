@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-22",
+  "publishedAt": "2026-12-23",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -9750,7 +9750,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "finances-publiques": {
           "status": "measures",
@@ -9800,7 +9800,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "sante": {
           "status": "measures",
@@ -9837,9 +9837,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "bertrand-sante-4",
+              "text": "Réinvestir intégralement dans le système de santé chaque euro économisé grâce à une meilleure organisation des soins",
+              "source": {
+                "label": "Nous France, « Xavier Bertrand : la santé, priorité nationale » (modifié le 21/12/2026)",
+                "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "bertrand-sante-5",
+              "text": "Confier au ministère de la Santé, et non à Bercy, la fixation des priorités de la politique de santé",
+              "source": {
+                "label": "Nous France, « Xavier Bertrand : la santé, priorité nationale » (modifié le 21/12/2026)",
+                "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "education": {
           "status": "measures",
@@ -9878,11 +9900,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "securite-justice": {
           "status": "measures",
@@ -10042,7 +10064,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "immigration": {
           "status": "measures",
@@ -10202,7 +10224,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -10252,7 +10274,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "agriculture": {
           "status": "measures",
@@ -10269,7 +10291,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "institutions": {
           "status": "measures",
@@ -10330,7 +10352,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "europe-defense": {
           "status": "measures",
@@ -10369,7 +10391,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "numerique-societe": {
           "status": "measures",
@@ -10397,7 +10419,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         }
       }
     },
@@ -10405,9 +10427,9 @@
       "id": "branco",
       "programme": {
         "status": "published",
-        "label": "« Le Projet 2027 » – Les Ruches (Juan Branco), ~281 mesures",
+        "label": "« Le Projet » – Les Ruches (Juan Branco), 845 mesures en 14 sections selon le sommaire",
         "url": "https://ruches.org/le-projet",
-        "date": "2026-12-03"
+        "date": "2026-12-22"
       },
       "themes": {
         "pouvoir-achat": {
@@ -10689,7 +10711,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "finances-publiques": {
           "status": "measures",
@@ -10838,7 +10860,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "sante": {
           "status": "measures",
@@ -11339,7 +11361,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "education": {
           "status": "measures",
@@ -11763,7 +11785,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "logement": {
           "status": "measures",
@@ -11811,9 +11833,119 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-logement-5",
+              "text": "Abroger la loi ELAN et fusionner l'ANRU, l'ANAH et les offices publics de l'habitat (OPH)",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-6",
+              "text": "Attribuer les logements sociaux sous un an, avec contrôle fiscal des locataires tous les trois ans et actualisation des loyers chaque semestre",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-7",
+              "text": "Sanctionner les logements inoccupés plus de 12 mois par une amende calculée par mètre de façade, multipliée par le nombre de niveaux et d'années d'inoccupation",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-8",
+              "text": "Supprimer aussi les primes au déménagement, la garantie Visale, Loca-Pass, Mobili-Jeune, Mobili-Pass et MaPrimeAdapt', dans le plan contre la spéculation immobilière",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-9",
+              "text": "Réorienter la production de logements et de bâtiments publics vers l'accessibilité, la qualité architecturale et la consommation énergétique",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-10",
+              "text": "Fixer des critères écologiques et esthétiques stricts dans la politique d'urbanisme nationale",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-11",
+              "text": "Lancer un plan d'arrêt de l'artificialisation des sols et de reconversion des friches industrielles, avec écoconception",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-12",
+              "text": "Rapatrier en centre-ville les structures régaliennes (justice, universités) et les pôles administratifs, pénitentiaires et ferroviaires",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-13",
+              "text": "Créer une agence citoyenne d'accès aux bâtiments publics pour réserver et utiliser les bâtiments sous-exploités ou inexploités",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-logement-14",
+              "text": "Mener une politique pénale visant les bailleurs publics et les organismes HLM",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "securite-justice": {
           "status": "measures",
@@ -12281,7 +12413,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "immigration": {
           "status": "measures",
@@ -12375,7 +12507,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -12643,9 +12775,130 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "branco-ecologie-energie-25",
+              "text": "Soumettre les politiques industrielles et énergétiques à un plan quinquennal porté par le Commissaire au Plan, voté par le Parlement ou par référendum",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-26",
+              "text": "N'imposer aux ménages aucune dépense supplémentaire liée à la transition sans compensation",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-27",
+              "text": "Fusionner Haut-commissariat au Plan, SGPI, France 2030 et CSIA, ainsi que les organismes de prévision COR, CAE, CNI et ADEME",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-28",
+              "text": "Conditionner les aides aux énergies alternatives à une fabrication locale",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-29",
+              "text": "Mettre fin à l'agrivoltaïsme hors des emprises déjà aménagées et renforcer la conditionnalité des subventions photovoltaïques",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-30",
+              "text": "Développer le stockage d'électricité pour limiter l'écrêtement et les prix négatifs",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-31",
+              "text": "Orienter les projets de petits réacteurs vers les réacteurs avancés (AMR)",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-32",
+              "text": "Stocker les déchets nucléaires en subsurface",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-33",
+              "text": "Noter les financements selon leur impact écologique, avec cote ou décote pour le refinancement des banques privées par la banque centrale",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-34",
+              "text": "Assurer en trois ans la traçabilité de l'origine des productions agricoles et industrielles, intermédiaires compris",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
+            },
+            {
+              "id": "branco-ecologie-energie-35",
+              "text": "Renforcer le pass rail",
+              "source": {
+                "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+                "url": "https://ruches.org/le-projet",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "agriculture": {
           "status": "measures",
@@ -12860,7 +13113,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "institutions": {
           "status": "measures",
@@ -13306,7 +13559,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "europe-defense": {
           "status": "measures",
@@ -13587,7 +13840,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "numerique-societe": {
           "status": "measures",
@@ -13835,7 +14088,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         }
       }
     },
@@ -13907,7 +14160,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "finances-publiques": {
           "status": "measures",
@@ -13990,7 +14243,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "sante": {
           "status": "measures",
@@ -14040,7 +14293,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "education": {
           "status": "measures",
@@ -14068,11 +14321,11 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "securite-justice": {
           "status": "measures",
@@ -14188,11 +14441,11 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-23",
           "measures": [
             {
               "id": "dubuisson-immigration-1",
@@ -14244,7 +14497,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "agriculture": {
           "status": "measures",
@@ -14283,7 +14536,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "institutions": {
           "status": "measures",
@@ -14421,7 +14674,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "europe-defense": {
           "status": "measures",
@@ -14460,11 +14713,11 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-16",
+          "checkedAt": "2026-12-23",
           "measures": [
             {
               "id": "dubuisson-numerique-societe-1",
@@ -14485,9 +14738,9 @@
       "id": "dupont-aignan",
       "programme": {
         "status": "published",
-        "label": "Debout la France, « Notre projet » (32 chapitres thématiques) et « Programme et plan de financement économique » (PDF)",
+        "label": "Debout la France, « Notre projet » (32 chapitres thématiques, en cours d'actualisation, livret Logement de décembre 2026) et « Programme et plan de financement économique » (PDF)",
         "url": "https://www.debout-la-france.fr/notre-projet/",
-        "date": "2026-12-04"
+        "date": "2026-12-17"
       },
       "themes": {
         "pouvoir-achat": {
@@ -14879,7 +15132,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "finances-publiques": {
           "status": "measures",
@@ -14996,17 +15249,17 @@
             },
             {
               "id": "dupont-aignan-finances-publiques-11",
-              "text": "Lancer un grand emprunt national assorti d'un avantage fiscal",
+              "text": "Lancer un grand emprunt national aux intérêts défiscalisés et exonéré de droits de succession, pour réduire la dépendance de l'État aux marchés financiers",
               "source": {
-                "label": "Debout la France, projet « Économie et finances »",
-                "url": "https://www.debout-la-france.fr/projet/economie-travail/",
-                "date": "2026-11-18"
+                "label": "Europe 1, « Objectif Élysée 2027 » : ce qu'il faut retenir de l'interview de Nicolas Dupont-Aignan",
+                "url": "https://www.europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-est-linvite-de-laurence-ferrari-ce-mardi-1258793",
+                "date": "2026-12-15"
               },
               "addedAt": "2026-12-09",
-              "updatedAt": "2026-12-09"
+              "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "sante": {
           "status": "measures",
@@ -15551,7 +15804,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "education": {
           "status": "measures",
@@ -16129,7 +16382,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "logement": {
           "status": "measures",
@@ -16147,14 +16400,14 @@
             },
             {
               "id": "dupont-aignan-logement-2",
-              "text": "Relever de 100 000 € le plafond du prêt à taux zéro et allonger le différé, y compris pour les classes moyennes",
+              "text": "Relever de 100 000 € le plafond du prêt à taux zéro, augmenter sa part dans l'emprunt, allonger le différé, y compris pour les revenus moyens, et le rouvrir aux maisons individuelles",
               "source": {
-                "label": "Debout la France, projet « Logement »",
+                "label": "Debout la France, projet « Logement » – 30 mesures pour une France de propriétaires (livret de décembre 2026)",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-23"
             },
             {
               "id": "dupont-aignan-logement-3",
@@ -16169,14 +16422,14 @@
             },
             {
               "id": "dupont-aignan-logement-4",
-              "text": "Doubler la décote par année de location en PSLA (de 1 % à 2 %) et rétablir l'APL accession",
+              "text": "Doubler la décote par année de location en PSLA (de 1 % à 2 %) et rétablir l'APL accession sous conditions de revenus",
               "source": {
-                "label": "Debout la France, projet « Logement »",
+                "label": "Debout la France, projet « Logement » – 30 mesures pour une France de propriétaires (livret de décembre 2026)",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-23"
             },
             {
               "id": "dupont-aignan-logement-5",
@@ -16235,25 +16488,25 @@
             },
             {
               "id": "dupont-aignan-logement-10",
-              "text": "Permettre la transformation de bureaux vacants en logements et un permis de construire à usage évolutif",
+              "text": "Autoriser la conversion de bureaux inutilisés en logements et créer un permis de construire à destinations multiples délivré en une seule fois",
               "source": {
-                "label": "Debout la France, projet « Logement »",
+                "label": "Debout la France, projet « Logement » – 30 mesures pour une France de propriétaires (livret de décembre 2026)",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-23"
             },
             {
               "id": "dupont-aignan-logement-11",
-              "text": "Comptabiliser l'accession sociale dans les quotas SRU et limiter la construction sociale aux communes de moins de 50 % de HLM",
+              "text": "Comptabiliser l'accession sociale dans les quotas SRU et, dans les communes où plus de 50 % des résidences principales sont sociales, ne construire que de la location-accession sociale",
               "source": {
-                "label": "Debout la France, projet « Logement »",
+                "label": "Debout la France, projet « Logement » – 30 mesures pour une France de propriétaires (livret de décembre 2026)",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-23"
             },
             {
               "id": "dupont-aignan-logement-12",
@@ -16268,25 +16521,25 @@
             },
             {
               "id": "dupont-aignan-logement-13",
-              "text": "Imposer aux locataires HLM devenus propriétaires de quitter leur logement sous un an",
+              "text": "Imposer aux locataires HLM devenus propriétaires d'un logement de taille similaire de quitter leur logement social sous un an",
               "source": {
-                "label": "Debout la France, projet « Logement »",
+                "label": "Debout la France, projet « Logement » – 30 mesures pour une France de propriétaires (livret de décembre 2026)",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-23"
             },
             {
               "id": "dupont-aignan-logement-14",
-              "text": "Confier la présidence des commissions d'attribution au maire ou au président d'intercommunalité",
+              "text": "Confier la présidence des commissions d'attribution au maire ou au président de la communauté de communes, sous contrôle de la préfecture",
               "source": {
-                "label": "Debout la France, projet « Logement »",
+                "label": "Debout la France, projet « Logement » – 30 mesures pour une France de propriétaires (livret de décembre 2026)",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-23"
             },
             {
               "id": "dupont-aignan-logement-15",
@@ -16312,14 +16565,14 @@
             },
             {
               "id": "dupont-aignan-logement-17",
-              "text": "Construire des logements étudiants sur le foncier public",
+              "text": "Développer une offre de logements étudiants abordables sur le foncier public et celui des collectivités",
               "source": {
-                "label": "Debout la France, projet « Logement »",
+                "label": "Debout la France, projet « Logement » – 30 mesures pour une France de propriétaires (livret de décembre 2026)",
                 "url": "https://www.debout-la-france.fr/projet/logement/",
-                "date": "2026-09-30"
+                "date": "2026-12-17"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-23"
             },
             {
               "id": "dupont-aignan-logement-18",
@@ -16399,7 +16652,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "securite-justice": {
           "status": "measures",
@@ -16615,14 +16868,14 @@
             },
             {
               "id": "dupont-aignan-securite-justice-20",
-              "text": "Porter le budget de la Justice de 10,1 Md€ à 15 Md€ et augmenter le nombre de magistrats et greffiers",
+              "text": "Doubler le budget du ministère de la Justice (+2 Md€ en 2027 jusqu'à +6 Md€ par an en 2032) et augmenter le nombre de magistrats et greffiers",
               "source": {
-                "label": "Debout la France, projet « Justice »",
-                "url": "https://www.debout-la-france.fr/projet/justice/",
-                "date": "2026-12-02"
+                "label": "Entrevue, « Nicolas Dupont-Aignan plaide pour 40 000 places de prison et un doublement du budget justice » (BFMTV, 18/12/2026)",
+                "url": "https://entrevue.fr/presidentielle-2027/justice-dupont-aignan-promet-de-doubler-le-budget-et-de-creer-40-000-places/",
+                "date": "2026-12-19"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-23"
             },
             {
               "id": "dupont-aignan-securite-justice-21",
@@ -16933,7 +17186,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "immigration": {
           "status": "measures",
@@ -17236,7 +17489,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -17638,7 +17891,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "agriculture": {
           "status": "measures",
@@ -18007,7 +18260,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "institutions": {
           "status": "measures",
@@ -18178,7 +18431,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "europe-defense": {
           "status": "measures",
@@ -18690,7 +18943,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         },
         "numerique-societe": {
           "status": "measures",
@@ -19224,7 +19477,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-16"
+          "checkedAt": "2026-12-23"
         }
       }
     },
@@ -44823,7 +45076,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "finances-publiques": {
           "status": "measures",
@@ -44983,7 +45236,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "sante": {
           "status": "measures",
@@ -45130,9 +45383,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "retailleau-sante-14",
+              "text": "Maintenir l'assurance maladie obligatoire publique, sans mise en concurrence de la Sécurité sociale avec des assureurs privés",
+              "source": {
+                "label": "Hérault Tribune, « À Sète, Bruno Retailleau défend sa candidature… » (meeting du 18/12/2026)",
+                "url": "https://echo-des-tribunes.com/herault-tribune/articles/presidentielle-2027-a-sete-bruno-retailleau-defend-sa-candidature-devant-une-salle-clairsemee",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-23",
+              "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "education": {
           "status": "measures",
@@ -45424,7 +45688,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "logement": {
           "status": "measures",
@@ -45606,7 +45870,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "securite-justice": {
           "status": "measures",
@@ -45843,7 +46107,7 @@
               "updatedAt": "2026-12-16"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "immigration": {
           "status": "measures",
@@ -46102,7 +46366,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -46317,7 +46581,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "agriculture": {
           "status": "measures",
@@ -46576,7 +46840,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "institutions": {
           "status": "measures",
@@ -46703,7 +46967,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "europe-defense": {
           "status": "measures",
@@ -46885,7 +47149,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         },
         "numerique-societe": {
           "status": "measures",
@@ -47133,7 +47397,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-15"
+          "checkedAt": "2026-12-23"
         }
       }
     },

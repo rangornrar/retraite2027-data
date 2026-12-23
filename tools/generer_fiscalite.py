@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-22"
+MAJ = "2026-12-23"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -145,6 +145,8 @@ cand("bertrand", mesures=[
 S_BRANCO = pt("« Le Projet 2027 » (Les Ruches)")
 S_BRA_E = src("« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)", "https://votons-2027.fr/candidats/branco/programme/economie", "2026-12-03")
 S_BRA_C = src("« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie (consulté le 03/12/2026)", "https://votons-2027.fr/candidats/branco/programme/climat", "2026-12-03")
+S_BRA_P12 = src("« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)", "https://ruches.org/le-projet", "2026-12-22")
+S_BRA_P04 = src("« Le Projet » – Les Ruches (ruches.org/le-projet), section 04 « Économie » (consulté le 22/12/2026)", "https://ruches.org/le-projet", "2026-12-22")
 cand("branco", {"newCompanyMoratoriumYears": v(3, S_BRANCO)},
      {"PATRIMOINE": "ISF rétabli sans barème publié", "SUCCESSION": "Seuils annoncés sans barème des droits"}, [
     m("PATRIMOINE", "Droits de mutation supprimés pour 90 % des foyers ; taxation « confiscatoire » au-delà de 100 M€ (10 M€ hors ligne directe) ; ISF rétabli", False, S_BRANCO),
@@ -153,7 +155,10 @@ cand("branco", {"newCompanyMoratoriumYears": v(3, S_BRANCO)},
     m("PATRIMOINE", "Seuils des droits de succession relevés au-delà de 40 M€ ; exonération de la transmission d'une entreprise familiale sous condition de gouvernance et de présence de l'État au conseil d'administration", False, S_BRA_E),
     m("PATRIMOINE", "ISF conçu comme un précompte sur les droits de succession, sans taux ni seuil publiés", False, S_BRA_E),
     m("PATRIMOINE", "Valeurs cadastrales des taxes foncières actualisées tous les trois ans pour suivre le marché", False, S_BRA_E),
-    m("PATRIMOINE", "Surtaxe sur les 3 % de multipropriétaires, hors résidences principale et secondaire, sans taux publié", False, S_BRA_C),
+    m("PATRIMOINE", "Surtaxe sur les 3 % de multipropriétaires, hors résidences principale et secondaire, sans taux publié ; assiette par foyer, société patrimoniale ou bénéficiaire effectif, coefficient doublé si vacant, triplé si meublé touristique en zone tendue ; produit affecté à la rénovation des logements", False, S_BRA_P12),
+    m("PATRIMOINE", "Moduler la taxe foncière selon le nombre de propriétés détenues dans le monde, avec une déclaration unique des titres fonciers non professionnels", False, S_BRA_P04),
+    m("PATRIMOINE", "Imposer les transactions immobilières récurrentes, sans taux publié", False, S_BRA_P12),
+    m("PATRIMOINE", "Exonérer de droits de mutation et de droit de partage la liquidation d'une succession", False, S_BRA_P04),
     m("REVENU", "Baisse des prélèvements obligatoires pour tous sauf le dernier décile, dont l'imposition effective serait renforcée ; sans barème publié", False, S_BRA_E),
     m("REVENU", "Publication annuelle des revenus fiscaux de chaque citoyen, sur le modèle finlandais", False, S_BRA_E),
     m("REVENU", "Suppression des avantages fiscaux des tickets restaurant, chèques vacances et chèques cadeaux, et de la prime de partage de la valeur", False, S_BRA_E),
@@ -183,7 +188,10 @@ cand("dupont-aignan", {
     "reinvestedCoefficient": v(.5, S_NDA_E),
     "qfCap": v({"cap": 3000}, pt("Projet famille, « porter le quotient familial à 3 000 € par demi-part »", "2026-06-09"))}, mesures=[
     m("REVENU", "Plafond du quotient familial porté à 3 000 € par demi-part (1 807 € aujourd'hui)", True, pt("Projet famille", "2026-06-09")),
-    m("PATRIMOINE", "Résidence principale exclue de l'IFI et des droits de succession", True, S_NDA_L),
+    m("PATRIMOINE", "Résidence principale exclue de l'IFI et des droits de succession ; pour la succession, le livret logement de décembre 2026 fixe un plafond d'un million d'euros, que l'app ne modélise pas (exclusion sans plafond)", True,
+      src("Debout la France, livret « Logement – 30 mesures pour une France de propriétaires » (décembre 2026)", "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Logement-2026_12-10_Livret.pdf", "2026-12-17")),
+    m("PATRIMOINE", "Exonérer d'impôt sur les intérêts et de droits de succession les titres d'un grand emprunt national, sans montant ni taux publiés", False,
+      src("Europe 1, « Objectif Élysée 2027 » : ce qu'il faut retenir de l'interview de Nicolas Dupont-Aignan", "https://www.europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-est-linvite-de-laurence-ferrari-ce-mardi-1258793", "2026-12-15")),
     m("SOCIETES", "Impôt sur les sociétés divisé par deux sur les bénéfices réinvestis", True, S_NDA_E),
     m("REVENU", "Défiscaliser et exonérer de cotisations salariales jusqu'à 300 heures supplémentaires par an au-delà de 1 607 heures", False, src("Debout la France, projet « Économie et finances »", "https://www.debout-la-france.fr/projet/economie-travail/", "2026-11-18")),
     m("REVENU", "Financer la hausse du Smic à 1 600 € net par une baisse dégressive des cotisations salariales", False, src("Debout la France, projet « Économie et finances »", "https://www.debout-la-france.fr/projet/economie-travail/", "2026-11-18")),

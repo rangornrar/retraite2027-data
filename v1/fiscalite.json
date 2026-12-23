@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-22",
+  "publishedAt": "2026-12-23",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -3258,12 +3258,22 @@
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Résidence principale exclue de l'IFI et des droits de succession",
+          "text": "Résidence principale exclue de l'IFI et des droits de succession ; pour la succession, le livret logement de décembre 2026 fixe un plafond d'un million d'euros, que l'app ne modélise pas (exclusion sans plafond)",
           "modelled": true,
           "source": {
-            "label": "Programme, page logement, recensé par PresiTracker2027",
-            "url": "https://presitracker2027.fr/themes/fis",
-            "date": "2026-09-30"
+            "label": "Debout la France, livret « Logement – 30 mesures pour une France de propriétaires » (décembre 2026)",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Logement-2026_12-10_Livret.pdf",
+            "date": "2026-12-17"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer d'impôt sur les intérêts et de droits de succession les titres d'un grand emprunt national, sans montant ni taux publiés",
+          "modelled": false,
+          "source": {
+            "label": "Europe 1, « Objectif Élysée 2027 » : ce qu'il faut retenir de l'interview de Nicolas Dupont-Aignan",
+            "url": "https://www.europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-est-linvite-de-laurence-ferrari-ce-mardi-1258793",
+            "date": "2026-12-15"
           }
         },
         {
@@ -4150,12 +4160,42 @@
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Surtaxe sur les 3 % de multipropriétaires, hors résidences principale et secondaire, sans taux publié",
+          "text": "Surtaxe sur les 3 % de multipropriétaires, hors résidences principale et secondaire, sans taux publié ; assiette par foyer, société patrimoniale ou bénéficiaire effectif, coefficient doublé si vacant, triplé si meublé touristique en zone tendue ; produit affecté à la rénovation des logements",
           "modelled": false,
           "source": {
-            "label": "« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie (consulté le 03/12/2026)",
-            "url": "https://votons-2027.fr/candidats/branco/programme/climat",
-            "date": "2026-12-03"
+            "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Moduler la taxe foncière selon le nombre de propriétés détenues dans le monde, avec une déclaration unique des titres fonciers non professionnels",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 04 « Économie » (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Imposer les transactions immobilières récurrentes, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 12 « L'Énergie, l'Écologie et les Logements » (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Exonérer de droits de mutation et de droit de partage la liquidation d'une succession",
+          "modelled": false,
+          "source": {
+            "label": "« Le Projet » – Les Ruches (ruches.org/le-projet), section 04 « Économie » (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
           }
         },
         {
