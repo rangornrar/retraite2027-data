@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-23",
+  "publishedAt": "2026-12-24",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -19485,7 +19485,7 @@
       "id": "durif",
       "programme": {
         "status": "partial",
-        "label": "Programme « Zéro Défaut » (PDF sur 2027presidentielle.fr, texte non extractible ; site elvita2027.com en maintenance au 03/12/2026) : mesures relevées via des agrégateurs",
+        "label": "Programme « Zéro Défaut » (72 mesures ; PDF image sur 2027presidentielle.fr, inaccessible/non extractible ; site elvita2027.com non vérifiable au 24/12/2026) : mesures relevées via Votons 2027, PresiTracker2027 et Polradar",
         "url": "https://2027presidentielle.fr/uploads/candidates/documents/Programme_Sylvain_Pierre_Durif_2027Presidentielle.pdf",
         "date": "2026-09-15"
       },
@@ -19505,6 +19505,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "durif-pouvoir-achat-3",
+              "text": "Soutenir les TPE et PME, notamment par l'incubation d'entreprises, sans dispositif ni chiffrage précisés",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Économie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/economie",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "durif-pouvoir-achat-2",
               "text": "Développer Elvita, outil de mise en relation entre acheteurs et vendeurs visant à réduire le nombre d'intermédiaires",
               "source": {
@@ -19514,9 +19525,42 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-pouvoir-achat-4",
+              "text": "Relocaliser en France les recherches et productions jugées stratégiques, sans secteurs ni moyens précisés",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Économie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/economie",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-pouvoir-achat-5",
+              "text": "Instaurer une « abondance généralisée », sans mesure ni chiffrage précisés",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Économie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/economie",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-pouvoir-achat-6",
+              "text": "« Charité éliminée » : mesure inscrite au programme sans modalités précisées",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Santé & social), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/sante",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "finances-publiques": {
           "status": "measures",
@@ -19566,7 +19610,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "sante": {
           "status": "measures",
@@ -19594,6 +19638,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "durif-sante-8",
+              "text": "Désactiver les vaccins qualifiés de « tueurs », sans préciser les vaccins visés ni la procédure",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Santé & social), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/sante",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "durif-sante-3",
               "text": "Retirer de la circulation ou désalcooliser les boissons alcoolisées",
               "source": {
@@ -19605,6 +19660,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "durif-sante-9",
+              "text": "Désamorcer les addictions, sans dispositif précisé",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Santé & social), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/sante",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "durif-sante-4",
               "text": "Remplacer le sucre raffiné par du « sucre naturel »",
               "source": {
@@ -19614,6 +19680,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-sante-10",
+              "text": "Remplacer le pain par du pain « dégluténisé »",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Économie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/economie",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "durif-sante-5",
@@ -19647,9 +19724,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-sante-11",
+              "text": "Activer la « régénération » (mesure « Zéro Vieillot »), sans contenu précisé",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Santé & social), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/sante",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-sante-12",
+              "text": "Réguler les horaires de sommeil et promouvoir la « prise de terre », sans modalités précisées",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Santé & social), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/sante",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "education": {
           "status": "measures",
@@ -19675,9 +19774,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-education-3",
+              "text": "Développer l'exploration expérimentale de la « science cosmique et ancestrale »",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Éducation), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/education",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "logement": {
           "status": "measures",
@@ -19694,7 +19804,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "securite-justice": {
           "status": "measures",
@@ -19709,6 +19819,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-securite-justice-5",
+              "text": "Instaurer un audit de sécurité en temps réel, avec prévention et médiation avant sanction et réparation",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "durif-securite-justice-2",
@@ -19742,9 +19863,97 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-securite-justice-6",
+              "text": "Privilégier la sensibilisation en amont plutôt que la sanction en aval",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-securite-justice-7",
+              "text": "« Neutraliser » la pédophilie, sans dispositif précisé",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-securite-justice-8",
+              "text": "« Régénérer » la criminalité (« criminalité régénérée »), sans modalités précisées",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-securite-justice-9",
+              "text": "« Régénérer » les satanistes et interdire les rituels de sacrifices",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-securite-justice-10",
+              "text": "Interdire l'usurpation d'identité et la falsification d'identité",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-securite-justice-11",
+              "text": "Interdire les « kompromats »",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-securite-justice-12",
+              "text": "Démanteler le programme HAARP",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-securite-justice-13",
+              "text": "Démanteler ce que le programme nomme un « plan d'éradication », sans le définir",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Sécurité), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/securite",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "immigration": {
           "status": "measures",
@@ -19759,9 +19968,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-immigration-2",
+              "text": "Organiser une coopération bilatérale pour accueillir et former des compétences dans les meilleurs centres, puis les essaimer",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Immigration), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/immigration",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -19789,6 +20009,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "durif-ecologie-energie-11",
+              "text": "Protéger et restaurer les ressources naturelles et « tous les règnes de vie »",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "durif-ecologie-energie-3",
               "text": "Sortir du nucléaire (dénucléarisation)",
               "source": {
@@ -19798,6 +20029,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-ecologie-energie-12",
+              "text": "Remplacer le pétrole par une énergie nommée « Vril »",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "durif-ecologie-energie-4",
@@ -19875,9 +20117,86 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-ecologie-energie-13",
+              "text": "Créer des centres de régénération pour expérimenter alimentation bio, réemploi des dons, énergies libres, santé holistique et téléportation",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-ecologie-energie-14",
+              "text": "Interdire la pollution aérienne",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-ecologie-energie-15",
+              "text": "Interdire les feux de forêt",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-ecologie-energie-16",
+              "text": "Automatiser l'extinction des lumières et des appareils",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-ecologie-energie-17",
+              "text": "Interdire l'électricité domestique et automobile qualifiée de nocive",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-ecologie-energie-18",
+              "text": "Enseigner le « chauffage cellulaire » et le « refroidissement cellulaire »",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-ecologie-energie-19",
+              "text": "Démanteler les « barrières » et interdire les « panneaux », sans préciser lesquels",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Écologie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/climat",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "agriculture": {
           "status": "measures",
@@ -19892,9 +20211,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-agriculture-2",
+              "text": "Instaurer une « alimentation conscientisée », sans contenu précisé",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Économie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/economie",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "institutions": {
           "status": "measures",
@@ -19909,6 +20239,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "durif-institutions-4",
+              "text": "Créer un baromètre et une consultation permanents du peuple mesurant la satisfaction et le bien-être",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Institutions & société), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/institutions",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "durif-institutions-2",
@@ -19931,9 +20272,31 @@
               },
               "addedAt": "2026-12-09",
               "updatedAt": "2026-12-09"
+            },
+            {
+              "id": "durif-institutions-5",
+              "text": "Évaluer en permanence une « cote éthique » et la confiance, sur la base d'un code éthique",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Institutions & société), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/institutions",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-institutions-6",
+              "text": "Organiser la transparence des échanges dans le respect de la vie privée",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Institutions & société), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/institutions",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "europe-defense": {
           "status": "measures",
@@ -20005,7 +20368,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "numerique-societe": {
           "status": "measures",
@@ -20053,9 +20416,64 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "durif-numerique-societe-5",
+              "text": "Interdire le racisme (« racisme prohibé »)",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Institutions & société), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/institutions",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-numerique-societe-6",
+              "text": "« Épurer » les médias (« médias purifiés »), sans critères précisés",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Institutions & société), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/institutions",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-numerique-societe-7",
+              "text": "« Sacraliser et organiser » la sexualité, sans modalités précisées",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Institutions & société), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/institutions",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-numerique-societe-8",
+              "text": "Accompagner la population vers « l'éveil et l'illumination », en laissant chacun libre de ses choix et de son rythme",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Institutions & société), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/institutions",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "durif-numerique-societe-9",
+              "text": "Déployer la « reliance akashique »",
+              "source": {
+                "label": "Votons 2027, programme de Sylvain Durif (Institutions & société), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr",
+                "url": "https://votons-2027.fr/candidats/durif/programme/institutions",
+                "date": "2026-09-15"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         }
       }
     },
@@ -20071,7 +20489,7 @@
         "pouvoir-achat": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "finances-publiques": {
           "status": "measures",
@@ -20132,6 +20550,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "egger-finances-publiques-9",
+              "text": "Veiller à la stabilité et à la légitimité des décisions économiques",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "egger-finances-publiques-6",
               "text": "Protéger les citoyens contre les revirements législatifs soudains et les excès de la bureaucratie",
               "source": {
@@ -20165,7 +20594,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "sante": {
           "status": "measures",
@@ -20193,6 +20622,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "egger-sante-5",
+              "text": "Favoriser la consultation et la diffusion des travaux sur la durabilité du système de santé",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "egger-sante-3",
               "text": "Expliquer publiquement les décisions sanitaires, rendre accessibles leurs fondements scientifiques et évaluer leurs résultats",
               "source": {
@@ -20215,7 +20655,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "education": {
           "status": "measures",
@@ -20265,12 +20705,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "logement": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "securite-justice": {
           "status": "measures",
@@ -20285,6 +20725,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-securite-justice-6",
+              "text": "Assurer la transparence des missions de l'État afin que chaque citoyen puisse juger du bon fonctionnement de l'État",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "egger-securite-justice-2",
@@ -20329,9 +20780,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-securite-justice-7",
+              "text": "Rechercher une relation de coopération et de confiance entre les citoyens et les forces armées, la police et la gendarmerie",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "immigration": {
           "status": "measures",
@@ -20357,6 +20819,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-immigration-6",
+              "text": "Fournir aux citoyens l'information nécessaire pour proposer, le cas échéant, des modifications législatives en matière migratoire",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "egger-immigration-3",
@@ -20390,9 +20863,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-immigration-7",
+              "text": "Veiller à ce que les personnes qui s'installent régulièrement en France y soient bien accueillies",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -20475,7 +20959,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "agriculture": {
           "status": "measures",
@@ -20490,9 +20974,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-agriculture-2",
+              "text": "Répondre aux inégalités entre territoires (zones rurales, banlieues, outre-mer) par des politiques nationales et donner aux élus locaux les moyens d'agir",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "institutions": {
           "status": "measures",
@@ -20553,6 +21048,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "egger-institutions-18",
+              "text": "Annoncer après les législatives que le Parlement redevient une institution centrale de la vie politique",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "egger-institutions-6",
               "text": "Refuser de signer les ordonnances privant le Parlement de débat et s'opposer au 49.3 hors urgence exceptionnelle",
               "source": {
@@ -20597,6 +21103,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "egger-institutions-19",
+              "text": "Veiller à l'application fidèle des décisions prises par les citoyens et à ce que la minorité perdante soit entendue",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "egger-institutions-10",
               "text": "Réunir les maires de France dès la première année pour élaborer des réformes territoriales",
               "source": {
@@ -20628,6 +21145,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-institutions-20",
+              "text": "Rendre compte devant le Parlement de chaque décision prise au titre de l'article 16",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "egger-institutions-13",
@@ -20683,9 +21211,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-institutions-21",
+              "text": "Examiner et intégrer au projet les contributions citoyennes qui respectent ses principes",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "europe-defense": {
           "status": "measures",
@@ -20700,6 +21239,28 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "egger-europe-defense-10",
+              "text": "Pour les traités sans implication constitutionnelle, ajouter à la procédure actuelle une procédure citoyenne approuvée par les électeurs",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "egger-europe-defense-9",
+              "text": "Développer la coopération internationale sous réserve d'un débat public et de l'approbation de la majorité des électeurs",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "egger-europe-defense-2",
@@ -20757,6 +21318,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "egger-europe-defense-11",
+              "text": "Fonder la politique étrangère sur le dialogue et la coopération avec tous les pays et négocier les traités dans cet esprit",
+              "source": {
+                "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+                "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+                "date": "2026-11-05"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "egger-europe-defense-7",
               "text": "Défendre dans l'UE un modèle où les peuples choisissent eux-mêmes leurs coopérations",
               "source": {
@@ -20779,12 +21351,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "numerique-societe": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         }
       }
     },
@@ -21043,6 +21615,39 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "glucksmann-pouvoir-achat-34",
+              "text": "Porter la part de l'industrie dans le PIB d'environ 10 % à 12 %, via la politique commerciale européenne, la commande publique avec préférence européenne et la protection de secteurs stratégiques",
+              "source": {
+                "label": "Tout-Metz, « Raphaël Glucksmann à Florange : réindustrialisation et conditionnalité » (déplacement du 17/12/2026)",
+                "url": "https://tout-metz.com/raphael-glucksmann-florange-arcelormittal-cfdt-loi-florange-2-2026-451152",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "glucksmann-pouvoir-achat-33",
+              "text": "Ne plus verser d'argent public aux entreprises sans engagement sur l'emploi et l'investissement en France",
+              "source": {
+                "label": "Ouest-France, direct présidentielle du 17/12/2026 (déplacement à Florange)",
+                "url": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553",
+                "date": "2026-12-17"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "glucksmann-pouvoir-achat-32",
+              "text": "Adopter une loi « Florange 2 », plus contraignante que celle de 2014, obligeant les groupes aidés par l'État ou les collectivités à rembourser les aides s'ils ne tiennent pas leurs engagements",
+              "source": {
+                "label": "Tout-Metz, « Raphaël Glucksmann à Florange : réindustrialisation et conditionnalité » (déplacement du 17/12/2026)",
+                "url": "https://tout-metz.com/raphael-glucksmann-florange-arcelormittal-cfdt-loi-florange-2-2026-451152",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "glucksmann-pouvoir-achat-23",
               "text": "Défendre le « Fabriqué en France » par la commande publique, avec critères durables et indice d'achat local",
               "source": {
@@ -21142,7 +21747,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "finances-publiques": {
           "status": "measures",
@@ -21291,7 +21896,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "sante": {
           "status": "measures",
@@ -21528,7 +22133,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "education": {
           "status": "measures",
@@ -21820,7 +22425,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "logement": {
           "status": "measures",
@@ -21958,7 +22563,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "securite-justice": {
           "status": "measures",
@@ -21995,6 +22600,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "glucksmann-securite-justice-20",
+              "text": "Poursuivre les réseaux de narcotrafic au-delà des frontières françaises et européennes ; présenter en janvier 2027 un plan anti-narcotrafic élaboré sous la supervision d'Amine Kessaci",
+              "source": {
+                "label": "Destimed, « À Marseille, Amine Kessaci rejoint Raphaël Glucksmann » (déplacement du 22/12/2026)",
+                "url": "https://www.destimed.fr/presidentielle-2027-a-marseille-amine-kessaci-rejoint-raphael-glucksmann/",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "glucksmann-securite-justice-4",
@@ -22173,7 +22789,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "immigration": {
           "status": "measures",
@@ -22311,7 +22927,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -22779,7 +23395,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "agriculture": {
           "status": "measures",
@@ -22917,7 +23533,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "institutions": {
           "status": "measures",
@@ -22934,6 +23550,17 @@
               "updatedAt": "2026-12-17"
             },
             {
+              "id": "glucksmann-institutions-16",
+              "text": "Recourir au référendum (article 11) si le Parlement n'adopte pas la proportionnelle, avec l'objectif d'une réforme réglée à la fin de l'été 2027 et sans législatives avant",
+              "source": {
+                "label": "Le Grand Continent, « Comment Raphaël Glucksmann veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "glucksmann-institutions-2",
               "text": "Supprimer l'article 16, mettre fin à l'article 40 et réformer le Conseil constitutionnel",
               "source": {
@@ -22943,6 +23570,17 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "glucksmann-institutions-17",
+              "text": "Conseil constitutionnel : président élu par ses pairs, seuil de validation des nominations relevé (jusqu'à trois cinquièmes), nomination de juristes ou de politiques ayant une expérience juridique",
+              "source": {
+                "label": "Le Grand Continent, « Comment Raphaël Glucksmann veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "glucksmann-institutions-3",
@@ -23088,7 +23726,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "europe-defense": {
           "status": "measures",
@@ -23128,14 +23766,14 @@
             },
             {
               "id": "glucksmann-europe-defense-4",
-              "text": "Financer l'aide à l'Ukraine par la saisie des avoirs publics russes",
+              "text": "Saisir les avoirs publics russes gelés (210 Md€) pour financer l'aide à l'Ukraine, avec un mécanisme de coordination pour la Belgique",
               "source": {
-                "label": "LCP, « Glucksmann, Faure, Royal, Maurel, Guedj : quelles différences entre les candidats »",
-                "url": "https://lcp.fr/actualites/glucksmann-faure-royal-maurel-guedj-quelles-differences-entre-les-candidats-a-la",
-                "date": "2026-10-09"
+                "label": "Le Grand Continent, « Comment Raphaël Glucksmann veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-18"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "glucksmann-europe-defense-5",
@@ -23314,6 +23952,17 @@
               "updatedAt": "2026-12-03"
             },
             {
+              "id": "glucksmann-europe-defense-36",
+              "text": "Conserver le siège de la France au Conseil de sécurité de l'ONU, avec un éventuel siège supplémentaire pour l'Union européenne",
+              "source": {
+                "label": "Le Grand Continent, « Comment Raphaël Glucksmann veut présider la France. Entretien exclusif »",
+                "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
               "id": "glucksmann-europe-defense-21",
               "text": "Créer un fonds européen de soutien aux organisations féministes ; soutenir la dépénalisation de l'homosexualité",
               "source": {
@@ -23479,7 +24128,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "numerique-societe": {
           "status": "measures",
@@ -23903,7 +24552,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         }
       }
     },
@@ -24052,7 +24701,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "finances-publiques": {
           "status": "measures",
@@ -24157,7 +24806,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "sante": {
           "status": "measures",
@@ -24196,7 +24845,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "education": {
           "status": "measures",
@@ -24233,9 +24882,31 @@
               },
               "addedAt": "2026-12-17",
               "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "kazib-education-4",
+              "text": "Abroger Parcoursup",
+              "source": {
+                "label": "Votons 2027, programme d'Anasse Kazib – Éducation (d'après anasse2027.fr/programme)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme/education",
+                "date": "2026-12-24"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "kazib-education-5",
+              "text": "Mettre fin aux journées de 8 h à 18 h et aux classes surchargées",
+              "source": {
+                "label": "Votons 2027, programme d'Anasse Kazib – Éducation (d'après anasse2027.fr/programme)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme/education",
+                "date": "2026-12-24"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "logement": {
           "status": "measures",
@@ -24263,7 +24934,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "securite-justice": {
           "status": "measures",
@@ -24324,7 +24995,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "immigration": {
           "status": "measures",
@@ -24363,7 +25034,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -24402,12 +25073,12 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "agriculture": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "institutions": {
           "status": "measures",
@@ -24457,7 +25128,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "europe-defense": {
           "status": "measures",
@@ -24573,7 +25244,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "numerique-societe": {
           "status": "measures",
@@ -24612,7 +25283,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         }
       }
     },
@@ -24620,9 +25291,9 @@
       "id": "labib",
       "programme": {
         "status": "partial",
-        "label": "Pas de programme publié : page de campagne NPA-Révolutionnaires (non daté) et discours (fête de l'Humanité 12/09/2026, meeting de lancement 28/11/2026)",
+        "label": "Pas de programme publié : page de campagne NPA-Révolutionnaires (non daté), discours (fête de l'Humanité 12/09/2026, meeting de lancement 28/11/2026) et éditorial du NPA-R du 21/12/2026",
         "url": "https://npa-revolutionnaires.org/campagnes-presidentielles",
-        "date": "2026-12-03"
+        "date": "2026-12-21"
       },
       "themes": {
         "pouvoir-achat": {
@@ -24630,25 +25301,25 @@
           "measures": [
             {
               "id": "labib-pouvoir-achat-1",
-              "text": "Augmenter tous les salaires de 400 € par mois",
+              "text": "Augmenter tous les salaires d'au moins 400 € par mois",
               "source": {
-                "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
-                "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-                "date": "2026-09-15"
+                "label": "NPA-R, « De 2026 à 2027… la lutte continue ! » (éditorial du 21/12/2026)",
+                "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+                "date": "2026-12-21"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "labib-pouvoir-achat-2",
-              "text": "Garantir qu'aucun revenu ne soit inférieur à 2 000 € net par mois, avec une hausse correspondante du brut et du super-brut",
+              "text": "Garantir qu'aucun salaire ni aucune pension ne soit inférieur à 2 200 € par mois",
               "source": {
-                "label": "NPA-R, « Intervention de Selma Labib à la fête de l'Humanité 2026 » (discours du 12/09/2026)",
-                "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-                "date": "2026-09-15"
+                "label": "NPA-R, « De 2026 à 2027… la lutte continue ! » (éditorial du 21/12/2026)",
+                "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+                "date": "2026-12-21"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-24"
             },
             {
               "id": "labib-pouvoir-achat-3",
@@ -24750,11 +25421,11 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-24",
           "measures": [
             {
               "id": "labib-finances-publiques-1",
@@ -24793,7 +25464,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-24",
           "measures": [
             {
               "id": "labib-sante-1",
@@ -24878,7 +25549,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "logement": {
           "status": "measures",
@@ -24928,7 +25599,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "securite-justice": {
           "status": "measures",
@@ -24945,7 +25616,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "immigration": {
           "status": "measures",
@@ -25006,7 +25677,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -25034,11 +25705,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "institutions": {
           "status": "measures",
@@ -25077,7 +25748,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "europe-defense": {
           "status": "measures",
@@ -25138,7 +25809,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         },
         "numerique-societe": {
           "status": "measures",
@@ -25166,7 +25837,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-24"
         }
       }
     },
@@ -28934,9 +29605,86 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-education-25",
+              "text": "Raccourcir les vacances d'été en les répartissant sur davantage de zones et ramener les vacances de la Toussaint à une semaine",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative » (reprise de l'entretien à Valeurs actuelles)",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "lisnard-education-26",
+              "text": "Viser l'entrée de la France dans les 10 premiers pays européens en mathématiques, sciences et français en cinq ans, puis dans les 3 premiers en dix ans",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "lisnard-education-27",
+              "text": "Créer dès la quatrième trois filières (générale, technologique, professionnelle) avec un tronc commun, et permettre d'en changer sur examen national jusqu'en terminale",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "lisnard-education-28",
+              "text": "Créer 20 000 places supplémentaires en IME sur le quinquennat (environ 1 Md€ par an) et développer les classes Ulis",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "lisnard-education-29",
+              "text": "En cas de demande excédentaire, laisser l'établissement recruter une partie des élèves et tirer au sort les autres, avec priorité aux élèves inscrits, aux fratries et au handicap",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "lisnard-education-30",
+              "text": "Retirer leur financement public aux établissements confessionnels qui ne respectent pas la laïcité et la mixité, notamment en séparant filles et garçons",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "lisnard-education-31",
+              "text": "Former les nouveaux enseignants dans un institut dédié, avec deux années de transition en alternance auprès d'un professeur tuteur",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-24"
         },
         "logement": {
           "status": "measures",
@@ -37505,9 +38253,20 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-institutions-43",
+              "text": "Demander au gouverneur de la Banque de France de quitter ses fonctions",
+              "source": {
+                "label": "Le Grand Continent, « Comment Jean-Luc Mélenchon veut présider la France », entretien exclusif",
+                "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+                "date": "2026-12-21"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-24"
         },
         "europe-defense": {
           "status": "measures",
@@ -45234,9 +45993,42 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "retailleau-finances-publiques-15",
+              "text": "Porter la durée annuelle de travail des fonctionnaires de 1 607 à 1 623 heures, les heures supplémentaires étant payées",
+              "source": {
+                "label": "Acteurs publics, « Bruno Retailleau : \"Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement\" », 16/12/2026",
+                "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "retailleau-finances-publiques-16",
+              "text": "Remplacer les hausses uniformes du point d'indice par des augmentations individuelles, la part individuelle de la rémunération étant portée à environ 10 à 15 %",
+              "source": {
+                "label": "Acteurs publics, « Bruno Retailleau : \"Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement\" », 16/12/2026",
+                "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "retailleau-finances-publiques-17",
+              "text": "Réserver le statut de fonctionnaire aux préfets, magistrats, diplomates, policiers et gendarmes ; recruter les autres agents par contrat d'engagement, en CDI après trois ans",
+              "source": {
+                "label": "Acteurs publics, « Bruno Retailleau : \"Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement\" », 16/12/2026",
+                "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         },
         "sante": {
           "status": "measures",
@@ -46965,9 +47757,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "retailleau-institutions-12",
+              "text": "Supprimer deux syndicats intercommunaux sur trois en cinq ans et ramener les quatre types d'intercommunalités à un seul",
+              "source": {
+                "label": "Acteurs publics, « Bruno Retailleau : \"Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement\" », 16/12/2026",
+                "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-24"
         },
         "europe-defense": {
           "status": "measures",
@@ -47581,7 +48384,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-24",
           "measures": [
             {
               "id": "riner-institutions-1",
@@ -47593,6 +48396,17 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "riner-institutions-2",
+              "text": "Simplifier les démarches des familles et des entreprises et réduire le nombre de règles (mesures non détaillées)",
+              "source": {
+                "label": "Entrevue, « \"Ma détermination est intacte\" : Teddy Riner reprend sa campagne avec une nouvelle équipe », 22/12/2026",
+                "url": "https://entrevue.fr/politique/presidentielle-2027/ma-determination-est-intacte-teddy-riner-reprend-sa-campagne/",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-24",
+              "updatedAt": "2026-12-24"
             }
           ]
         },

@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-23"
+MAJ = "2026-12-24"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -245,7 +245,8 @@ cand("dupont-aignan", {
     m("PATRIMOINE", "Accorder un avantage fiscal aux bailleurs louant à des familles avec enfants des logements vacants transformés en logements familiaux", False, src("Debout la France, projet « Famille »", "https://www.debout-la-france.fr/projet/famille/", "2026-12-04")),
     m("SOCIETES", "Recentrer la défiscalisation outre-mer sur le logement, le numérique, le tourisme, les énergies renouvelables, la pêche et la R&D marine", False, src("Debout la France, projet « Outre-mer »", "https://www.debout-la-france.fr/projet/outre-mer/", "2026-11-02"))])
 TOUT = {k: "Suppression de la fiscalité annoncée sans détail" for k in ["SALAIRE", "IMPOT_REVENU", "PATRIMOINE", "SUCCESSION", "IMPOT_SOCIETES", "PRODUCTION"]}
-cand("durif", nc=TOUT, mesures=[m("REVENU", "« Fiscalité supprimée », sans impôts précisés ni remplacement", False, pt("Programme « Zéro Défaut »", "2026-09-15"))])
+cand("durif", nc=TOUT, mesures=[m("REVENU", "« Fiscalité supprimée », sans impôts précisés ni remplacement", False, pt("Programme « Zéro Défaut »", "2026-09-15")),
+    m("CONSOMMATION", "Supprimer certaines taxes, dont la TVA et la CSG", False, src("Votons 2027, programme de Sylvain Durif (Économie), d'après le programme « Zéro Défaut » publié sur 2027presidentielle.fr", "https://votons-2027.fr/candidats/durif/programme/economie", "2026-09-15"))])
 cand("egger")
 S_GLU = pt("AFP via Public Sénat", "2026-11-09")
 cand("glucksmann", {"topFortunes": v([{"threshold": 1e8, "rate": .05}], S_GLU)},
@@ -491,7 +492,8 @@ cand("retailleau", {"c3s": v(None, S_RET), "cvae": v(None, S_RET), "cfeIndustria
     m("SOCIETES", "Supprimer la contribution patronale sur l'actionnariat salarié, le gain étant imposé en plus-value si le salarié prend un risque réel", False, src("Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie", "https://votons-2027.fr/candidats/retailleau/programme/economie", "2026-12-06")),
     m("SOCIETES", "Supprimer le plafond de 500 000 € du crédit d'impôt famille et relever le plafond d'exonération de l'aide à la garde d'enfant de 2 421 à 7 000 € par salarié", False, src("Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie", "https://votons-2027.fr/candidats/retailleau/programme/economie", "2026-12-06")),
     m("REVENU", "Porter le plafond de déduction des versements PER à 50 000 € par an, avec crédit d'impôt de 30 % pour les non-imposables et rente défiscalisée à 25 %", False, src("Programme officiel (avecretailleau.fr/projet), relayé par Votons 2027 – économie", "https://votons-2027.fr/candidats/retailleau/programme/economie", "2026-12-06")),
-    m("SOCIETES", "Réduire les cotisations patronales non contributives et garantir la stabilité des prélèvements sur les entreprises pendant au moins cinq ans", False, src("Les Républicains, livret « Produire plus : nos propositions pour la France »", "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf", "2026-02-01"))])
+    m("SOCIETES", "Réduire les cotisations patronales non contributives et garantir la stabilité des prélèvements sur les entreprises pendant au moins cinq ans", False, src("Les Républicains, livret « Produire plus : nos propositions pour la France »", "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf", "2026-02-01")),
+    m("REVENU", "Supprimer les cotisations sociales sur les heures supplémentaires des fonctionnaires effectuées au-delà de 1 623 heures par an", False, src("Acteurs publics, « Bruno Retailleau : \"Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement\" », 16/12/2026", "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/", "2026-12-16"))])
 S_RIN = src("LCP, 10/11/2026", "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935", "2026-11-10")
 cand("riner", mesures=[m("REVENU", "Augmenter le salaire net par des allègements de charges (réduire l'écart entre brut et net), sans chiffrage", False, S_RIN),
                        m("PRODUCTION", "Alléger les taxes et prélèvements pesant sur les entreprises, sans chiffrage", False, S_RIN)])
@@ -536,7 +538,8 @@ cand("zemmour", {"inheritance": v({"abolished": True, "childAllowance": 100000, 
     m("REVENU", "Suppression de la CSG sur les revenus d'activité (salariés, indépendants, fonctionnaires), présentée comme une hausse de 10 % des revenus (coût annoncé : environ 90 Md€). L'app retire la CSG du salaire et garde la CRDS (non évoquée)", True, S_ZEM),
     m("PATRIMOINE", "Abrogation de l'impôt sur la fortune immobilière", True, S_ZEM),
     m("PRODUCTION", "Suppression des impôts de production (16 Md€) ; l'app retire CVAE, C3S et CFE", True, S_ZEM),
-    m("CONSOMMATION", "Taxes sur les carburants baissées d'un tiers, environ 40 centimes par litre (12 Md€ par an)", False, S_ZEM)])
+    m("CONSOMMATION", "Taxes sur les carburants baissées d'un tiers, environ 40 centimes par litre (12 Md€ par an)", False, S_ZEM),
+    m("CONSOMMATION", "Baisser les taxes sur l'électricité, sans ampleur précisée (mesure du simulateur de pouvoir d'achat de campagne)", False, src("ericzemmour.fr – « Simulateur de pouvoir d'achat » (annoncé par É. Zemmour le 22/12/2026, page non datée)", "https://www.ericzemmour.fr/simulateur", "2026-12-22"))])
 
 # Mesures ajoutées le 05/12/2026 (revue de Roussel, Tondelier, Zemmour, Le Pen, Villepin ; veille)
 C['roussel']["measures"] += [

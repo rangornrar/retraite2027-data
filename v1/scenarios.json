@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-21",
+  "publishedAt": "2026-12-24",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -2334,7 +2334,7 @@
       "label": "Anasse Kazib",
       "sortName": "Kazib",
       "party": "Révolution permanente",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-24",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2393,6 +2393,15 @@
           "source": {
             "label": "Programme d'Anasse Kazib (anasse2027.fr), cité par votons-2027.fr",
             "url": "https://votons-2027.fr/themes/retraite"
+          }
+        },
+        {
+          "text": "Financer les retraites par un impôt sur le grand patronat à la place des cotisations sur les salaires, et aligner tous les régimes sur les plus favorables",
+          "modelled": false,
+          "source": {
+            "label": "Votons 2027, programme d'Anasse Kazib – Économie, mesure 20 (d'après anasse2027.fr/programme)",
+            "url": "https://votons-2027.fr/candidats/kazib/programme/economie",
+            "date": "2026-12-24"
           }
         }
       ]
@@ -2727,7 +2736,7 @@
       "label": "Selma Labib",
       "sortName": "Labib",
       "party": "NPA-Révolutionnaires",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-24",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -2804,6 +2813,15 @@
             "label": "Polradar, fiche « Indexer les pensions » (Selma Labib)",
             "url": "https://polradar.fr/mesures/labib-indexer-pensions/",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "text": "Garantir qu'aucune pension ne soit inférieure à 2 200 € par mois (brut ou net non précisé)",
+          "modelled": false,
+          "source": {
+            "label": "NPA-R, « De 2026 à 2027… la lutte continue ! » (éditorial du 21/12/2026)",
+            "url": "https://www.npa-revolutionnaires.org/articles/de-2026-a-2027-la-lutte-continue",
+            "date": "2026-12-21"
           }
         }
       ],
@@ -3260,7 +3278,7 @@
       "label": "Clara Egger",
       "sortName": "Egger",
       "party": "Solution démocratique",
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-24",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3327,6 +3345,15 @@
           "source": {
             "label": "Solution démocratique, « Présidentielle 2027 : Solution Démocratique dévoile son programme »",
             "url": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider/",
+            "date": "2026-11-05"
+          }
+        },
+        {
+          "text": "Permettre à chaque citoyen d'engager une réforme des régimes spéciaux si le gouvernement ou le Parlement ne s'en saisit pas",
+          "modelled": false,
+          "source": {
+            "label": "Programme de Solution démocratique à l'élection présidentielle 2027 (PDF)",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
             "date": "2026-11-05"
           }
         }
