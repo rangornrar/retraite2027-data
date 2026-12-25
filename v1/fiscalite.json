@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-24",
+  "publishedAt": "2026-12-25",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -2371,6 +2371,36 @@
             "label": "La Gazette France, « Édouard Philippe veut mettre en pause l'interdiction de location des passoires thermiques », 19/11/2026",
             "url": "https://www.lagazettefrance.fr/article/edouard-philippe-veut-mettre-en-pause-l-interdiction-de-location-des-passoires-thermiques",
             "date": "2026-11-19"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Créer un « super Dutreil agricole » pour la transmission et la modernisation des exploitations, sans taux publié",
+          "modelled": false,
+          "source": {
+            "label": "Programme d'Édouard Philippe, thème Économie — votons-2027.fr, reprise de edouardphilippe.fr (non daté, consulté le 24/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-24"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Moderniser l'octroi de mer pour faire baisser les prix dans les outre-mer, sans barème publié",
+          "modelled": false,
+          "source": {
+            "label": "Programme d'Édouard Philippe, thème Économie — votons-2027.fr, reprise de edouardphilippe.fr (non daté, consulté le 24/12/2026)",
+            "url": "https://votons-2027.fr/candidats/philippe/programme/economie",
+            "date": "2026-12-24"
+          }
+        },
+        {
+          "theme": "SOCIETES",
+          "text": "Préserver le crédit d'impôt recherche et les aides à l'innovation dans la baisse des aides compensant celle des impôts de production",
+          "modelled": false,
+          "source": {
+            "label": "Économie Matin, « Impôts de production : les 50 milliards d'Édouard Philippe à l'épreuve des aides aux entreprises » (propos du 16/12/2026 sur LCI)",
+            "url": "https://www.economiematin.fr/edouard-philippe-impots-production-50-milliards-aides-entreprises",
+            "date": "2026-12-16"
           }
         },
         {
@@ -4775,7 +4805,7 @@
         },
         {
           "theme": "REVENU",
-          "text": "Créer un crédit d'impôt pour le bénévolat associatif en protection animale",
+          "text": "Créer un crédit d'impôt pour le bénévolat dans toute association d'intérêt général (protection animale, environnement, aide aux personnes)",
           "modelled": false,
           "source": {
             "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
@@ -4796,6 +4826,26 @@
         {
           "theme": "PATRIMOINE",
           "text": "Exonérer de droits de mutation les legs aux associations de protection animale",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Créer un crédit d'impôt pour l'identification et la stérilisation des animaux de compagnie",
+          "modelled": false,
+          "source": {
+            "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+            "url": "https://parti-animaliste.fr/programme-legislatives",
+            "date": "2026-09-04"
+          }
+        },
+        {
+          "theme": "REVENU",
+          "text": "Créer un crédit d'impôt pour la garde d'animaux confiée à un assistant animalier agréé",
           "modelled": false,
           "source": {
             "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",

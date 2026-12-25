@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-24",
+  "publishedAt": "2026-12-25",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -25852,7 +25852,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "finances-publiques": {
           "status": "measures",
@@ -25902,7 +25902,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "sante": {
           "status": "measures",
@@ -25930,7 +25930,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "education": {
           "status": "measures",
@@ -25947,11 +25947,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "securite-justice": {
           "status": "measures",
@@ -25990,11 +25990,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -26011,7 +26011,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "agriculture": {
           "status": "measures",
@@ -26050,7 +26050,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "institutions": {
           "status": "measures",
@@ -26100,7 +26100,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "europe-defense": {
           "status": "measures",
@@ -26183,7 +26183,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "numerique-societe": {
           "status": "measures",
@@ -26211,7 +26211,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         }
       }
     },
@@ -28489,7 +28489,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "finances-publiques": {
           "status": "measures",
@@ -28540,14 +28540,14 @@
             },
             {
               "id": "lisnard-finances-publiques-5",
-              "text": "Lancer une revue générale et immédiate de toutes les dépenses publiques et un plan de 5 ans contre les gaspillages et doublons",
+              "text": "Lancer une revue générale des dépenses en budget base zéro, chaque administration justifiant l'utilité de son action, et un plan de 5 ans contre les gaspillages",
               "source": {
-                "label": "Nouvelle Énergie, FAQ « Quelles économies propose David Lisnard ? »",
-                "url": "https://www.unenouvelleenergie.fr/questions/quelles-economies-david-lisnard-propose-t-il-et-ou-exactement/",
-                "date": "2026-11-27"
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-25"
             },
             {
               "id": "lisnard-finances-publiques-6",
@@ -28922,9 +28922,42 @@
               },
               "addedAt": "2026-12-18",
               "updatedAt": "2026-12-18"
+            },
+            {
+              "id": "lisnard-finances-publiques-40",
+              "text": "Supprimer dès 2027 les aides publiques au développement non documentées",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-finances-publiques-41",
+              "text": "Supprimer les subventions aux associations qui attaquent l'État en justice",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-finances-publiques-42",
+              "text": "Automatiser des tâches de France Travail pour économiser plus d'1 Md€ en 18 mois, sans réduire la formation ni l'accompagnement",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "sante": {
           "status": "measures",
@@ -28942,14 +28975,14 @@
             },
             {
               "id": "lisnard-sante-2",
-              "text": "Mettre la Sécurité sociale en concurrence sur le modèle néerlandais : panier de soins obligatoire et libre choix de l'organisme",
+              "text": "Laisser chaque assuré choisir entre l'Assurance maladie et un assureur privé à but non lucratif tenu d'accueillir tous les patients, sur un panier de soins obligatoire",
               "source": {
-                "label": "Nouvelle Énergie, FAQ « David Lisnard veut-il supprimer la Sécurité sociale ? » (discours de La Gagne, 29/08/2026) »",
-                "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-supprimer-la-securite-sociale/",
-                "date": "2026-10-16"
+                "label": "Nouvelle Énergie, « Sur RTL, David Lisnard précise son projet » (entretien du 15/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+                "date": "2026-12-18"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-25"
             },
             {
               "id": "lisnard-sante-3",
@@ -29335,9 +29368,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "lisnard-sante-38",
+              "text": "Mettre fin à la double gestion entre Assurance maladie et complémentaires, dont le surcoût est estimé par le candidat à près de 18 Md€",
+              "source": {
+                "label": "Nouvelle Énergie, « Sur RTL, David Lisnard précise son projet » (entretien du 15/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "education": {
           "status": "measures",
@@ -29520,14 +29564,14 @@
             },
             {
               "id": "lisnard-education-17",
-              "text": "Consacrer le matin aux fondamentaux et l'après-midi aux compétences douces",
+              "text": "Consacrer le matin, sans écran, aux fondamentaux (dont la philosophie) et l'après-midi aux compétences douces",
               "source": {
-                "label": "Nouvelle Énergie, FAQ « Quelles sont les propositions de David Lisnard pour l'école ? »",
-                "url": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-pour-l-ecole/",
-                "date": "2026-11-27"
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-25"
             },
             {
               "id": "lisnard-education-18",
@@ -29682,9 +29726,53 @@
               },
               "addedAt": "2026-12-24",
               "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "lisnard-education-32",
+              "text": "Maintenir un établissement public à haut niveau d'exigence par ancien canton, y compris en ville",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-education-33",
+              "text": "Maintenir les écoles de proximité en milieu rural, avec des classes multiniveaux si besoin",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-education-34",
+              "text": "Encadrer les sanctions disciplinaires par une procédure contradictoire (audition de l'élève et des parents) et un recours administratif non suspensif",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-education-35",
+              "text": "Confier les décisions d'orientation des élèves handicapés à une instance collégiale spécialisée au niveau départemental",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-25"
         },
         "logement": {
           "status": "measures",
@@ -29844,7 +29932,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "securite-justice": {
           "status": "measures",
@@ -30290,7 +30378,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "immigration": {
           "status": "measures",
@@ -30580,9 +30668,20 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "lisnard-immigration-27",
+              "text": "Interdire les mariages entre Français et étrangers visés par une OQTF",
+              "source": {
+                "label": "Public Sénat, meeting de David Lisnard à Lyon",
+                "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -30784,9 +30883,75 @@
               },
               "addedAt": "2026-12-08",
               "updatedAt": "2026-12-08"
+            },
+            {
+              "id": "lisnard-ecologie-energie-19",
+              "text": "Exploiter davantage la géothermie et la thalassothermie",
+              "source": {
+                "label": "Nouvelle Énergie, « Sur RTL, David Lisnard précise son projet » (entretien du 15/12/2026)",
+                "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-ecologie-energie-20",
+              "text": "Ne pas financer l'appel d'offres éolien en mer AO10",
+              "source": {
+                "label": "Les Énergies Renouvelables, « David Lisnard dévoile sa vision de l'énergie » (message sur X du 26/10/2026)",
+                "url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/david-lisnard-devoile-sa-vision-de-lenergie-et-leolien-en-mer-en-fait-les-frais-2461/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-ecologie-energie-21",
+              "text": "Revenir sur l'interdiction de vente des voitures thermiques neuves en 2035",
+              "source": {
+                "label": "Les Énergies Renouvelables, « David Lisnard dévoile sa vision de l'énergie » (message sur X du 26/10/2026)",
+                "url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/david-lisnard-devoile-sa-vision-de-lenergie-et-leolien-en-mer-en-fait-les-frais-2461/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-ecologie-energie-22",
+              "text": "Lever l'interdiction d'exploiter les hydrocarbures en France",
+              "source": {
+                "label": "Les Énergies Renouvelables, « David Lisnard dévoile sa vision de l'énergie » (message sur X du 26/10/2026)",
+                "url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/david-lisnard-devoile-sa-vision-de-lenergie-et-leolien-en-mer-en-fait-les-frais-2461/",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-ecologie-energie-23",
+              "text": "Appliquer la neutralité technologique aux transports : objectifs d'émissions fixés, choix techniques laissés aux entreprises",
+              "source": {
+                "label": "Nouvelle Énergie, « L'énergie doit réconcilier l'industrie et l'écologie » (Grand entretien de l'écologie)",
+                "url": "https://www.unenouvelleenergie.fr/lenergie-doit-reconcilier-lindustrie-et-lecologie/",
+                "date": "2026-10-27"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-ecologie-energie-24",
+              "text": "Maintenir l'objectif de neutralité carbone en 2050, dans le cadre d'une stratégie internationale",
+              "source": {
+                "label": "Nouvelle Énergie, « L'énergie doit réconcilier l'industrie et l'écologie » (Grand entretien de l'écologie)",
+                "url": "https://www.unenouvelleenergie.fr/lenergie-doit-reconcilier-lindustrie-et-lecologie/",
+                "date": "2026-10-27"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "agriculture": {
           "status": "measures",
@@ -31034,7 +31199,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "institutions": {
           "status": "measures",
@@ -31313,9 +31478,42 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "lisnard-institutions-26",
+              "text": "Inscrire la primauté du droit français sur les traités internationaux, au-delà du seul champ migratoire",
+              "source": {
+                "label": "Public Sénat, meeting de David Lisnard à Lyon",
+                "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens",
+                "date": "2026-12-13"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-institutions-27",
+              "text": "Permettre aux territoires d'outre-mer d'utiliser les normes et matériaux de leurs pays voisins",
+              "source": {
+                "label": "Outremers360, « Aux changements de statuts, David Lisnard préfère améliorer les conditions de vie en Outre-mer »",
+                "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-aux-changements-de-statuts-david-lisnard-prefere-ameliorer-les-conditions-de-vie-en-outre-mer",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-institutions-28",
+              "text": "Ne pas revenir sur les trois référendums d'autodétermination de Nouvelle-Calédonie",
+              "source": {
+                "label": "Outremers360, « Aux changements de statuts, David Lisnard préfère améliorer les conditions de vie en Outre-mer »",
+                "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-aux-changements-de-statuts-david-lisnard-prefere-ameliorer-les-conditions-de-vie-en-outre-mer",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "europe-defense": {
           "status": "measures",
@@ -31484,9 +31682,20 @@
               },
               "addedAt": "2026-12-10",
               "updatedAt": "2026-12-10"
+            },
+            {
+              "id": "lisnard-europe-defense-16",
+              "text": "Obtenir de l'Union européenne que les territoires d'outre-mer puissent commercer librement avec leur environnement régional",
+              "source": {
+                "label": "Outremers360, « Aux changements de statuts, David Lisnard préfère améliorer les conditions de vie en Outre-mer »",
+                "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-aux-changements-de-statuts-david-lisnard-prefere-ameliorer-les-conditions-de-vie-en-outre-mer",
+                "date": "2026-12-14"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "numerique-societe": {
           "status": "measures",
@@ -31578,9 +31787,31 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "lisnard-numerique-societe-9",
+              "text": "Interdire toute forme de GPA et garantir les droits des enfants nés de GPA à l'étranger",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "lisnard-numerique-societe-10",
+              "text": "Ne pas revenir sur l'ouverture actuelle de la PMA",
+              "source": {
+                "label": "Nouvelle Énergie, « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative »",
+                "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         }
       }
     },
@@ -31595,11 +31826,11 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "sante": {
           "status": "measures",
@@ -31649,7 +31880,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "education": {
           "status": "measures",
@@ -31699,11 +31930,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "securite-justice": {
           "status": "measures",
@@ -31775,11 +32006,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -31841,14 +32072,14 @@
             },
             {
               "id": "markovic-ecologie-energie-6",
-              "text": "Imposer des espaces verts équivalant à au moins un quart de l'emprise au sol pour les constructions neuves ou rénovations en R+2",
+              "text": "Imposer, pour les constructions neuves ou rénovations en R+2, des espaces verts d'au moins un quart de l'emprise au sol et des aménagements pour la faune (toitures végétalisées, nichoirs)",
               "source": {
                 "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
                 "url": "https://parti-animaliste.fr/programme-legislatives",
                 "date": "2026-09-04"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-25"
             },
             {
               "id": "markovic-ecologie-energie-7",
@@ -31871,9 +32102,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "markovic-ecologie-energie-9",
+              "text": "Lutter contre l'étalement urbain et l'artificialisation des sols, sans objectif chiffré",
+              "source": {
+                "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+                "url": "https://parti-animaliste.fr/programme-legislatives",
+                "date": "2026-09-04"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "agriculture": {
           "status": "measures",
@@ -32088,7 +32330,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "institutions": {
           "status": "measures",
@@ -32171,7 +32413,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "europe-defense": {
           "status": "measures",
@@ -32232,7 +32474,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "numerique-societe": {
           "status": "measures",
@@ -32412,9 +32654,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "markovic-numerique-societe-17",
+              "text": "Modifier le statut juridique des animaux pour qu'ils ne soient plus considérés comme des biens",
+              "source": {
+                "label": "Večernje novosti, « Mira Marković hoće da bude predsednica Francuske » (en serbe)",
+                "url": "https://www.novosti.rs/c/planeta/svet/1674749/mira-markovic-hoce-bude-predsednica-francuske-kako-srpkinja-dospela-trku-jelisejsku-palatu",
+                "date": "2026-11-26"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "markovic-numerique-societe-18",
+              "text": "Créer une retraite pour les chiens dits « de travail », financée par une cotisation liée à leur utilisation",
+              "source": {
+                "label": "Programme national du Parti animaliste « Sauver les animaux et nous sauver nous-mêmes » (rédigé en 2022, présenté sur le site comme « Notre programme national » ; pas un programme présidentiel 2027)",
+                "url": "https://parti-animaliste.fr/programme-legislatives",
+                "date": "2026-09-04"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         }
       }
     },
@@ -32429,39 +32693,39 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "education": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "securite-justice": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "ecologie-energie": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "institutions": {
           "status": "measures",
@@ -32566,15 +32830,15 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "europe-defense": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         },
         "numerique-societe": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-18"
+          "checkedAt": "2026-12-25"
         }
       }
     },
@@ -39745,7 +40009,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-pouvoir-achat-1",
@@ -39938,7 +40202,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-finances-publiques-1",
@@ -40065,7 +40329,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-sante-1",
@@ -40396,12 +40660,23 @@
               },
               "addedAt": "2026-12-11",
               "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-sante-31",
+              "text": "Adjoindre une infirmière spécialisée en santé mentale au médecin traitant et permettre un avis psychiatrique rapide par télé-expertise",
+              "source": {
+                "label": "Programme d'Édouard Philippe, thème Santé & social — votons-2027.fr, reprise de edouardphilippe.fr (non daté, consulté le 24/12/2026)",
+                "url": "https://votons-2027.fr/candidats/philippe/programme/sante",
+                "date": "2026-12-24"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ]
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-education-1",
@@ -40633,12 +40908,23 @@
               },
               "addedAt": "2026-12-11",
               "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-education-22",
+              "text": "Raccourcir les journées de classe et les vacances d'été et augmenter l'activité physique",
+              "source": {
+                "label": "LCP, « Présidentielle : le pari d'Édouard Philippe pour séduire les jeunes »",
+                "url": "https://lcp.fr/actualites/presidentielle-le-pari-d-edouard-philippe-pour-seduire-les-jeunes-face-a-jean-luc",
+                "date": "2026-07-05"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ]
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-logement-1",
@@ -40842,7 +41128,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-securite-justice-1",
@@ -41239,12 +41525,23 @@
               },
               "addedAt": "2026-12-11",
               "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-securite-justice-37",
+              "text": "Instaurer des peines minimales pour les atteintes aux policiers, gendarmes, pompiers et professeurs",
+              "source": {
+                "label": "Programme d'Édouard Philippe, thème Sécurité — votons-2027.fr, reprise de edouardphilippe.fr (non daté, consulté le 24/12/2026)",
+                "url": "https://votons-2027.fr/candidats/philippe/programme/securite",
+                "date": "2026-12-24"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ]
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-immigration-1",
@@ -41465,12 +41762,23 @@
               },
               "addedAt": "2026-12-11",
               "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-immigration-21",
+              "text": "Renégocier le traité du Touquet pour que le Royaume-Uni finance tout le dispositif de contrôle, et le dénoncer à défaut",
+              "source": {
+                "label": "Connexion France, « Presidential spotlight 2027: Edouard Philippe »",
+                "url": "https://www.connexionfrance.com/politics/presidential-spotlight-2027-edouard-philippe/834484",
+                "date": "2026-12-10"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ]
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-ecologie-energie-1",
@@ -41740,7 +42048,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-agriculture-1",
@@ -41812,7 +42120,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-institutions-1",
@@ -41873,7 +42181,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-europe-defense-1",
@@ -42033,7 +42341,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-18",
+          "checkedAt": "2026-12-25",
           "measures": [
             {
               "id": "philippe-numerique-societe-1",
@@ -42166,6 +42474,17 @@
               },
               "addedAt": "2026-12-11",
               "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-numerique-societe-13",
+              "text": "Fixer des paliers d'âge : pas d'écran avant 3 ans, pas de téléphone avant 11 ans, puis sans internet à 11 ans, sans réseaux sociaux à 13 ans, réseaux dits sûrs à 15 ans",
+              "source": {
+                "label": "Programme d'Édouard Philippe, thème Santé & social — votons-2027.fr, reprise de edouardphilippe.fr (non daté, consulté le 24/12/2026)",
+                "url": "https://votons-2027.fr/candidats/philippe/programme/sante",
+                "date": "2026-12-24"
+              },
+              "addedAt": "2026-12-25",
+              "updatedAt": "2026-12-25"
             }
           ]
         }
