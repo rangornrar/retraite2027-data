@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-24",
+  "publishedAt": "2026-12-26",
   "constants": {
     "pass": 48900,
     "pointPurchase": 20.1877,
@@ -3703,7 +3703,7 @@
       "label": "Erwan Rohou",
       "sortName": "Rohou",
       "party": "Mouvement écologiste indépendant",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-26",
       "params": {
         "bareme": {
           "status": "unspecified"
@@ -3769,6 +3769,15 @@
           "modelled": false,
           "source": {
             "label": "Le programme du MEI (Mouvement écologiste indépendant)",
+            "url": "https://les-ecologistes-mei.org/programme-du-mei/",
+            "date": "2026-10-30"
+          }
+        },
+        {
+          "text": "Financer les retraites sans recourir à l'importation de main-d'œuvre ni à une hausse de la natalité",
+          "modelled": false,
+          "source": {
+            "label": "Le programme du MEI (Mouvement écologiste indépendant), « Financer les retraites »",
             "url": "https://les-ecologistes-mei.org/programme-du-mei/",
             "date": "2026-10-30"
           }

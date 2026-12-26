@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-25",
+  "publishedAt": "2026-12-26",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -26226,7 +26226,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-pouvoir-achat-1",
@@ -26375,7 +26375,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-finances-publiques-1",
@@ -26590,7 +26590,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-sante-1",
@@ -26739,7 +26739,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-education-1",
@@ -26855,7 +26855,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-logement-1",
@@ -27070,7 +27070,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-securite-justice-1",
@@ -27175,7 +27175,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-immigration-1",
@@ -27335,7 +27335,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-ecologie-energie-1",
@@ -27506,7 +27506,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-agriculture-1",
@@ -27633,7 +27633,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-institutions-1",
@@ -27815,7 +27815,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-europe-defense-1",
@@ -28052,7 +28052,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "le-pen-numerique-societe-1",
@@ -42501,7 +42501,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-pouvoir-achat-1",
@@ -42562,7 +42562,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-finances-publiques-1",
@@ -42645,7 +42645,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-sante-1",
@@ -42849,7 +42849,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-education-1",
@@ -42975,12 +42975,36 @@
           ]
         },
         "logement": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "status": "measures",
+          "checkedAt": "2026-12-26",
+          "measures": [
+            {
+              "id": "philippot-logement-1",
+              "text": "Abandonner l'objectif de zéro artificialisation nette (ZAN) pour permettre davantage de constructions, notamment de logements sociaux et intermédiaires",
+              "source": {
+                "label": "Florian Philippot, entretien vidéo « Diagnostic de performance énergétique et objectif de zéro artificialisation nette » (YouTube, 08/12/2026), relevé par Polradar",
+                "url": "https://www.youtube.com/watch?v=-s3LwBKFeCQ&t=100s",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
+            },
+            {
+              "id": "philippot-logement-2",
+              "text": "Supprimer le diagnostic de performance énergétique (DPE) des logements",
+              "source": {
+                "label": "Florian Philippot, entretien vidéo « Diagnostic de performance énergétique et objectif de zéro artificialisation nette » (YouTube, 08/12/2026), relevé par Polradar",
+                "url": "https://www.youtube.com/watch?v=-s3LwBKFeCQ&t=100s",
+                "date": "2026-12-08"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
+            }
+          ]
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-securite-justice-1",
@@ -43129,7 +43153,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-immigration-1",
@@ -43234,7 +43258,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-ecologie-energie-1",
@@ -43350,7 +43374,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-agriculture-1",
@@ -43455,7 +43479,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-institutions-1",
@@ -43527,7 +43551,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-europe-defense-1",
@@ -43742,7 +43766,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "philippot-numerique-societe-1",
@@ -43869,7 +43893,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-pouvoir-achat-1",
@@ -43897,7 +43921,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-finances-publiques-1",
@@ -43914,11 +43938,11 @@
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "checkedAt": "2026-12-26"
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-education-1",
@@ -43946,11 +43970,11 @@
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "checkedAt": "2026-12-26"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-securite-justice-1",
@@ -43978,7 +44002,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-immigration-1",
@@ -44017,11 +44041,11 @@
         },
         "ecologie-energie": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "checkedAt": "2026-12-26"
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-agriculture-1",
@@ -44038,7 +44062,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-institutions-1",
@@ -44077,7 +44101,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-europe-defense-1",
@@ -44127,7 +44151,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "platret-numerique-societe-1",
@@ -48527,14 +48551,14 @@
       "id": "riner",
       "programme": {
         "status": "partial",
-        "label": "Site de campagne « La France qu'on veut » (riner2027.fr, dix priorités non chiffrées) lancé le 30/11/2026 ; « environ 600 mesures » rédigées mais non publiées, propositions annoncées fin décembre-janvier",
-        "url": "https://lessentieldeleco.fr/9958-teddy-riner-le-naufrage-politique/",
-        "date": "2026-12-02"
+        "label": "Site de campagne « La France qu'on veut » (riner2027.fr, lancé le 30/11/2026) et lettre aux Français du 15/12/2026, priorités non chiffrées ; détail du programme annoncé « dans les semaines à venir », non publié au 22/12/2026",
+        "url": "https://entrevue.fr/politique/presidentielle-2027/ma-determination-est-intacte-teddy-riner-reprend-sa-campagne/",
+        "date": "2026-12-22"
       },
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-pouvoir-achat-1",
@@ -48595,7 +48619,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-finances-publiques-1",
@@ -48623,7 +48647,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-sante-1",
@@ -48635,12 +48659,23 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "riner-sante-2",
+              "text": "Lutter contre les déserts médicaux (mesures non détaillées)",
+              "source": {
+                "label": "Entrevue, « Je ne reconnais plus ce pays que j'aime tant » : Teddy Riner dévoile ses priorités dans une lettre aux Français (« La France qu'on veut »), 15/12/2026",
+                "url": "https://entrevue.fr/politique/je-ne-reconnais-plus-ce-pays-que-jaime-tant-teddy-riner-devoile/",
+                "date": "2026-12-15"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
             }
           ]
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-education-1",
@@ -48652,16 +48687,27 @@
               },
               "addedAt": "2026-12-19",
               "updatedAt": "2026-12-19"
+            },
+            {
+              "id": "riner-education-2",
+              "text": "Donner à la jeunesse une place centrale et aider les jeunes à trouver leur orientation (mesures non détaillées)",
+              "source": {
+                "label": "Entrevue, « Je ne reconnais plus ce pays que j'aime tant » : Teddy Riner dévoile ses priorités dans une lettre aux Français (« La France qu'on veut »), 15/12/2026",
+                "url": "https://entrevue.fr/politique/je-ne-reconnais-plus-ce-pays-que-jaime-tant-teddy-riner-devoile/",
+                "date": "2026-12-15"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
             }
           ]
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "checkedAt": "2026-12-26"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-securite-justice-1",
@@ -48673,16 +48719,27 @@
               },
               "addedAt": "2026-12-04",
               "updatedAt": "2026-12-04"
+            },
+            {
+              "id": "riner-securite-justice-2",
+              "text": "Renforcer les moyens de la justice (montants non précisés)",
+              "source": {
+                "label": "Entrevue, « Je ne reconnais plus ce pays que j'aime tant » : Teddy Riner dévoile ses priorités dans une lettre aux Français (« La France qu'on veut »), 15/12/2026",
+                "url": "https://entrevue.fr/politique/je-ne-reconnais-plus-ce-pays-que-jaime-tant-teddy-riner-devoile/",
+                "date": "2026-12-15"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
             }
           ]
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "checkedAt": "2026-12-26"
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-ecologie-energie-1",
@@ -48698,12 +48755,25 @@
           ]
         },
         "agriculture": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "status": "measures",
+          "checkedAt": "2026-12-26",
+          "measures": [
+            {
+              "id": "riner-agriculture-1",
+              "text": "Investir dans l'agriculture au titre de la souveraineté nationale (montants non précisés)",
+              "source": {
+                "label": "Entrevue, « Je ne reconnais plus ce pays que j'aime tant » : Teddy Riner dévoile ses priorités dans une lettre aux Français (« La France qu'on veut »), 15/12/2026",
+                "url": "https://entrevue.fr/politique/je-ne-reconnais-plus-ce-pays-que-jaime-tant-teddy-riner-devoile/",
+                "date": "2026-12-15"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
+            }
+          ]
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-24",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-institutions-1",
@@ -48726,12 +48796,34 @@
               },
               "addedAt": "2026-12-24",
               "updatedAt": "2026-12-24"
+            },
+            {
+              "id": "riner-institutions-3",
+              "text": "Renforcer la place des acteurs locaux dans les territoires (mesures non détaillées)",
+              "source": {
+                "label": "Entrevue, « Je ne reconnais plus ce pays que j'aime tant » : Teddy Riner dévoile ses priorités dans une lettre aux Français (« La France qu'on veut »), 15/12/2026",
+                "url": "https://entrevue.fr/politique/je-ne-reconnais-plus-ce-pays-que-jaime-tant-teddy-riner-devoile/",
+                "date": "2026-12-15"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
+            },
+            {
+              "id": "riner-institutions-4",
+              "text": "Consulter les Français sur les décisions qui touchent leur quotidien (modalités non précisées)",
+              "source": {
+                "label": "CGTV, extraits de la lettre ouverte du site de campagne de Teddy Riner (mis en ligne le 30/11/2026), 02/12/2026",
+                "url": "https://www.cg-tv.com/articles/teddy-riner-le-canard-enchaine-revele-que-sa-lettre-aux-francais-a-entierement-ete-redigee-par-l-intelligence-artificielle",
+                "date": "2026-12-02"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
             }
           ]
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-europe-defense-1",
@@ -48776,12 +48868,23 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "riner-europe-defense-5",
+              "text": "Investir dans la défense et la cybersécurité (montants non précisés)",
+              "source": {
+                "label": "Entrevue, « Je ne reconnais plus ce pays que j'aime tant » : Teddy Riner dévoile ses priorités dans une lettre aux Français (« La France qu'on veut »), 15/12/2026",
+                "url": "https://entrevue.fr/politique/je-ne-reconnais-plus-ce-pays-que-jaime-tant-teddy-riner-devoile/",
+                "date": "2026-12-15"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
             }
           ]
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "riner-numerique-societe-1",
@@ -48809,7 +48912,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-pouvoir-achat-1",
@@ -48859,7 +48962,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-finances-publiques-1",
@@ -48887,7 +48990,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-sante-1",
@@ -48904,7 +49007,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-education-1",
@@ -48943,7 +49046,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-logement-1",
@@ -49015,15 +49118,28 @@
         },
         "securite-justice": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "checkedAt": "2026-12-26"
         },
         "immigration": {
-          "status": "nothingPublished",
-          "checkedAt": "2026-12-19"
+          "status": "measures",
+          "checkedAt": "2026-12-26",
+          "measures": [
+            {
+              "id": "rohou-immigration-1",
+              "text": "Viser un solde migratoire équilibré (entrées égales aux sorties) et un croît naturel nul pour stabiliser la population",
+              "source": {
+                "label": "Le programme du MEI (Mouvement écologiste indépendant), point 16",
+                "url": "https://les-ecologistes-mei.org/programme-du-mei/",
+                "date": "2026-10-30"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
+            }
+          ]
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-ecologie-energie-1",
@@ -49266,12 +49382,23 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "rohou-ecologie-energie-23",
+              "text": "Implanter en priorité les centres de données sur des friches industrielles ou minières et réduire la surface qu'ils consomment",
+              "source": {
+                "label": "MEI, « Le MEI s'exprime sur les data centers à Rantilly » (A. Waechter, B. Ladsous, E. Rohou), 20/11/2026",
+                "url": "https://les-ecologistes-mei.org/le-mei-sexprime-sur-les-data-centers-a-rantilly/",
+                "date": "2026-11-20"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
             }
           ]
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-agriculture-1",
@@ -49426,12 +49553,23 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "rohou-agriculture-15",
+              "text": "Créer un référentiel national opposable des sols à haute valeur écologique ou agronomique, avec des seuils de sensibilité à l'artificialisation",
+              "source": {
+                "label": "MEI, Livre blanc sur la protection de l'environnement (2 nov. 2026), chap. III, p. 57, relevé par Polradar",
+                "url": "https://les-ecologistes-mei.org/wp-content/uploads/2026/11/Livre-blanc-sur-la-protection-de-lenvironnement_MEI_2-nov-2026.pdf#page=57",
+                "date": "2026-11-02"
+              },
+              "addedAt": "2026-12-26",
+              "updatedAt": "2026-12-26"
             }
           ]
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-institutions-1",
@@ -49514,7 +49652,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-europe-defense-1",
@@ -49575,7 +49713,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-19",
+          "checkedAt": "2026-12-26",
           "measures": [
             {
               "id": "rohou-numerique-societe-1",
