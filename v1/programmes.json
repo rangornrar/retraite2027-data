@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-26",
+  "publishedAt": "2026-12-27",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -187,7 +187,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "finances-publiques": {
           "status": "measures",
@@ -235,9 +235,20 @@
               },
               "addedAt": "2026-12-02",
               "updatedAt": "2026-12-02"
+            },
+            {
+              "id": "arthaud-finances-publiques-5",
+              "text": "Imposer un contrôle ouvrier sur les entreprises, pour que les actionnaires ne décident plus seuls de leur activité",
+              "source": {
+                "label": "Lutte ouvrière n°3047, « Une dictature du grand patronat qu'il ne faut pas accepter » (réunions de N. Arthaud, 15-17/12/2026)",
+                "url": "https://www.lutte-ouvriere.org/journal/article/dictature-grand-patronat-quil-faut-accepter-210912.html",
+                "date": "2026-12-22"
+              },
+              "addedAt": "2026-12-27",
+              "updatedAt": "2026-12-27"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "sante": {
           "status": "measures",
@@ -254,7 +265,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "education": {
           "status": "measures",
@@ -282,7 +293,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "logement": {
           "status": "measures",
@@ -299,7 +310,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "securite-justice": {
           "status": "measures",
@@ -316,7 +327,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "immigration": {
           "status": "measures",
@@ -366,7 +377,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -394,11 +405,11 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "institutions": {
           "status": "measures",
@@ -415,7 +426,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "europe-defense": {
           "status": "measures",
@@ -476,7 +487,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "numerique-societe": {
           "status": "measures",
@@ -504,7 +515,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         }
       }
     },
@@ -686,7 +697,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "finances-publiques": {
           "status": "measures",
@@ -890,7 +901,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "sante": {
           "status": "measures",
@@ -1083,7 +1094,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "education": {
           "status": "measures",
@@ -1331,7 +1342,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "logement": {
           "status": "measures",
@@ -1392,7 +1403,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "securite-justice": {
           "status": "measures",
@@ -1552,7 +1563,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "immigration": {
           "status": "measures",
@@ -1690,7 +1701,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -1751,7 +1762,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "agriculture": {
           "status": "measures",
@@ -1823,7 +1834,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "institutions": {
           "status": "measures",
@@ -2091,9 +2102,31 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "asselineau-institutions-25",
+              "text": "Interdire la construction de lieux de culte de grande taille et ostentatoires pour les religions minoritaires, au titre de la « tradition chrétienne » inscrite dans la Constitution",
+              "source": {
+                "label": "UPR, « 1530 ans du baptême de Clovis : inscrivons la tradition chrétienne dans la Constitution »",
+                "url": "https://upr.fr/actualites/1530-ans-du-bapteme-de-clovis-inscrivons-la-tradition-chretienne-dans-la-constitution",
+                "date": "2026-12-25"
+              },
+              "addedAt": "2026-12-27",
+              "updatedAt": "2026-12-27"
+            },
+            {
+              "id": "asselineau-institutions-26",
+              "text": "Permettre au juge administratif de maintenir les fêtes chrétiennes (Noël, Pâques, Assomption, Pentecôte) comme repères du calendrier national",
+              "source": {
+                "label": "UPR, « 1530 ans du baptême de Clovis : inscrivons la tradition chrétienne dans la Constitution »",
+                "url": "https://upr.fr/actualites/1530-ans-du-bapteme-de-clovis-inscrivons-la-tradition-chretienne-dans-la-constitution",
+                "date": "2026-12-25"
+              },
+              "addedAt": "2026-12-27",
+              "updatedAt": "2026-12-27"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "europe-defense": {
           "status": "measures",
@@ -2341,7 +2374,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "numerique-societe": {
           "status": "measures",
@@ -2523,7 +2556,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         }
       }
     },
@@ -33724,7 +33757,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "finances-publiques": {
           "status": "measures",
@@ -34071,7 +34104,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "sante": {
           "status": "measures",
@@ -34990,7 +35023,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "education": {
           "status": "measures",
@@ -35722,7 +35755,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "logement": {
           "status": "measures",
@@ -36069,7 +36102,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "securite-justice": {
           "status": "measures",
@@ -36647,7 +36680,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "immigration": {
           "status": "measures",
@@ -36851,7 +36884,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -37682,7 +37715,7 @@
               "updatedAt": "2026-12-19"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "agriculture": {
           "status": "measures",
@@ -38084,7 +38117,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "institutions": {
           "status": "measures",
@@ -38530,7 +38563,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-27"
         },
         "europe-defense": {
           "status": "measures",
@@ -39185,7 +39218,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         },
         "numerique-societe": {
           "status": "measures",
@@ -39992,9 +40025,31 @@
               },
               "addedAt": "2026-12-14",
               "updatedAt": "2026-12-14"
+            },
+            {
+              "id": "melenchon-numerique-societe-77",
+              "text": "Créer un indice carbone du Web, soumettre la construction des centres de données à autorisation et récupérer leur chaleur fatale",
+              "source": {
+                "label": "Next, « Présidentielle 2027 : LFI détaille son programme pour démocratiser la révolution numérique »",
+                "url": "https://next.ink/267269/presidentielle-2027-lfi-detaille-son-programme-pour-democratiser-la-revolution-numerique/",
+                "date": "2026-11-13"
+              },
+              "addedAt": "2026-12-27",
+              "updatedAt": "2026-12-27"
+            },
+            {
+              "id": "melenchon-numerique-societe-78",
+              "text": "Publier en données ouvertes les informations publiques des collectivités",
+              "source": {
+                "label": "Next, « Présidentielle 2027 : LFI détaille son programme pour démocratiser la révolution numérique »",
+                "url": "https://next.ink/267269/presidentielle-2027-lfi-detaille-son-programme-pour-democratiser-la-revolution-numerique/",
+                "date": "2026-11-13"
+              },
+              "addedAt": "2026-12-27",
+              "updatedAt": "2026-12-27"
             }
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         }
       }
     },
@@ -49763,7 +49818,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-pouvoir-achat-1",
@@ -50066,7 +50121,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-finances-publiques-1",
@@ -50171,7 +50226,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-sante-1",
@@ -50287,7 +50342,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-education-1",
@@ -50436,7 +50491,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-logement-1",
@@ -50827,7 +50882,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-securite-justice-1",
@@ -50943,7 +50998,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-immigration-1",
@@ -50971,7 +51026,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-ecologie-energie-1",
@@ -51175,7 +51230,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-agriculture-1",
@@ -51291,7 +51346,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-institutions-1",
@@ -51341,7 +51396,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-europe-defense-1",
@@ -51534,7 +51589,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "roussel-numerique-societe-1",
@@ -51661,7 +51716,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-pouvoir-achat-1",
@@ -51920,7 +51975,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-finances-publiques-1",
@@ -52069,7 +52124,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-sante-1",
@@ -52251,7 +52306,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-education-1",
@@ -52576,7 +52631,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-logement-1",
@@ -52681,7 +52736,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-securite-justice-1",
@@ -52929,7 +52984,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-immigration-1",
@@ -53012,7 +53067,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-ecologie-energie-1",
@@ -53249,7 +53304,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-agriculture-1",
@@ -53442,7 +53497,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-institutions-1",
@@ -53756,7 +53811,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-europe-defense-1",
@@ -54026,7 +54081,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-27",
           "measures": [
             {
               "id": "villepin-numerique-societe-1",

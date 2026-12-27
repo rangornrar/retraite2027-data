@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-25"
+MAJ = "2026-12-27"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -121,7 +121,9 @@ cand("asselineau", nc={"IMPOT_REVENU": "Deux tranches supplémentaires au-delà 
     m("CONSOMMATION", "Suppression de la TVA appliquée à la TICPE sur les carburants", False, S_UPR),
     m("CONSOMMATION", "TVA à 0 % sur les denrées vendues en circuit court ou coopératif et sur les produits français bio ou issus de la permaculture", False, S_UPR_CL),
     m("PRODUCTION", "Abattement supplémentaire de 5 % des cotisations pour les entreprises respectant l'égalité salariale entre femmes et hommes ; soutien fiscal aux productions locales", False, S_UPR),
-    m("SOCIETES", "Imposition des GAFAM sur les bénéfices réalisés en France, sans taux", False, S_UPR)])
+    m("SOCIETES", "Imposition des GAFAM sur les bénéfices réalisés en France, sans taux", False, S_UPR),
+    m("PATRIMOINE", "Rétablissement d'une taxe d'habitation pour redonner des marges financières aux communes, sans taux ni assiette", False,
+      src("UPR, « François Asselineau invité de Clémence Houdiakova sur Tocsin – 07/12/2026 »", "https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026", "2026-12-07"))])
 cand("batho", mesures=[m("CONSOMMATION", "Soutien à une TVA à taux réduit sur tous les travaux de rénovation, demandée par la CAPEB (taux non précisé)", False,
     src("delphinebatho.fr, « Les artisans du bâtiment veulent du travail ! »", "https://www.delphinebatho.fr/les-artisans-du-batiment-veulent-du-travail/", "2026-09-29")),
     m("CONSOMMATION", "Maintien de l'exonération d'accise sur l'électricité pour l'autoconsommation collective, dont le projet de loi de finances 2027 prévoyait la suppression", False,
@@ -532,7 +534,8 @@ cand("villepin", {
     m("REVENU", "Bascule sur dix ans de plus de 200 Md€ de cotisations non contributives vers la CSG : environ 200 € nets par mois en moyenne, plus de 100 € au Smic ; taux de CSG non publié", False, S_VIL_P(12)),
     m("REVENU", "Suppression en cinq ans de toutes les niches fiscales et sociales, par paliers d'environ 35 Md€ par an ; plus de 400 taxes remplacées par neuf impôts", False, S_VIL_P(5)),
     m("PRODUCTION", "Suppression des impôts de production, intégrés à l'impôt sur les sociétés ; le programme ne nomme pas les impôts visés, l'app retire CVAE, C3S et CFE", True, S_VIL_P(23)),
-    m("PATRIMOINE", "Part d'héritage pour ceux qui n'en ont pas : surcroît de droits de succession versé à parts égales sur des comptes bloqués ouverts à chaque naissance ; montant non chiffré", False, S_VIL_P(1)),
+    m("PATRIMOINE", "Part d'héritage : verser à chaque enfant à la naissance « quelques dizaines de milliers d'euros » via un fonds de souveraineté et de solidarité (programme : surcroît de droits de succession) ; montant exact non chiffré", False,
+      src("LCP, « Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes », 17/12/2026 ; programme « Réussir à nouveau », chapitre 1", "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses", "2026-12-17")),
     m("REVENU", "Rendre l'impôt plus progressif et plus redistributif, sans barème publié", False, S_VIL_LCP)])
 S_ZEM = src("« Objectif Élysée 2027 » (CNews/Europe 1), annonces fiscales du 26/11/2026", "https://www.europe1.fr/politique/objectif-elysee-2027-suppression-de-la-csg-hausse-de-10-des-revenus-les-annonces-fiscales-deric-zemmour-1245685", "2026-11-26")
 cand("zemmour", {"inheritance": v({"abolished": True, "childAllowance": 100000, "brackets": SUCC}, pt("Entretien TV Agri, rapporté par Agra", "2026-10-07")),

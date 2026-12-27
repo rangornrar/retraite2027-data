@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-25",
+  "publishedAt": "2026-12-27",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -4125,6 +4125,16 @@
         },
         {
           "theme": "PATRIMOINE",
+          "text": "Rétablissement d'une taxe d'habitation pour redonner des marges financières aux communes, sans taux ni assiette",
+          "modelled": false,
+          "source": {
+            "label": "UPR, « François Asselineau invité de Clémence Houdiakova sur Tocsin – 07/12/2026 »",
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026",
+            "date": "2026-12-07"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
           "text": "Rétablir une taxe d'habitation pour redonner des marges financières aux communes, sans taux ni assiette",
           "modelled": false,
           "source": {
@@ -5165,12 +5175,12 @@
         },
         {
           "theme": "PATRIMOINE",
-          "text": "Part d'héritage pour ceux qui n'en ont pas : surcroît de droits de succession versé à parts égales sur des comptes bloqués ouverts à chaque naissance ; montant non chiffré",
+          "text": "Part d'héritage : verser à chaque enfant à la naissance « quelques dizaines de milliers d'euros » via un fonds de souveraineté et de solidarité (programme : surcroît de droits de succession) ; montant exact non chiffré",
           "modelled": false,
           "source": {
-            "label": "La France humaniste, programme « Réussir à nouveau », chapitre 1",
-            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
-            "date": "2026-11-20"
+            "label": "LCP, « Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes », 17/12/2026 ; programme « Réussir à nouveau », chapitre 1",
+            "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+            "date": "2026-12-17"
           }
         },
         {
