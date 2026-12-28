@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-27"
+MAJ = "2026-12-28"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -81,11 +81,13 @@ S_ATTAL_EM = src("Economie Matin, « ce que recouvrent les 270 euros », 17/11/2
 S_ATTAL_FIS = src("Site de campagne, « Une loi de stabilité fiscale » (annonce à la REF, 27/08/2026)", "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale", "2026-08-27")
 S_ATTAL_DP = src("Campagne Attal, dossier de presse « Prenons un temps d'avance : les 20 mesures principales »", "https://freedom.fr/wp-content/uploads/2026/12/Conference-de-presse-2-decembre.pdf", "2026-12-02")
 S_ATTAL_SO = src("attalpresident.fr, entretien à Sud Ouest", "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement", "2026-11-11")
-cand("attal", {"csgSalary": v({"rate": .092, "deductible": .068, "crds": .005, "base": .9825, "exemptUpTo": 35845}, S_ATTAL),
+S_ATTAL_BRUT = src("attalpresident.fr, « Attal qui tipp-ex nos fiches de paie là ?? » : Gabriel Attal explique le droit au brut", "https://attalpresident.fr/actualites/gabriel-attal-video-fiche-de-paie-droit-au-brut", "2026-12-26")
+# Le 26/12/2026 : CSG supprimée sur les 3 000 premiers euros bruts de chaque salaire (par mois), soit 36 000 € brut par an.
+cand("attal", {"csgSalary": v({"rate": .092, "deductible": .068, "crds": .005, "base": .9825, "exemptUpTo": 36000}, S_ATTAL_BRUT),
                "cvae": v(None, S_ATTAL_FIS)}, mesures=[
-    m("REVENU", "Supprimer la ligne CSG de la fiche de paie, pour un gain annoncé « jusqu'à 270 € net par mois » ; modalités et calendrier non précisés. "
-      "L'app supprime la CSG jusqu'à ce gain (première tranche de 35 845 € brut par an, environ 1,6 Smic) ; au-dessus, elle reste due. La CRDS reste. "
-      "Sans CSG déductible, le revenu imposable augmente un peu", True, S_ATTAL),
+    m("REVENU", "Supprimer la CSG sur les revenus d'activité pour les 3 000 premiers euros bruts mensuels de chaque salaire, soit jusqu'à 270 € net de plus par mois dès l'été 2027, sans coût pour l'employeur. "
+      "L'app supprime la CSG sur les 36 000 premiers euros brut par an ; au-dessus, elle reste due. La CRDS reste. "
+      "Sans CSG déductible, le revenu imposable augmente un peu", True, S_ATTAL_BRUT),
     m("REVENU", "Les 270 € ne sont pas une somme versée à chaque salarié : le gain dépend du salaire et des modalités de la réforme", False, S_ATTAL_EM),
     m("REVENU", "Baisse des cotisations salariales, non chiffrée ; aucune hausse d'impôts", False, pt("Acteurs publics ; programme « travail et salaires »", "2026-07-03")),
     m("PATRIMOINE", "Pas de hausse de la fiscalité de l'assurance-vie ni des successions ; donations facilitées aux petits-enfants", False, pt("Assises AFER, meeting de Lyon", "2026-10-10")),

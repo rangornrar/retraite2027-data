@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-27",
+  "publishedAt": "2026-12-28",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -2564,7 +2564,7 @@
       "id": "attal",
       "programme": {
         "status": "published",
-        "label": "Livret « Prenons un temps d'avance » (02/12/2026) ; 215 mesures en ligne sur attalpresident.fr/programme (page mise à jour le 12/12/2026)",
+        "label": "Livret « Prenons un temps d'avance » (02/12/2026) ; 218 mesures annoncées sur attalpresident.fr (décompte affiché le 28/12/2026)",
         "url": "https://attalpresident.fr/programme",
         "date": "2026-12-12"
       },
@@ -2846,9 +2846,42 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "attal-pouvoir-achat-26",
+              "text": "Autoriser le travail le 1er mai et le dimanche sur la base du volontariat, avec rémunération majorée et sans sanction en cas de refus",
+              "source": {
+                "label": "attalpresident.fr, « Gabriel Attal et Sandra Diniz s'adressent aux commerçants »",
+                "url": "https://attalpresident.fr/actualites/commercants-courrier-gabriel-attal-sandra-diniz",
+                "date": "2026-12-26"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
+            },
+            {
+              "id": "attal-pouvoir-achat-27",
+              "text": "Instaurer pour les patrons de TPE et PME un droit au répit (pas de contrôle fiscal en août), le droit à l'erreur et le principe « dites-le-nous une fois »",
+              "source": {
+                "label": "attalpresident.fr, « Gabriel Attal et Sandra Diniz s'adressent aux commerçants »",
+                "url": "https://attalpresident.fr/actualites/commercants-courrier-gabriel-attal-sandra-diniz",
+                "date": "2026-12-26"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
+            },
+            {
+              "id": "attal-pouvoir-achat-28",
+              "text": "Accompagner et financer chaque année 50 000 actifs peu diplômés pour qu'ils apprennent un nouveau métier",
+              "source": {
+                "label": "attalpresident.fr, « Formation professionnelle : Robin Reda porte le projet de Gabriel Attal devant le Medef »",
+                "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
+                "date": "2026-12-25"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "finances-publiques": {
           "status": "measures",
@@ -3052,7 +3085,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "sante": {
           "status": "measures",
@@ -3276,9 +3309,31 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "attal-sante-21",
+              "text": "Confier davantage de premiers soins aux pharmaciens (renouvellement d'ordonnances, antibiotiques, maladies courantes) ; avec infirmiers et kinés, un million de rendez-vous en plus",
+              "source": {
+                "label": "attalpresident.fr, « Gabriel Attal, Jean-François Rousset et Philippe Amouyel s'adressent aux pharmaciens »",
+                "url": "https://attalpresident.fr/actualites/pharmaciens-courrier-gabriel-attal-rousset-amouyel",
+                "date": "2026-12-27"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
+            },
+            {
+              "id": "attal-sante-22",
+              "text": "Ouvrir partout en France des maisons médicales adossées aux hôpitaux pour les soins non urgents, afin de désengorger les urgences",
+              "source": {
+                "label": "attalpresident.fr, « Gabriel Attal, Jean-François Rousset et Philippe Amouyel s'adressent aux pharmaciens »",
+                "url": "https://attalpresident.fr/actualites/pharmaciens-courrier-gabriel-attal-rousset-amouyel",
+                "date": "2026-12-27"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "education": {
           "status": "measures",
@@ -3746,7 +3801,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "logement": {
           "status": "measures",
@@ -3893,9 +3948,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "attal-logement-14",
+              "text": "Permettre à la Banque nationale pour le logement de racheter la part d'un conjoint en cas de séparation, pour que l'autre reste dans le logement",
+              "source": {
+                "label": "attalpresident.fr, « La Banque nationale pour le logement, c'est quoi ? »",
+                "url": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal",
+                "date": "2026-12-27"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "securite-justice": {
           "status": "measures",
@@ -4385,7 +4451,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "immigration": {
           "status": "measures",
@@ -4490,7 +4556,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -4802,9 +4868,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "attal-ecologie-energie-29",
+              "text": "Produire en Europe les transports de demain, dont un premier avion bas-carbone européen",
+              "source": {
+                "label": "attalpresident.fr, « Une voiture électrique à 10 000 € : le plan de Gabriel Attal face à la flambée des carburants »",
+                "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
+                "date": "2026-12-25"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "agriculture": {
           "status": "measures",
@@ -4973,9 +5050,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "attal-agriculture-16",
+              "text": "Lancer un programme « Villes et villages de demain » sur le modèle de « Petites villes de demain »",
+              "source": {
+                "label": "attalpresident.fr, « Gabriel Attal et Sandra Diniz s'adressent aux commerçants »",
+                "url": "https://attalpresident.fr/actualites/commercants-courrier-gabriel-attal-sandra-diniz",
+                "date": "2026-12-26"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "institutions": {
           "status": "measures",
@@ -5212,7 +5300,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "europe-defense": {
           "status": "measures",
@@ -5559,7 +5647,7 @@
               "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "numerique-societe": {
           "status": "measures",
@@ -5796,7 +5884,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         }
       }
     },
@@ -5846,7 +5934,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "finances-publiques": {
           "status": "measures",
@@ -5885,7 +5973,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "sante": {
           "status": "measures",
@@ -5924,7 +6012,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "education": {
           "status": "measures",
@@ -5974,7 +6062,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "logement": {
           "status": "measures",
@@ -6013,7 +6101,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "securite-justice": {
           "status": "measures",
@@ -6107,11 +6195,11 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -6282,7 +6370,7 @@
               "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "agriculture": {
           "status": "measures",
@@ -6365,7 +6453,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "institutions": {
           "status": "measures",
@@ -6437,7 +6525,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "europe-defense": {
           "status": "measures",
@@ -6509,7 +6597,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "numerique-societe": {
           "status": "measures",
@@ -6559,7 +6647,7 @@
               "updatedAt": "2026-12-02"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         }
       }
     },
@@ -6785,7 +6873,7 @@
               "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "finances-publiques": {
           "status": "measures",
@@ -6901,7 +6989,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "sante": {
           "status": "measures",
@@ -7312,9 +7400,20 @@
               },
               "addedAt": "2026-12-22",
               "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "becht-sante-38",
+              "text": "Installer de l'imagerie médicale dans certaines maisons de santé, avec interprétation des examens à distance par des radiologues",
+              "source": {
+                "label": "Hérault Tribune, « Présidentielle 2027 : au milieu des vignes biterroises, Olivier Becht défend son \"projet France\" »",
+                "url": "https://echo-des-tribunes.com/herault-tribune/articles/presidentielle-2027-au-milieu-des-vignes-biterroises-olivier-becht-defend-son-projet-france",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "education": {
           "status": "measures",
@@ -7650,7 +7749,7 @@
               "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "logement": {
           "status": "measures",
@@ -7744,7 +7843,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "securite-justice": {
           "status": "measures",
@@ -8091,7 +8190,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "immigration": {
           "status": "measures",
@@ -8306,7 +8405,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -8508,9 +8607,20 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "becht-ecologie-energie-19",
+              "text": "Lancer un plan national de l'eau de plus de 10 Md€ : digues, bassins de rétention, stockage pour les sécheresses et transport vers l'agriculture et la viticulture",
+              "source": {
+                "label": "Hérault Tribune, « Présidentielle 2027 : au milieu des vignes biterroises, Olivier Becht défend son \"projet France\" »",
+                "url": "https://echo-des-tribunes.com/herault-tribune/articles/presidentielle-2027-au-milieu-des-vignes-biterroises-olivier-becht-defend-son-projet-france",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "agriculture": {
           "status": "measures",
@@ -8624,9 +8734,20 @@
               },
               "addedAt": "2026-12-22",
               "updatedAt": "2026-12-22"
+            },
+            {
+              "id": "becht-agriculture-11",
+              "text": "Soumettre les produits agricoles importés aux mêmes exigences que celles imposées aux producteurs européens",
+              "source": {
+                "label": "Hérault Tribune, « Présidentielle 2027 : au milieu des vignes biterroises, Olivier Becht défend son \"projet France\" »",
+                "url": "https://echo-des-tribunes.com/herault-tribune/articles/presidentielle-2027-au-milieu-des-vignes-biterroises-olivier-becht-defend-son-projet-france",
+                "date": "2026-12-18"
+              },
+              "addedAt": "2026-12-28",
+              "updatedAt": "2026-12-28"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "institutions": {
           "status": "measures",
@@ -8896,7 +9017,7 @@
               "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "europe-defense": {
           "status": "measures",
@@ -9221,7 +9342,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "numerique-societe": {
           "status": "measures",
@@ -9733,7 +9854,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         }
       }
     },
@@ -44445,7 +44566,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "finances-publiques": {
           "status": "measures",
@@ -44506,7 +44627,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "sante": {
           "status": "measures",
@@ -44655,7 +44776,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "education": {
           "status": "measures",
@@ -44947,11 +45068,11 @@
               "updatedAt": "2026-12-22"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "polony-logement-1",
@@ -45146,7 +45267,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "immigration": {
           "status": "measures",
@@ -45295,7 +45416,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -45444,7 +45565,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "agriculture": {
           "status": "measures",
@@ -45582,7 +45703,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "institutions": {
           "status": "measures",
@@ -45676,7 +45797,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "europe-defense": {
           "status": "measures",
@@ -45792,7 +45913,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         },
         "numerique-societe": {
           "status": "measures",
@@ -45919,7 +46040,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-28"
         }
       }
     },
@@ -54571,7 +54692,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-pouvoir-achat-1",
@@ -54654,7 +54775,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-finances-publiques-1",
@@ -54704,7 +54825,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-sante-1",
@@ -54798,7 +54919,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-education-1",
@@ -54881,7 +55002,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-logement-1",
@@ -54931,7 +55052,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-securite-justice-1",
@@ -55058,7 +55179,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-immigration-1",
@@ -55240,7 +55361,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-ecologie-energie-1",
@@ -55290,7 +55411,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-agriculture-1",
@@ -55340,7 +55461,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-institutions-1",
@@ -55434,7 +55555,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-europe-defense-1",
@@ -55484,7 +55605,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-22",
+          "checkedAt": "2026-12-28",
           "measures": [
             {
               "id": "zemmour-numerique-societe-1",
