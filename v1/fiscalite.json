@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-28",
+  "publishedAt": "2026-12-29",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -3871,6 +3871,16 @@
             "label": "Nous France, page « Vision » (non datée, consultée le 03/12/2026, relevé votons-2027.fr)",
             "url": "https://www.nousfrance.fr/vision/",
             "date": "2026-12-03"
+          }
+        },
+        {
+          "theme": "PATRIMOINE",
+          "text": "Supprimer les droits de succession pour l'installation des jeunes agriculteurs, sans seuil ni modalités publiés",
+          "modelled": false,
+          "source": {
+            "label": "Terre-net, entretien avec Xavier Bertrand sur le projet de loi d'orientation agricole",
+            "url": "https://www.terre-net.fr/regions/article/867160/rien-ne-sera-regle-par-le-projet-de-loi-agricole-estime-xavier-bertrand",
+            "date": "2024-05-16"
           }
         }
       ]

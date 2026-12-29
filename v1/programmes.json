@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-28",
+  "publishedAt": "2026-12-29",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -9904,7 +9904,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "finances-publiques": {
           "status": "measures",
@@ -9954,7 +9954,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "sante": {
           "status": "measures",
@@ -10015,7 +10015,7 @@
               "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "education": {
           "status": "measures",
@@ -10054,11 +10054,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "securite-justice": {
           "status": "measures",
@@ -10218,7 +10218,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "immigration": {
           "status": "measures",
@@ -10378,7 +10378,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -10428,7 +10428,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "agriculture": {
           "status": "measures",
@@ -10443,9 +10443,31 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "bertrand-agriculture-2",
+              "text": "Lancer un plan de « désurtransposition » des normes agricoles européennes, avec une lecture rétroactive des textes déjà transposés",
+              "source": {
+                "label": "Terre-net, entretien avec Xavier Bertrand sur le projet de loi d'orientation agricole",
+                "url": "https://www.terre-net.fr/regions/article/867160/rien-ne-sera-regle-par-le-projet-de-loi-agricole-estime-xavier-bertrand",
+                "date": "2024-05-16"
+              },
+              "addedAt": "2026-12-29",
+              "updatedAt": "2026-12-29"
+            },
+            {
+              "id": "bertrand-agriculture-3",
+              "text": "Porter le montant maximal de la dotation jeunes agriculteurs (DJA) de 30 000 à 36 000 €",
+              "source": {
+                "label": "Terre-net, entretien avec Xavier Bertrand sur le projet de loi d'orientation agricole",
+                "url": "https://www.terre-net.fr/regions/article/867160/rien-ne-sera-regle-par-le-projet-de-loi-agricole-estime-xavier-bertrand",
+                "date": "2024-05-16"
+              },
+              "addedAt": "2026-12-29",
+              "updatedAt": "2026-12-29"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "institutions": {
           "status": "measures",
@@ -10506,7 +10528,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "europe-defense": {
           "status": "measures",
@@ -10545,7 +10567,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "numerique-societe": {
           "status": "measures",
@@ -10571,9 +10593,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "bertrand-numerique-societe-3",
+              "text": "Mettre fin à l'anonymat sur les réseaux sociaux, tout en laissant la possibilité d'utiliser un pseudonyme",
+              "source": {
+                "label": "AlloForfait, « Xavier Bertrand veut lui aussi la fin de l'anonymat en ligne » (déclarations sur RMC-BFMTV)",
+                "url": "https://alloforfait.fr/actualites/129281-xavier-bertrand-veut-aussi-fin-anonymat-ligne.html",
+                "date": "2024-04-18"
+              },
+              "addedAt": "2026-12-29",
+              "updatedAt": "2026-12-29"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         }
       }
     },
@@ -10865,7 +10898,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "finances-publiques": {
           "status": "measures",
@@ -11014,7 +11047,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "sante": {
           "status": "measures",
@@ -11515,7 +11548,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "education": {
           "status": "measures",
@@ -11939,7 +11972,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "logement": {
           "status": "measures",
@@ -12099,7 +12132,7 @@
               "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "securite-justice": {
           "status": "measures",
@@ -12567,7 +12600,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "immigration": {
           "status": "measures",
@@ -12661,7 +12694,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -13052,7 +13085,7 @@
               "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "agriculture": {
           "status": "measures",
@@ -13267,7 +13300,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "institutions": {
           "status": "measures",
@@ -13713,7 +13746,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "europe-defense": {
           "status": "measures",
@@ -13994,7 +14027,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "numerique-societe": {
           "status": "measures",
@@ -14242,7 +14275,7 @@
               "updatedAt": "2026-12-08"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         }
       }
     },
@@ -14314,7 +14347,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "finances-publiques": {
           "status": "measures",
@@ -14397,7 +14430,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "sante": {
           "status": "measures",
@@ -14447,7 +14480,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "education": {
           "status": "measures",
@@ -14475,11 +14508,11 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "securite-justice": {
           "status": "measures",
@@ -14595,11 +14628,11 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-23",
+          "checkedAt": "2026-12-29",
           "measures": [
             {
               "id": "dubuisson-immigration-1",
@@ -14651,7 +14684,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "agriculture": {
           "status": "measures",
@@ -14690,7 +14723,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "institutions": {
           "status": "measures",
@@ -14828,7 +14861,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "europe-defense": {
           "status": "measures",
@@ -14867,11 +14900,11 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-23",
+          "checkedAt": "2026-12-29",
           "measures": [
             {
               "id": "dubuisson-numerique-societe-1",
@@ -15286,7 +15319,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "finances-publiques": {
           "status": "measures",
@@ -15413,7 +15446,7 @@
               "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "sante": {
           "status": "measures",
@@ -15958,7 +15991,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "education": {
           "status": "measures",
@@ -16536,7 +16569,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "logement": {
           "status": "measures",
@@ -16806,7 +16839,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "securite-justice": {
           "status": "measures",
@@ -17340,7 +17373,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "immigration": {
           "status": "measures",
@@ -17643,7 +17676,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -18045,7 +18078,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "agriculture": {
           "status": "measures",
@@ -18414,7 +18447,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "institutions": {
           "status": "measures",
@@ -18585,7 +18618,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "europe-defense": {
           "status": "measures",
@@ -19097,7 +19130,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "numerique-societe": {
           "status": "measures",
@@ -19631,7 +19664,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         }
       }
     },
@@ -46354,7 +46387,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "finances-publiques": {
           "status": "measures",
@@ -46547,7 +46580,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-29"
         },
         "sante": {
           "status": "measures",
@@ -46707,7 +46740,7 @@
               "updatedAt": "2026-12-23"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "education": {
           "status": "measures",
@@ -46997,9 +47030,31 @@
               },
               "addedAt": "2026-12-15",
               "updatedAt": "2026-12-15"
+            },
+            {
+              "id": "retailleau-education-27",
+              "text": "Ne fermer aucune classe dans les communes rurales sans consultation obligatoire du conseil municipal, et négocier avec les communes une carte pluriannuelle des écoles primaires",
+              "source": {
+                "label": "Projet de Bruno Retailleau (avecretailleau.fr/projet), mesure relevée par Poligraph (consulté le 28/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/mesures/bruno-retailleau-dans-les-communes-rurales-ne-fermer-aucune-classe-sans-consultation-obligatoire-du-conseil-municipal-et-negocier-avec-les",
+                "date": "2026-11-12"
+              },
+              "addedAt": "2026-12-29",
+              "updatedAt": "2026-12-29"
+            },
+            {
+              "id": "retailleau-education-28",
+              "text": "Doubler le nombre d'ingénieurs spécialisés en intelligence artificielle, informatique, robotique, mathématiques appliquées et infrastructures numériques",
+              "source": {
+                "label": "Les Républicains, livret « Intelligence artificielle », proposition 2, relevé par Poligraph (consulté le 28/12/2026)",
+                "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+                "date": "2026-07-01"
+              },
+              "addedAt": "2026-12-29",
+              "updatedAt": "2026-12-29"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "logement": {
           "status": "measures",
@@ -47181,7 +47236,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "securite-justice": {
           "status": "measures",
@@ -47416,9 +47471,20 @@
               },
               "addedAt": "2026-12-16",
               "updatedAt": "2026-12-16"
+            },
+            {
+              "id": "retailleau-securite-justice-22",
+              "text": "Créer une thérapie confidentielle, remboursée par l'Assurance maladie, pour les personnes attirées par les enfants, avant tout passage à l'acte",
+              "source": {
+                "label": "Projet de Bruno Retailleau (avecretailleau.fr), mesure « Prévenir le passage à l'acte pédocriminel », relevée par Poligraph (consulté le 28/12/2026)",
+                "url": "https://poligraph.fr/elections/presidentielle-2027/mesures/bruno-retailleau-creer-une-therapie-confidentielle-remboursee-par-l-assurance-maladie-pour-les-personnes-attirees-par-les-enfants-avant",
+                "date": "2026-12-15"
+              },
+              "addedAt": "2026-12-29",
+              "updatedAt": "2026-12-29"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "immigration": {
           "status": "measures",
@@ -47677,7 +47743,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -47892,7 +47958,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "agriculture": {
           "status": "measures",
@@ -48151,7 +48217,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "institutions": {
           "status": "measures",
@@ -48289,7 +48355,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-29"
         },
         "europe-defense": {
           "status": "measures",
@@ -48471,7 +48537,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         },
         "numerique-societe": {
           "status": "measures",
@@ -48719,7 +48785,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-23"
+          "checkedAt": "2026-12-29"
         }
       }
     },

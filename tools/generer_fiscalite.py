@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-28"
+MAJ = "2026-12-29"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -145,7 +145,9 @@ S_BER = src("« Présidentielle 2027 : Xavier Bertrand, un non candidat en campa
 cand("bertrand", mesures=[
     m("CONSOMMATION", "Pas de taxation des voitures électriques", False, S_BER),
     m("REVENU", "Exonérer d'impôt et de cotisations sociales les heures travaillées au-delà de 35 heures, sans plafond publié", False,
-      src("Nous France, page « Vision » (non datée, consultée le 03/12/2026, relevé votons-2027.fr)", "https://www.nousfrance.fr/vision/", "2026-12-03"))])
+      src("Nous France, page « Vision » (non datée, consultée le 03/12/2026, relevé votons-2027.fr)", "https://www.nousfrance.fr/vision/", "2026-12-03")),
+    m("PATRIMOINE", "Supprimer les droits de succession pour l'installation des jeunes agriculteurs, sans seuil ni modalités publiés", False,
+      src("Terre-net, entretien avec Xavier Bertrand sur le projet de loi d'orientation agricole", "https://www.terre-net.fr/regions/article/867160/rien-ne-sera-regle-par-le-projet-de-loi-agricole-estime-xavier-bertrand", "2024-05-16"))])
 S_BRANCO = pt("« Le Projet 2027 » (Les Ruches)")
 S_BRA_E = src("« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Économie (consulté le 03/12/2026)", "https://votons-2027.fr/candidats/branco/programme/economie", "2026-12-03")
 S_BRA_C = src("« Le Projet 2027 » (Les Ruches), relevé votons-2027.fr – Écologie (consulté le 03/12/2026)", "https://votons-2027.fr/candidats/branco/programme/climat", "2026-12-03")
