@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-29",
+  "publishedAt": "2026-12-30",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -19747,7 +19747,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "finances-publiques": {
           "status": "measures",
@@ -19797,7 +19797,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "sante": {
           "status": "measures",
@@ -19935,7 +19935,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "education": {
           "status": "measures",
@@ -19974,7 +19974,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "logement": {
           "status": "measures",
@@ -19991,7 +19991,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "securite-justice": {
           "status": "measures",
@@ -20140,7 +20140,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "immigration": {
           "status": "measures",
@@ -20168,7 +20168,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -20383,7 +20383,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "agriculture": {
           "status": "measures",
@@ -20411,7 +20411,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "institutions": {
           "status": "measures",
@@ -20483,7 +20483,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "europe-defense": {
           "status": "measures",
@@ -20555,7 +20555,7 @@
               "updatedAt": "2026-12-09"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "numerique-societe": {
           "status": "measures",
@@ -20660,7 +20660,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         }
       }
     },
@@ -20676,7 +20676,7 @@
         "pouvoir-achat": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "finances-publiques": {
           "status": "measures",
@@ -20781,7 +20781,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "sante": {
           "status": "measures",
@@ -20842,7 +20842,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "education": {
           "status": "measures",
@@ -20892,12 +20892,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "logement": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "securite-justice": {
           "status": "measures",
@@ -20980,7 +20980,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "immigration": {
           "status": "measures",
@@ -21063,7 +21063,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -21146,7 +21146,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "agriculture": {
           "status": "measures",
@@ -21174,7 +21174,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "institutions": {
           "status": "measures",
@@ -21411,7 +21411,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "europe-defense": {
           "status": "measures",
@@ -21538,12 +21538,12 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "numerique-societe": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         }
       }
     },
@@ -21934,7 +21934,7 @@
               "updatedAt": "2026-12-07"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "finances-publiques": {
           "status": "measures",
@@ -22083,7 +22083,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "sante": {
           "status": "measures",
@@ -22320,7 +22320,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "education": {
           "status": "measures",
@@ -22612,7 +22612,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "logement": {
           "status": "measures",
@@ -22750,7 +22750,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "securite-justice": {
           "status": "measures",
@@ -22976,7 +22976,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "immigration": {
           "status": "measures",
@@ -23114,7 +23114,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -23582,7 +23582,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "agriculture": {
           "status": "measures",
@@ -23720,7 +23720,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "institutions": {
           "status": "measures",
@@ -23913,7 +23913,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "europe-defense": {
           "status": "measures",
@@ -24315,7 +24315,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "numerique-societe": {
           "status": "measures",
@@ -24739,7 +24739,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         }
       }
     },
@@ -24888,7 +24888,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "finances-publiques": {
           "status": "measures",
@@ -24993,7 +24993,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "sante": {
           "status": "measures",
@@ -25032,7 +25032,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "education": {
           "status": "measures",
@@ -25093,7 +25093,7 @@
               "updatedAt": "2026-12-24"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "logement": {
           "status": "measures",
@@ -25121,7 +25121,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "securite-justice": {
           "status": "measures",
@@ -25180,9 +25180,20 @@
               },
               "addedAt": "2026-12-17",
               "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "kazib-securite-justice-6",
+              "text": "Amnistier les lycéens réprimés lors des mobilisations",
+              "source": {
+                "label": "Votons-2027.fr, programme d'Anasse Kazib, thème sécurité (mesures reprises d'anasse2027.fr, page consultée le 29/12/2026)",
+                "url": "https://votons-2027.fr/candidats/kazib/programme/securite",
+                "date": "2026-12-29"
+              },
+              "addedAt": "2026-12-30",
+              "updatedAt": "2026-12-30"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "immigration": {
           "status": "measures",
@@ -25221,7 +25232,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -25260,12 +25271,12 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "agriculture": {
           "status": "nothingPublished",
           "measures": [],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "institutions": {
           "status": "measures",
@@ -25315,7 +25326,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "europe-defense": {
           "status": "measures",
@@ -25431,7 +25442,7 @@
               "updatedAt": "2026-12-10"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "numerique-societe": {
           "status": "measures",
@@ -25470,7 +25481,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         }
       }
     },
@@ -25606,13 +25617,24 @@
               },
               "addedAt": "2026-12-17",
               "updatedAt": "2026-12-17"
+            },
+            {
+              "id": "labib-pouvoir-achat-12",
+              "text": "Contrôler les marges de Total, Carrefour, Leclerc et de la grande distribution",
+              "source": {
+                "label": "Votons 2027, d'après l'intervention de Selma Labib à la fête de l'Humanité (NPA-R, 12/09/2026)",
+                "url": "https://votons-2027.fr/candidats/labib/programme/economie",
+                "date": "2026-09-12"
+              },
+              "addedAt": "2026-12-30",
+              "updatedAt": "2026-12-30"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-24",
+          "checkedAt": "2026-12-30",
           "measures": [
             {
               "id": "labib-finances-publiques-1",
@@ -25651,7 +25673,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-24",
+          "checkedAt": "2026-12-30",
           "measures": [
             {
               "id": "labib-sante-1",
@@ -25736,7 +25758,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "logement": {
           "status": "measures",
@@ -25786,7 +25808,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "securite-justice": {
           "status": "measures",
@@ -25801,9 +25823,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "labib-securite-justice-2",
+              "text": "Arrêter le fichage des populations et les technologies de surveillance (drones, analyse automatique des comportements)",
+              "source": {
+                "label": "Votons 2027, d'après l'intervention de Selma Labib à la fête de l'Humanité (NPA-R, 12/09/2026)",
+                "url": "https://votons-2027.fr/candidats/labib/programme/institutions",
+                "date": "2026-09-12"
+              },
+              "addedAt": "2026-12-30",
+              "updatedAt": "2026-12-30"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "immigration": {
           "status": "measures",
@@ -25862,9 +25895,20 @@
               },
               "addedAt": "2026-12-03",
               "updatedAt": "2026-12-03"
+            },
+            {
+              "id": "labib-immigration-6",
+              "text": "S'opposer à Frontex, l'agence européenne de garde-frontières",
+              "source": {
+                "label": "Votons 2027, d'après l'intervention de Selma Labib à la fête de l'Humanité (NPA-R, 12/09/2026)",
+                "url": "https://votons-2027.fr/candidats/labib/programme/immigration",
+                "date": "2026-09-12"
+              },
+              "addedAt": "2026-12-30",
+              "updatedAt": "2026-12-30"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -25892,11 +25936,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "institutions": {
           "status": "measures",
@@ -25935,7 +25979,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "europe-defense": {
           "status": "measures",
@@ -25996,7 +26040,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         },
         "numerique-societe": {
           "status": "measures",
@@ -26024,7 +26068,7 @@
               "updatedAt": "2026-12-17"
             }
           ],
-          "checkedAt": "2026-12-24"
+          "checkedAt": "2026-12-30"
         }
       }
     },
