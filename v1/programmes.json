@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-30",
+  "publishedAt": "2026-12-31",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -31437,14 +31437,14 @@
           "measures": [
             {
               "id": "lisnard-institutions-1",
-              "text": "Rétablir le septennat présidentiel",
+              "text": "Rétablir le septennat présidentiel, renouvelable une fois",
               "source": {
-                "label": "Discours de David Lisnard à Bayeux sur les institutions (PDF)",
-                "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
-                "date": "2026-06-17"
+                "label": "Économie Matin, « David Lisnard évoque plusieurs propositions et veut rétablir le septennat » (d'après l'entretien au Grand Continent du 28/12/2026)",
+                "url": "https://www.economiematin.fr/lisnard-septennat-propositions-economiques",
+                "date": "2026-12-28"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2026-12-31"
             },
             {
               "id": "lisnard-institutions-2",
@@ -31744,7 +31744,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2026-12-31"
         },
         "europe-defense": {
           "status": "measures",
