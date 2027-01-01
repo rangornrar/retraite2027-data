@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-31",
+  "publishedAt": "2027-01-01",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -26083,7 +26083,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "finances-publiques": {
           "status": "measures",
@@ -26133,7 +26133,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "sante": {
           "status": "measures",
@@ -26161,7 +26161,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "education": {
           "status": "measures",
@@ -26178,11 +26178,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "securite-justice": {
           "status": "measures",
@@ -26221,11 +26221,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -26242,7 +26242,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "agriculture": {
           "status": "measures",
@@ -26281,7 +26281,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "institutions": {
           "status": "measures",
@@ -26331,7 +26331,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "europe-defense": {
           "status": "measures",
@@ -26414,7 +26414,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "numerique-societe": {
           "status": "measures",
@@ -26442,7 +26442,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         }
       }
     },
@@ -28720,7 +28720,7 @@
               "updatedAt": "2026-12-14"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "finances-publiques": {
           "status": "measures",
@@ -29188,7 +29188,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "sante": {
           "status": "measures",
@@ -29612,7 +29612,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "education": {
           "status": "measures",
@@ -30003,7 +30003,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "logement": {
           "status": "measures",
@@ -30163,7 +30163,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "securite-justice": {
           "status": "measures",
@@ -30609,7 +30609,7 @@
               "updatedAt": "2026-12-15"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "immigration": {
           "status": "measures",
@@ -30912,7 +30912,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -31182,7 +31182,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "agriculture": {
           "status": "measures",
@@ -31430,7 +31430,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "institutions": {
           "status": "measures",
@@ -31744,7 +31744,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         },
         "europe-defense": {
           "status": "measures",
@@ -31926,7 +31926,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "numerique-societe": {
           "status": "measures",
@@ -32042,7 +32042,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         }
       }
     },
@@ -32057,11 +32057,11 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "sante": {
           "status": "measures",
@@ -32111,7 +32111,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "education": {
           "status": "measures",
@@ -32161,11 +32161,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "securite-justice": {
           "status": "measures",
@@ -32237,11 +32237,11 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "ecologie-energie": {
           "status": "measures",
@@ -32346,7 +32346,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "agriculture": {
           "status": "measures",
@@ -32561,7 +32561,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "institutions": {
           "status": "measures",
@@ -32644,7 +32644,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "europe-defense": {
           "status": "measures",
@@ -32705,7 +32705,7 @@
               "updatedAt": "2026-12-03"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "numerique-societe": {
           "status": "measures",
@@ -32909,7 +32909,7 @@
               "updatedAt": "2026-12-25"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         }
       }
     },
@@ -32924,39 +32924,39 @@
       "themes": {
         "pouvoir-achat": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "finances-publiques": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "education": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "securite-justice": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "ecologie-energie": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "agriculture": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "institutions": {
           "status": "measures",
@@ -33051,25 +33051,58 @@
             },
             {
               "id": "mathieu-institutions-9",
-              "text": "Prendre en charge les frais des citoyens tirés au sort : transport, hébergement, repas, garde d'enfants et accessibilité",
+              "text": "Indemniser les citoyens tirés au sort et prendre en charge leurs frais : transport, hébergement, repas, garde d'enfants et accessibilité, avec des règles de remplacement publiées",
               "source": {
-                "label": "Le programme, benoitmathieu2027.fr (non daté)",
+                "label": "« Le programme », site de campagne benoitmathieu2027.fr (non daté, consulté le 31/12/2026)",
                 "url": "https://benoitmathieu2027.fr/programme",
-                "date": "2026-12-03"
+                "date": "2026-12-31"
               },
               "addedAt": "2026-12-03",
-              "updatedAt": "2026-12-03"
+              "updatedAt": "2027-01-01"
+            },
+            {
+              "id": "mathieu-institutions-10",
+              "text": "Publier dès l'ouverture le règlement de l'assemblée tirée au sort (quorum, majorités, recours), puis ses votes, les avis minoritaires et le traitement des contributions",
+              "source": {
+                "label": "« Le programme », site de campagne benoitmathieu2027.fr (non daté, consulté le 31/12/2026)",
+                "url": "https://benoitmathieu2027.fr/programme",
+                "date": "2026-12-31"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
+            },
+            {
+              "id": "mathieu-institutions-11",
+              "text": "Pendant la transition, exercer les pouvoirs de la Constitution en vigueur, le gouvernement dirigé par le Premier ministre de la majorité assurant services publics, défense et diplomatie",
+              "source": {
+                "label": "« Le programme », site de campagne benoitmathieu2027.fr (non daté, consulté le 31/12/2026)",
+                "url": "https://benoitmathieu2027.fr/programme",
+                "date": "2026-12-31"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
+            },
+            {
+              "id": "mathieu-institutions-12",
+              "text": "Accompagner le référendum final d'une présentation accessible des effets du texte, d'avis contradictoires et de règles de passage à la nouvelle Constitution",
+              "source": {
+                "label": "« Le programme », site de campagne benoitmathieu2027.fr (non daté, consulté le 31/12/2026)",
+                "url": "https://benoitmathieu2027.fr/programme",
+                "date": "2026-12-31"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
             }
           ],
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "europe-defense": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         },
         "numerique-societe": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-25"
+          "checkedAt": "2027-01-01"
         }
       }
     },
@@ -40255,14 +40288,14 @@
       "id": "philippe",
       "programme": {
         "status": "published",
-        "label": "Projet d'Édouard Philippe, tome 1 « Croire en nous » (142 mesures) présenté le 18/11/2026 ; pages thématiques d'edouardphilippe.fr/programme mises à jour le 30/11/2026 (18 thèmes, dont handicap, outre-mer, IA) ; second volet (culture, sport, santé, institutions) annoncé pour janvier 2027",
+        "label": "Projet d'Édouard Philippe, volume 1 « Croire en nous » (142 mesures) présenté le 18/11/2026 ; page edouardphilippe.fr/programme mise à jour le 21/12/2026 (18 thèmes) ; d'autres volumes annoncés « au fil de la campagne », sans date",
         "url": "https://www.edouardphilippe.fr/programme",
-        "date": "2026-11-30"
+        "date": "2026-12-21"
       },
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-pouvoir-achat-1",
@@ -40455,7 +40488,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-finances-publiques-1",
@@ -40503,14 +40536,14 @@
             },
             {
               "id": "philippe-finances-publiques-5",
-              "text": "Supprimer 250 000 postes de fonctionnaires sur le quinquennat, en ne remplaçant qu'un départ sur trois dans les fonctions de bureau grâce à l'IA",
+              "text": "Supprimer 250 000 postes de fonctionnaires sur le quinquennat, sans licenciement, en ne remplaçant pas un départ à la retraite sur trois dans les fonctions de bureau grâce à l'IA",
               "source": {
-                "label": "« Fonction publique : Édouard Philippe veut faire du statut une exception plutôt que la règle » — Acteurs publics",
-                "url": "https://acteurspublics.fr/articles/fonction-publique-edouard-philippe-veut-faire-du-statut-une-exception-plutot-que-la-regle/",
+                "label": "Programme d'Édouard Philippe, page « Finances publiques » (edouardphilippe.fr, dernière mise à jour le 18/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
                 "date": "2026-11-18"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2027-01-01"
             },
             {
               "id": "philippe-finances-publiques-6",
@@ -40582,7 +40615,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-sante-1",
@@ -40641,25 +40674,25 @@
             },
             {
               "id": "philippe-sante-3",
-              "text": "Faire négocier pendant six mois une règle d'installation des nouveaux médecins par leurs syndicats, l'État la fixant à défaut d'accord",
+              "text": "Faire négocier pendant un an une règle d'installation des nouveaux médecins par leurs syndicats ; à défaut, n'autoriser l'installation en zone sur-dotée qu'au départ d'un confrère",
               "source": {
-                "label": "« Présidentielle : pour la santé, les ordonnances d'Édouard Philippe » — La Gazette France (AFP)",
-                "url": "https://www.lagazettefrance.fr/article/presidentielle-pour-la-sante-les-ordonnances-d-edouard-philippe",
-                "date": "2026-11-26"
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2027-01-01"
             },
             {
               "id": "philippe-sante-4",
-              "text": "Obliger chaque médecin à exercer au moins une semaine par an dans les zones les plus sous-dotées",
+              "text": "Obliger chaque médecin (près de 250 000) à exercer au moins une semaine par an dans les zones les plus sous-dotées, dès la première année, sous peine de sanction",
               "source": {
-                "label": "« Présidentielle : pour la santé, les ordonnances d'Édouard Philippe » — La Gazette France (AFP)",
-                "url": "https://www.lagazettefrance.fr/article/presidentielle-pour-la-sante-les-ordonnances-d-edouard-philippe",
-                "date": "2026-11-26"
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2027-01-01"
             },
             {
               "id": "philippe-sante-5",
@@ -40740,14 +40773,14 @@
             },
             {
               "id": "philippe-sante-12",
-              "text": "Faire de Mon espace santé un outil regroupant toutes les données médicales du patient",
+              "text": "Faire de Mon espace santé un outil regroupant toutes les données médicales du patient, avec versement automatique des analyses, imageries et comptes rendus sous un an",
               "source": {
-                "label": "« Présidentielle : pour la santé, les ordonnances d'Édouard Philippe » — La Gazette France (AFP)",
-                "url": "https://www.lagazettefrance.fr/article/presidentielle-pour-la-sante-les-ordonnances-d-edouard-philippe",
-                "date": "2026-11-26"
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2027-01-01"
             },
             {
               "id": "philippe-sante-13",
@@ -40924,12 +40957,78 @@
               },
               "addedAt": "2026-12-25",
               "updatedAt": "2026-12-25"
+            },
+            {
+              "id": "philippe-sante-32",
+              "text": "Faire progresser les recettes et les dépenses de l'Assurance maladie au même rythme que la richesse nationale",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
+            },
+            {
+              "id": "philippe-sante-33",
+              "text": "Lancer un plan d'investissement pour les hôpitaux : bâtiments, équipements, protection contre les cyberattaques, recherche et conditions de travail",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
+            },
+            {
+              "id": "philippe-sante-34",
+              "text": "Simplifier les essais cliniques, accélérer l'accès aux traitements innovants avec des délais garantis et réévaluer plus souvent les médicaments anciens",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
+            },
+            {
+              "id": "philippe-sante-35",
+              "text": "Ouvrir au moins un centre mobile de dépistage du cancer du sein par région et doubler le nombre de maisons des femmes",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
+            },
+            {
+              "id": "philippe-sante-36",
+              "text": "Fixer un objectif de zéro alcool pendant la grossesse et mener une prévention des drogues inspirée du modèle islandais",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
+            },
+            {
+              "id": "philippe-sante-37",
+              "text": "Repérer le plus tôt possible les situations à risque d'obésité",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Santé » (edouardphilippe.fr, dernière mise à jour le 30/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/sante",
+                "date": "2026-11-30"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
             }
           ]
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-education-1",
@@ -41177,7 +41276,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-logement-1",
@@ -41381,7 +41480,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-securite-justice-1",
@@ -41794,7 +41893,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-immigration-1",
@@ -41963,14 +42062,14 @@
             },
             {
               "id": "philippe-immigration-15",
-              "text": "Mettre en place une politique d'intégration par la langue, le travail et les valeurs républicaines",
+              "text": "Mettre en place une politique d'intégration par la langue, le travail, la laïcité et l'égalité entre les femmes et les hommes",
               "source": {
-                "label": "Programme Édouard Philippe, thème Immigration, repris d'edouardphilippe.fr par Votons 2027 (non daté, consulté le 04/12/2026)",
-                "url": "https://votons-2027.fr/candidats/philippe/programme/immigration",
-                "date": "2026-12-04"
+                "label": "Programme d'Édouard Philippe, page « Immigration » (edouardphilippe.fr, dernière mise à jour le 18/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/immigration",
+                "date": "2026-11-18"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2027-01-01"
             },
             {
               "id": "philippe-immigration-16",
@@ -42031,7 +42130,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-ecologie-energie-1",
@@ -42301,7 +42400,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-agriculture-1",
@@ -42373,7 +42472,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-institutions-1",
@@ -42429,12 +42528,23 @@
               },
               "addedAt": "2026-12-11",
               "updatedAt": "2026-12-11"
+            },
+            {
+              "id": "philippe-institutions-6",
+              "text": "Instaurer un moratoire sur les nouvelles normes pendant le quinquennat et mettre fin à la surtransposition des règles européennes",
+              "source": {
+                "label": "Programme d'Édouard Philippe, page « Finances publiques » (edouardphilippe.fr, dernière mise à jour le 18/11/2026)",
+                "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+                "date": "2026-11-18"
+              },
+              "addedAt": "2027-01-01",
+              "updatedAt": "2027-01-01"
             }
           ]
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-europe-defense-1",
@@ -42594,7 +42704,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-25",
+          "checkedAt": "2027-01-01",
           "measures": [
             {
               "id": "philippe-numerique-societe-1",
