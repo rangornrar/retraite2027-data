@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2026-12-29",
+  "publishedAt": "2027-01-02",
   "cotisations": {
     "pass": 48900,
     "oldAgeCapped": 0.069,
@@ -1174,6 +1174,26 @@
             "label": "Outremers360, « Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer… » (conférence du 27/11/2026)",
             "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
             "date": "2026-11-27"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Confier la régulation de la fiscalité ultramarine à une autorité administrative indépendante à cinq commissions territoriales ; protection d'octroi de mer de trois ans pour les industries émergentes",
+          "modelled": false,
+          "source": {
+            "label": "Zinfos974, « Octroi de mer : ce que Marine Le Pen veut changer dans les Outre-mer » (déplacement à La Réunion du 14/12/2026)",
+            "url": "https://www.zinfos974.com/octroi-de-mer-ce-que-marine-le-pen-veut-changer-dans-les-outre-mer/",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "theme": "CONSOMMATION",
+          "text": "Supprimer la hausse des primes d'assurance dommages dite « taxe émeutes », prévue à partir du 1er janvier 2027 ; montant et mécanisme de remplacement non précisés",
+          "modelled": false,
+          "source": {
+            "label": "CNews / Direct Matin, « Taxe \"émeutes\" : Marine Le Pen propose d'y mettre un terme en cas de victoire en 2027 », repris par Titres Presse",
+            "url": "https://www.titrespresse.com/34602422603/pen-rn-taxe",
+            "date": "2026-12-30"
           }
         },
         {

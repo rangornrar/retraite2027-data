@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "publishedAt": "2027-01-01",
+  "publishedAt": "2027-01-02",
   "themes": [
     {
       "id": "pouvoir-achat",
@@ -26457,7 +26457,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-pouvoir-achat-1",
@@ -26601,12 +26601,23 @@
               },
               "addedAt": "2026-12-12",
               "updatedAt": "2026-12-12"
+            },
+            {
+              "id": "le-pen-pouvoir-achat-14",
+              "text": "Instaurer dans les outre-mer et en Corse une priorité régionale facultative à l'embauche, à compétences égales, selon l'ancienneté de résidence (public et privé)",
+              "source": {
+                "label": "Entrevue, « Emploi : Marine Le Pen propose une \"priorité régionale\" dans les outre-mer » (déplacement à La Réunion), 16/12/2026",
+                "url": "https://entrevue.fr/politique/emploi-marine-le-pen-propose-une-priorite-regionale-dans-les-outre-mer/",
+                "date": "2026-12-16"
+              },
+              "addedAt": "2027-01-02",
+              "updatedAt": "2027-01-02"
             }
           ]
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-finances-publiques-1",
@@ -26821,7 +26832,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-sante-1",
@@ -26970,7 +26981,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-education-1",
@@ -27086,7 +27097,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-logement-1",
@@ -27301,7 +27312,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-securite-justice-1",
@@ -27406,7 +27417,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-immigration-1",
@@ -27566,7 +27577,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-ecologie-energie-1",
@@ -27737,7 +27748,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-agriculture-1",
@@ -27864,7 +27875,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-institutions-1",
@@ -28046,7 +28057,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-europe-defense-1",
@@ -28283,7 +28294,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "le-pen-numerique-societe-1",
@@ -42864,7 +42875,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-pouvoir-achat-1",
@@ -42925,7 +42936,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-finances-publiques-1",
@@ -43008,7 +43019,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-sante-1",
@@ -43212,7 +43223,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-education-1",
@@ -43339,7 +43350,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-logement-1",
@@ -43367,7 +43378,7 @@
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-securite-justice-1",
@@ -43516,7 +43527,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-immigration-1",
@@ -43621,7 +43632,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-ecologie-energie-1",
@@ -43737,7 +43748,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-agriculture-1",
@@ -43842,7 +43853,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-institutions-1",
@@ -43914,7 +43925,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-europe-defense-1",
@@ -44129,7 +44140,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "philippot-numerique-societe-1",
@@ -44256,7 +44267,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-pouvoir-achat-1",
@@ -44284,7 +44295,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-finances-publiques-1",
@@ -44301,11 +44312,11 @@
         },
         "sante": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2027-01-02"
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-education-1",
@@ -44333,11 +44344,11 @@
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2027-01-02"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-securite-justice-1",
@@ -44365,7 +44376,7 @@
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-immigration-1",
@@ -44404,11 +44415,11 @@
         },
         "ecologie-energie": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2027-01-02"
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-agriculture-1",
@@ -44425,7 +44436,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-institutions-1",
@@ -44464,7 +44475,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-europe-defense-1",
@@ -44514,7 +44525,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "platret-numerique-societe-1",
@@ -48954,7 +48965,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-pouvoir-achat-1",
@@ -48980,14 +48991,14 @@
             },
             {
               "id": "riner-pouvoir-achat-3",
-              "text": "Agir contre la vie chère dans les territoires d'outre-mer (mesures non détaillées)",
+              "text": "Plafonner en outre-mer le prix de dix produits essentiels, choisis par les associations de consommateurs, à des prix fixes négociés par les préfets avec les enseignes",
               "source": {
-                "label": "Présidentielle 2027. Et si Teddy Riner redonnait vie à un centre moribond ? — Unidivers",
-                "url": "https://unidivers.fr/presidentielle-teddy-riner/",
-                "date": "2026-11-10"
+                "label": "21News, « Teddy Riner tente de relancer sa campagne présidentielle en Guadeloupe » (meeting du 26/12/2026), 28/12/2026",
+                "url": "https://www.21news.be/teddy-riner-tente-de-relancer-sa-campagne-presidentielle-en-guadeloupe/",
+                "date": "2026-12-28"
               },
               "addedAt": "2026-12-04",
-              "updatedAt": "2026-12-04"
+              "updatedAt": "2027-01-02"
             },
             {
               "id": "riner-pouvoir-achat-4",
@@ -49010,12 +49021,23 @@
               },
               "addedAt": "2026-12-19",
               "updatedAt": "2026-12-19"
+            },
+            {
+              "id": "riner-pouvoir-achat-6",
+              "text": "Redynamiser l'industrie locale dans les outre-mer (sans chiffre ni calendrier)",
+              "source": {
+                "label": "France-Guyane, entretien « Teddy Riner : On ne peut pas promettre aux ultramarins et ne rien faire derrière », 25/12/2026",
+                "url": "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php",
+                "date": "2026-12-25"
+              },
+              "addedAt": "2027-01-02",
+              "updatedAt": "2027-01-02"
             }
           ]
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-finances-publiques-1",
@@ -49043,7 +49065,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-sante-1",
@@ -49071,7 +49093,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-education-1",
@@ -49094,16 +49116,38 @@
               },
               "addedAt": "2026-12-26",
               "updatedAt": "2026-12-26"
+            },
+            {
+              "id": "riner-education-3",
+              "text": "Créer des campus universitaires dans les outre-mer (sans chiffre ni calendrier)",
+              "source": {
+                "label": "France-Guyane, entretien « Teddy Riner : On ne peut pas promettre aux ultramarins et ne rien faire derrière », 25/12/2026",
+                "url": "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php",
+                "date": "2026-12-25"
+              },
+              "addedAt": "2027-01-02",
+              "updatedAt": "2027-01-02"
+            },
+            {
+              "id": "riner-education-4",
+              "text": "Développer les formations et l'emploi des jeunes ultramarins (mesures non détaillées)",
+              "source": {
+                "label": "Radio Fusion, « Après la Guadeloupe et la Martinique, Teddy Riner poursuit sa tournée présidentielle en Guyane », 29/12/2026",
+                "url": "https://radiofusion.fr/apres-la-guadeloupe-et-la-martinique-teddy-riner-poursuit-sa-tournee-presidentielle-en-guyane/",
+                "date": "2026-12-29"
+              },
+              "addedAt": "2027-01-02",
+              "updatedAt": "2027-01-02"
             }
           ]
         },
         "logement": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2027-01-02"
         },
         "securite-justice": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-securite-justice-1",
@@ -49126,33 +49170,55 @@
               },
               "addedAt": "2026-12-26",
               "updatedAt": "2026-12-26"
+            },
+            {
+              "id": "riner-securite-justice-3",
+              "text": "Renforcer la lutte contre le narcotrafic en outre-mer en s'attaquant à l'argent des réseaux (modalités non précisées)",
+              "source": {
+                "label": "Radio Fusion, « Après la Guadeloupe et la Martinique, Teddy Riner poursuit sa tournée présidentielle en Guyane », 29/12/2026",
+                "url": "https://radiofusion.fr/apres-la-guadeloupe-et-la-martinique-teddy-riner-poursuit-sa-tournee-presidentielle-en-guyane/",
+                "date": "2026-12-29"
+              },
+              "addedAt": "2027-01-02",
+              "updatedAt": "2027-01-02"
             }
           ]
         },
         "immigration": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2027-01-02"
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-ecologie-energie-1",
-              "text": "Faire de l'accès à l'eau en Guadeloupe une priorité, sans moyens ni coût détaillés",
+              "text": "Régler en moins de trois ans le problème de l'eau en outre-mer, avec une enveloppe estimée à 2 à 2,5 Md€ incluant la récupération des eaux usées",
               "source": {
-                "label": "Parlons Politique, « Teddy Riner peut-il transformer sa candidature en réponses concrètes… », 29/11/2026",
-                "url": "https://www.parlons-politique.fr/elections/teddy-riner-peut-il-transformer-sa-candidature-en-reponses-concretes-aux-priorites-des-francais-et-a-la-question-de-lukraine_32151/",
-                "date": "2026-11-29"
+                "label": "France-Guyane, entretien « Teddy Riner : On ne peut pas promettre aux ultramarins et ne rien faire derrière », 25/12/2026",
+                "url": "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php",
+                "date": "2026-12-25"
               },
               "addedAt": "2026-12-12",
-              "updatedAt": "2026-12-12"
+              "updatedAt": "2027-01-02"
+            },
+            {
+              "id": "riner-ecologie-energie-2",
+              "text": "Lancer un plan national de l'eau sur cinq ans, en partenariat entre secteurs public et privé",
+              "source": {
+                "label": "21News, « Teddy Riner tente de relancer sa campagne présidentielle en Guadeloupe » (meeting du 26/12/2026), 28/12/2026",
+                "url": "https://www.21news.be/teddy-riner-tente-de-relancer-sa-campagne-presidentielle-en-guadeloupe/",
+                "date": "2026-12-28"
+              },
+              "addedAt": "2027-01-02",
+              "updatedAt": "2027-01-02"
             }
           ]
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-agriculture-1",
@@ -49169,7 +49235,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-institutions-1",
@@ -49214,12 +49280,23 @@
               },
               "addedAt": "2026-12-26",
               "updatedAt": "2026-12-26"
+            },
+            {
+              "id": "riner-institutions-5",
+              "text": "Attribuer une enveloppe budgétaire propre à chaque territoire d'outre-mer, montant non précisé",
+              "source": {
+                "label": "France-Guyane, entretien « Teddy Riner : On ne peut pas promettre aux ultramarins et ne rien faire derrière », 25/12/2026",
+                "url": "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php",
+                "date": "2026-12-25"
+              },
+              "addedAt": "2027-01-02",
+              "updatedAt": "2027-01-02"
             }
           ]
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-europe-defense-1",
@@ -49280,7 +49357,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "riner-numerique-societe-1",
@@ -49308,7 +49385,7 @@
       "themes": {
         "pouvoir-achat": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-pouvoir-achat-1",
@@ -49358,7 +49435,7 @@
         },
         "finances-publiques": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-finances-publiques-1",
@@ -49386,7 +49463,7 @@
         },
         "sante": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-sante-1",
@@ -49403,7 +49480,7 @@
         },
         "education": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-education-1",
@@ -49442,7 +49519,7 @@
         },
         "logement": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-logement-1",
@@ -49514,11 +49591,11 @@
         },
         "securite-justice": {
           "status": "nothingPublished",
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2027-01-02"
         },
         "immigration": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-immigration-1",
@@ -49535,7 +49612,7 @@
         },
         "ecologie-energie": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-ecologie-energie-1",
@@ -49794,7 +49871,7 @@
         },
         "agriculture": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-agriculture-1",
@@ -49965,7 +50042,7 @@
         },
         "institutions": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-institutions-1",
@@ -50048,7 +50125,7 @@
         },
         "europe-defense": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-europe-defense-1",
@@ -50109,7 +50186,7 @@
         },
         "numerique-societe": {
           "status": "measures",
-          "checkedAt": "2026-12-26",
+          "checkedAt": "2027-01-02",
           "measures": [
             {
               "id": "rohou-numerique-societe-1",

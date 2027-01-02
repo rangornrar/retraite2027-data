@@ -1,6 +1,6 @@
 """Génère v1/fiscalite.json : loi actuelle 2026 + mesures fiscales des candidats de scenarios.json (22/11/2026)."""
 import json, sys
-MAJ = "2026-12-29"
+MAJ = "2027-01-02"
 PT = "https://presitracker2027.fr/themes/fis"
 def src(label, url=None, date=None):
     d = {"label": label}
@@ -340,6 +340,10 @@ cand("le-pen", {
     m("CONSOMMATION", "Taxer à 14 % les transferts d'argent vers les pays tiers (1,92 Md€ de recettes estimées)", False, src("Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)", "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf", "2026-10-01")),
     m("CONSOMMATION", "Réformer le malus automobile en le calculant sur l'ensemble de la chaîne de fabrication du véhicule", False, src("Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)", "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf", "2026-10-01")),
     m("CONSOMMATION", "Recentrer l'octroi de mer sur les produits concurrents de la production locale, avec compensation des collectivités (1,8 Md€)", False, src("Outremers360, « Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer… » (conférence du 27/11/2026)", "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime", "2026-11-27")),
+    m("CONSOMMATION", "Confier la régulation de la fiscalité ultramarine à une autorité administrative indépendante à cinq commissions territoriales ; protection d'octroi de mer de trois ans pour les industries émergentes", False,
+      src("Zinfos974, « Octroi de mer : ce que Marine Le Pen veut changer dans les Outre-mer » (déplacement à La Réunion du 14/12/2026)", "https://www.zinfos974.com/octroi-de-mer-ce-que-marine-le-pen-veut-changer-dans-les-outre-mer/", "2026-12-15")),
+    m("CONSOMMATION", "Supprimer la hausse des primes d'assurance dommages dite « taxe émeutes », prévue à partir du 1er janvier 2027 ; montant et mécanisme de remplacement non précisés", False,
+      src("CNews / Direct Matin, « Taxe \"émeutes\" : Marine Le Pen propose d'y mettre un terme en cas de victoire en 2027 », repris par Titres Presse", "https://www.titrespresse.com/34602422603/pen-rn-taxe", "2026-12-30")),
     m("CONSOMMATION", "Créer un timbre sur les visas touristiques (0,1 Md€)", False, src("Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)", "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf", "2026-10-01")),
     m("SOCIETES", "Instaurer une taxe de 1 000 € par an pour l'embauche d'un salarié extra-européen (1 Md€ de recettes estimées)", False, src("Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)", "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf", "2026-10-01")),
     m("SOCIETES", "Créer un mécanisme de correction de l'IS assis sur le chiffre d'affaires (3,75 Md€) et une taxe sur les superdividendes (0,75 Md€)", False, src("Groupe RN à l'Assemblée nationale, dossier « Contre-budget 2027 » (PDF)", "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf", "2026-10-01")),
